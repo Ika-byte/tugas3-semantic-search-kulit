@@ -1,4 +1,4 @@
-# 🧴 Pencarian Semantik Kesehatan Kulit (Semantic Search IR)
+# Pencarian Semantik Kesehatan Kulit (Semantic Search IR)
 
 ![Python](https://img.shields.io/badge/Python-3.12-1F6F6A?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-D9776B?style=for-the-badge&logo=streamlit&logoColor=white)
@@ -6,11 +6,11 @@
 
 Prototipe sistem **Temu Kembali Informasi (Information Retrieval)** berbasis **Semantic Search** menggunakan *Sentence Transformers* dan *Cosine Similarity* pada **195 artikel Wikipedia Bahasa Indonesia** bertema kesehatan kulit. Sistem ini membandingkan kinerja pencarian semantik melawan metode leksikal klasik (**BM25**, **TF-IDF + Cosine**) serta pendekatan gabungan **Hybrid Search (Reciprocal Rank Fusion / RRF)**.
 
-🔗 **Live Demo Prototipe:** [Buka Aplikasi Streamlit](https://GANTI-DENGAN-LINK-STREAMLIT-ANDA.streamlit.app)
+**Live Demo Prototipe:** [Buka Aplikasi Streamlit](https://GANTI-DENGAN-LINK-STREAMLIT-ANDA.streamlit.app)
 
 ---
 
-## ✨ Fitur Utama Prototipe
+## Fitur Utama Prototipe
 
 - **Pencarian Bahasa Sehari-hari:** Mengubah query pengguna menjadi vektor *embedding* dan mencocokkannya dengan potongan (*chunk*) dokumen menggunakan *Cosine Similarity*.
 - **Multi-Model Embedding:** Mendukung perbandingan 3 model pra-latih (`e5-small`, `e5-base`, dan `minilm-multi`).
@@ -20,7 +20,7 @@ Prototipe sistem **Temu Kembali Informasi (Information Retrieval)** berbasis **S
 
 ---
 
-## 📸 Tampilan Aplikasi
+## Tampilan Aplikasi
 
 ### 1. Tab Hasil Pencarian & Penjelasan Relevansi
 Menampilkan ringkasan metrik query, peringkat dokumen, skor kemiripan, serta potongan teks yang relevan.
@@ -36,7 +36,7 @@ Menjelaskan proses konversi query ke vektor embedding, perhitungan dot-product/c
 
 ---
 
-## 📊 Hasil Evaluasi & Visualisasi
+## Hasil Evaluasi & Visualisasi
 
 | Grafik Perbandingan Metrik (20 Query) | Ruang Embedding Dokumen (PCA 2D) |
 | :---: | :---: |
@@ -44,7 +44,7 @@ Menjelaskan proses konversi query ke vektor embedding, perhitungan dot-product/c
 
 ---
 
-## 🗂️ Struktur Repositori
+## Struktur Repositori
 
 - `app.py` — Antarmuka utama aplikasi web interaktif berbasis Streamlit.
 - `ir_core.py` — Implementasi algoritma pemrosesan teks (Sastrawi), BM25, TF-IDF, dan Reciprocal Rank Fusion (RRF).
@@ -54,7 +54,7 @@ Menjelaskan proses konversi query ke vektor embedding, perhitungan dot-product/c
 
 ---
 
-## 🚀 Cara Menjalankan Secara Lokal
+## Cara Menjalankan Secara Lokal
 
 ```bash
 # 1. Clone repositori ini
