@@ -22,8 +22,9 @@ import streamlit as st
 from ir_core import BM25, TFIDF, preprocess, rrf_fuse, stem_word
 
 BASE = Path(__file__).parent
-DATA, OUT = BASE / "data", BASE / "outputs"
-EMB = OUT / "embeddings"
+DATA = BASE / "data" if (BASE / "data" / "dataset_crawling_ir.csv").exists() else BASE
+OUT = BASE / "outputs" if (BASE / "outputs" / "run_info.json").exists() else BASE
+EMB = OUT / "embeddings" if (OUT / "embeddings").exists() else BASE
 MODEL_PATHS = json.loads(os.environ.get("T3_MODEL_PATHS", "{}"))      # opsional: jalur model lokal
 EXAMPLES = ["obat jerawat", "infeksi jamur pada kulit", "kudis tungau gatal", "kanker kulit karsinoma",
             "penyakit akibat gigitan serangga", "merawat kulit bayi yang baru lahir",
@@ -45,7 +46,7 @@ def resources():
     gt = {str(r["query"]).strip().lower(): set(str(r["relevant_docs"]).split(";")) for _, r in q.iterrows()} if len(q) else {}
     run = json.loads((OUT / "run_info.json").read_text()) if (OUT / "run_info.json").exists() else {}
     models = sorted((p.name[:-10] for p in EMB.glob("*_meta.json") if "_cw" not in p.name), key=lambda k: (k != "e5-small", k))
-    c0 = pd.read_csv(EMB / f"{models[0]}_chunks.csv")
+    c0 = pd.read_csv(EMB / f"{models[0]}_chunks.csv") if models else pd.DataFrame(columns=["doc_id", "text"])
     return {"df": df, "ids": ids, "tok": tok, "bm": BM25(ids, [tok[d] for d in ids]), "tf": TFIDF(ids, [tok[d] for d in ids]),
             "gt": gt, "run": run, "models": models, "lex": {d: g["text"].tolist() for d, g in c0.groupby("doc_id")}}
 
@@ -53,7 +54,7 @@ def resources():
 R = resources()
 DF, IDS, TOK, BM, TF, GT, RUN, MODELS, LEX = R["df"], R["ids"], R["tok"], R["bm"], R["tf"], R["gt"], R["run"], R["models"], R["lex"]
 if not MODELS:
-    st.error("Folder outputs/embeddings/ tidak ditemukan. Jalankan dahulu notebook Tugas3_Semantic_Search.ipynb.")
+    st.error("File embedding (*_meta.json, *_chunks.npy, *_chunks.csv) tidak ditemukan. Pastikan semua file dari folder outputs/embeddings sudah di-upload ke GitHub.")
     st.stop()
 
 
@@ -309,107 +310,4 @@ def pick(q):
 
 
 for row in (EXAMPLES[:4], EXAMPLES[4:]):
-    cols = st.columns(len(row))
-    for col, q in zip(cols, row):
-        col.button(q, key=f"ex_{q}", on_click=pick, args=(q,), width="stretch")
-
-query = st.session_state["query"].strip()
-EMPTY = ('<div class="empty">Ketik pertanyaan atau kata kunci di atas, atau pilih salah satu contoh query.<br>'
-         '<span class="muted">Kalimat sehari-hari boleh, misalnya “penyakit akibat gigitan serangga”.</span></div>')
-tabs = st.tabs(["🔎 Hasil", "⚖️ Bandingkan 3 metode", "⚙️ Cara kerja", "📊 Evaluasi", "ℹ️ Tentang"])
-
-if query:
-    rep = REP_LABELS[rep_label]
-    t0 = time.time()
-    try:
-        S = load_sem(model_key)
-        rank, passages, qv, sims = sem_search(S, query, rep)
-        err = None
-    except Exception as e:                                    # mis. model tidak dapat diunduh
-        err = f'<div class="empty err">Model embedding gagal dimuat: {H.escape(type(e).__name__)}: {H.escape(str(e)[:200])}<br>Periksa koneksi internet / nama model.</div>'
-    if err:
-        with tabs[0]:
-            st.markdown(err + cards(BM.search(query)[:k], "skor BM25", {}, query, show_gt), unsafe_allow_html=True)
-    else:
-        bm_all, tf_all = BM.search(query), TF.search(query)
-        fused_all = rrf_fuse([bm_all, rank], k=rrf_k)
-        fused = fused_all[:k]
-        rb, rs = {d: i for i, (d, _) in enumerate(bm_all, 1)}, {d: i for i, (d, _) in enumerate(rank, 1)}
-        if method == "Semantic Search":
-            res, label, pas, ex, title = rank[:k], "cosine similarity", passages, None, f"Semantic · {S['key']}"
-        elif method == "BM25":
-            res, label, pas, ex, title = bm_all[:k], "skor BM25", {}, None, "BM25"
-        elif method == "TF-IDF + Cosine":
-            res, label, pas, ex, title = tf_all[:k], "cosine TF-IDF", {}, None, "TF-IDF + Cosine"
-        else:
-            res, label, pas, title = fused, "skor RRF", passages, f"Hybrid RRF · {S['key']}"
-            ex = {d: f"peringkat BM25 #{rb.get(d, '-')} · Semantic #{rs.get(d, '-')}" for d, _ in fused}
-        ms = (time.time() - t0) * 1000
-        rel = GT.get(query.lower()) if show_gt else None
-        nrel = f'{sum(1 for d, _ in res if d in rel)}/{k}' if rel else "-"
-        sub = "Precision@K query ini" if rel else "query di luar ground truth"
-        stats = ("".join(f'<div class="stat"><div class="k">{a}</div><div class="v">{b}</div><div class="s">{c}</div></div>' for a, b, c in [
-            ("Metode", H.escape(title), f"Top-{k}"), ("Skor tertinggi", f"{res[0][1]:.4f}" if res else "-", label),
-            ("Dokumen relevan", nrel, sub), ("Waktu", f"{ms:.0f} ms", "termasuk embedding query")]))
-        with tabs[0]:
-            st.markdown(f'<div class="stats">{stats}</div>', unsafe_allow_html=True)
-            st.markdown(cards(res, label, pas, query, show_gt, extra=ex), unsafe_allow_html=True)
-            if method.startswith("Semantic") or method.startswith("Hybrid"):
-                st.caption("Teks = potongan (passage) dokumen dengan cosine similarity tertinggi terhadap query. Panjang bar relatif terhadap skor tertinggi.")
-        with tabs[1]:
-            sets = [{d for d, _ in lst[:k]} for lst in (bm_all, rank)]
-            common = len(sets[0] & sets[1])
-            verdict = "mirip" if common >= k - 1 else "berbeda cukup jauh" if common <= k // 2 else "sebagian beririsan"
-            st.markdown(f'<div class="cmpnote">Top-{k} BM25 dan Semantic memuat <b>{common}</b> dokumen yang sama ({verdict}). '
-                        f'Perhatikan dokumen yang hanya muncul di salah satu kolom.</div><div class="grid3">'
-                        f'<div><h3>BM25</h3>{cards(bm_all[:k], "BM25", {}, query, show_gt, compact=True)}</div>'
-                        f'<div><h3>Semantic <small>{S["key"]}</small></h3>{cards(rank[:k], "cosine", passages, query, show_gt, compact=True)}</div>'
-                        f'<div><h3>Hybrid RRF</h3>{cards(fused, "RRF", passages, query, show_gt, compact=True)}</div></div>', unsafe_allow_html=True)
-        with tabs[2]:
-            st.markdown(steps_html(query, S, rep, qv, sims, bm_all, rank, rrf_k, fused_all), unsafe_allow_html=True)
-else:
-    for i in range(3):
-        with tabs[i]:
-            st.markdown(EMPTY, unsafe_allow_html=True)
-
-# ----------------------------------------------------------------------------- tab evaluasi & tentang
-with tabs[3]:
-    st.markdown('<p class="muted">K konsisten (K=5 dan K=10) untuk semua metode, dengan query dan ground truth yang sama. Sel hijau = nilai tertinggi pada kolom. '
-                'Dengan hanya 20 query, selisih kecil tidak boleh dibaca sebagai bukti satu metode selalu lebih baik.</p>', unsafe_allow_html=True)
-    f_all = OUT / "hasil_metrik_rata2_semua.csv"
-    if f_all.exists():
-        d = pd.read_csv(f_all)
-        long = d.melt("metode", ["P@5", "R@5", "MRR", "MAP@10", "nDCG@10"], var_name="metrik", value_name="nilai")
-        pal = ["#9AA5A1", "#56B4E9", "#E69F00", "#009E73", "#D55E00", "#1F6F6A", "#CC79A7", "#882255"]
-        ch = (alt.Chart(long).mark_bar(cornerRadiusTopLeft=4, cornerRadiusTopRight=4)
-              .encode(x=alt.X("metrik:N", sort=["P@5", "R@5", "MRR", "MAP@10", "nDCG@10"], title=None, axis=alt.Axis(labelAngle=0)),
-                      xOffset=alt.XOffset("metode:N", sort=d["metode"].tolist()),
-                      y=alt.Y("nilai:Q", scale=alt.Scale(domain=[0, 1]), title="Rata-rata 20 query"),
-                      color=alt.Color("metode:N", sort=d["metode"].tolist(), scale=alt.Scale(domain=d["metode"].tolist(), range=pal[:len(d)]),
-                                      legend=alt.Legend(orient="bottom", columns=2, title=None)),
-                      tooltip=["metode", "metrik", alt.Tooltip("nilai:Q", format=".3f")])
-              .properties(height=360).configure_view(strokeWidth=0).configure_axis(grid=True, gridColor="#EFE8DE", labelColor="#6B7C77", titleColor="#6B7C77"))
-        st.altair_chart(ch, width="stretch")
-    for title, f in [("Rata-rata seluruh query (20)", "hasil_metrik_rata2_semua.csv"), ("Query kata kunci (Q1–Q15)", "hasil_metrik_rata2_kata_kunci.csv"),
-                     ("Query parafrase (Q16–Q20)", "hasil_metrik_rata2_parafrase.csv"), ("Ablasi representasi dokumen", "hasil_ablasi_agregasi.csv")]:
-        if (OUT / f).exists():
-            st.markdown(f"### {title}")
-            st.markdown(table_html(pd.read_csv(OUT / f)), unsafe_allow_html=True)
-    for f, cap in (("grafik_ap_per_query.png", "AP@10 per query"), ("pca_embedding.png", "Ruang embedding dokumen (PCA 2-D)")):
-        if (OUT / f).exists():
-            st.image(str(OUT / f), caption=cap, width="stretch")
-
-with tabs[4]:
-    v = RUN.get("versions", {})
-    rows = "".join(f'<tr><td class="l">{k_}</td><td class="l"><code>{H.escape(m["name"])}</code></td><td>{m["emb_dim"]}</td><td>{m["n_chunks"]}</td>'
-                   f'<td class="l"><a href="{m["source"]}" target="_blank">sumber</a></td></tr>' for k_, m in RUN.get("models", {}).items())
-    ver = " · ".join(f"{k_} {v[k_]}" for k_ in ("python", "sentence-transformers", "torch", "scikit-learn") if k_ in v)
-    st.markdown('<h3>Koleksi &amp; metode</h3><p>195 artikel Wikipedia Bahasa Indonesia bertema kesehatan kulit (hasil crawling Tugas 1, lisensi CC BY-SA 4.0), '
-                '20 query dengan ground truth manual. Pembanding klasik: BM25 (k1=1,2; b=0,75) dan TF-IDF + cosine dari Tugas 2. '
-                'Pengayaan: Hybrid Search dengan Reciprocal Rank Fusion (k=60).</p>'
-                f'<h3>Model embedding</h3><div class="tblwrap"><table class="tbl"><thead><tr><th>kunci</th><th>model</th><th>dim</th><th>chunk</th><th>sumber</th></tr></thead><tbody>{rows}</tbody></table></div>'
-                f'<p class="muted">Pustaka: {ver}</p><h3>Catatan</h3><ul><li>Dokumen dipecah menjadi potongan ±150 kata (model E5) agar tidak terpotong batas input model; skor dokumen = potongan terbaiknya.</li>'
-                '<li>Sistem menghitung kedekatan vektor, bukan memahami makna seperti manusia. Hasil dapat keliru, terutama bila query ambigu.</li>'
-                '<li>Isi koleksi berasal dari Wikipedia dan <b>bukan saran medis</b>.</li></ul>', unsafe_allow_html=True)
-
-st.markdown('<div class="foot">Tugas 3 Temu Kembali Informasi · Ika Kurniati · 202310370311381 · Informatika UMM · Data: Wikipedia ID (CC BY-SA 4.0) · Bukan saran medis</div>', unsafe_allow_html=True)
+    cols = st.columns(len
