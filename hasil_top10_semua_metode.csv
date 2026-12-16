@@ -1,0 +1,1601 @@
+query_id,query,metode,rank,doc_id,judul,skor,relevan
+Q1,obat jerawat,BM25,1,D11,Jerawat,5.09611,1
+Q1,obat jerawat,BM25,2,D8,Jerawat batu,4.95076,1
+Q1,obat jerawat,BM25,3,D45,Asam azelat,4.73304,1
+Q1,obat jerawat,BM25,4,D153,Isotretinoin,4.64563,1
+Q1,obat jerawat,BM25,5,D52,Klindamisin/benzoil peroksida,4.48822,1
+Q1,obat jerawat,BM25,6,D89,Nikotinamida,4.48184,0
+Q1,obat jerawat,BM25,7,D4,Perawatan kulit,4.31061,0
+Q1,obat jerawat,BM25,8,D34,Fluosinolon/hidrokuinon/tretinoin,4.25663,0
+Q1,obat jerawat,BM25,9,D40,Rosasea,3.86145,0
+Q1,obat jerawat,BM25,10,D69,Keratolitik,3.81511,0
+Q2,tabir surya pelindung sinar ultraviolet,BM25,1,D105,Indeks ultraviolet,17.4048,1
+Q2,tabir surya pelindung sinar ultraviolet,BM25,2,D100,Avobenzona,16.16105,1
+Q2,tabir surya pelindung sinar ultraviolet,BM25,3,D18,Oksibenzona,15.51711,1
+Q2,tabir surya pelindung sinar ultraviolet,BM25,4,D108,Oktokrilena,15.25799,1
+Q2,tabir surya pelindung sinar ultraviolet,BM25,5,D4,Perawatan kulit,14.97146,0
+Q2,tabir surya pelindung sinar ultraviolet,BM25,6,D112,Oktil metoksisinamat,12.77651,1
+Q2,tabir surya pelindung sinar ultraviolet,BM25,7,D155,4-metilbenzilidena kamper,11.8379,1
+Q2,tabir surya pelindung sinar ultraviolet,BM25,8,D50,Asam 4-aminobenzoat,10.61706,1
+Q2,tabir surya pelindung sinar ultraviolet,BM25,9,D95,Bedak,10.58012,0
+Q2,tabir surya pelindung sinar ultraviolet,BM25,10,D123,Karsinoma sel skuamosa,10.36873,0
+Q3,infeksi jamur pada kulit,BM25,1,D164,Jamur kuku,5.87924,1
+Q3,infeksi jamur pada kulit,BM25,2,D91,Nistatin,5.63687,1
+Q3,infeksi jamur pada kulit,BM25,3,D110,Mukormikosis,5.58894,1
+Q3,infeksi jamur pada kulit,BM25,4,D46,Infeksi kulit,5.53816,0
+Q3,infeksi jamur pada kulit,BM25,5,D173,Otomikosis,5.53795,1
+Q3,infeksi jamur pada kulit,BM25,6,D20,Tinea kruris,5.26724,1
+Q3,infeksi jamur pada kulit,BM25,7,D59,Dermatomikosis,5.22446,1
+Q3,infeksi jamur pada kulit,BM25,8,D64,Kutu air (penyakit),5.09662,1
+Q3,infeksi jamur pada kulit,BM25,9,D169,Favus,4.68089,1
+Q3,infeksi jamur pada kulit,BM25,10,D90,Kurap,4.59154,1
+Q4,reaksi alergi berat anafilaksis,BM25,1,D15,Anafilaksis,14.67939,1
+Q4,reaksi alergi berat anafilaksis,BM25,2,D7,Alergi,13.41101,1
+Q4,reaksi alergi berat anafilaksis,BM25,3,D48,Erupsi obat,7.45113,0
+Q4,reaksi alergi berat anafilaksis,BM25,4,D35,Sindrom Stevens–Johnson,7.21756,0
+Q4,reaksi alergi berat anafilaksis,BM25,5,D63,Rinitis,7.12075,0
+Q4,reaksi alergi berat anafilaksis,BM25,6,D34,Fluosinolon/hidrokuinon/tretinoin,6.97251,0
+Q4,reaksi alergi berat anafilaksis,BM25,7,D171,Ibuprofen,6.0843,0
+Q4,reaksi alergi berat anafilaksis,BM25,8,D74,Sulfonamida (obat),5.64926,0
+Q4,reaksi alergi berat anafilaksis,BM25,9,D9,Biduran,5.37355,1
+Q4,reaksi alergi berat anafilaksis,BM25,10,D101,Alergi pada anak-anak,5.34087,1
+Q5,pelembap untuk kulit kering,BM25,1,D43,Pelembap,6.42064,1
+Q5,pelembap untuk kulit kering,BM25,2,D93,Xeroderma,6.16077,1
+Q5,pelembap untuk kulit kering,BM25,3,D131,Pelembap bibir,6.1506,1
+Q5,pelembap untuk kulit kering,BM25,4,D4,Perawatan kulit,5.69027,0
+Q5,pelembap untuk kulit kering,BM25,5,D20,Tinea kruris,5.29714,0
+Q5,pelembap untuk kulit kering,BM25,6,D80,Kelenjar minyak,5.27222,0
+Q5,pelembap untuk kulit kering,BM25,7,D82,Eksem,5.2245,0
+Q5,pelembap untuk kulit kering,BM25,8,D166,Etilheksil palmitat,5.1282,0
+Q5,pelembap untuk kulit kering,BM25,9,D67,Dermatitis kontak iritan,5.00363,0
+Q5,pelembap untuk kulit kering,BM25,10,D13,Korneosit,4.9736,0
+Q6,pemutih kulit hiperpigmentasi,BM25,1,D28,arbutin alfa,8.62115,1
+Q6,pemutih kulit hiperpigmentasi,BM25,2,D45,Asam azelat,6.06523,0
+Q6,pemutih kulit hiperpigmentasi,BM25,3,D38,Arbutin,5.64041,1
+Q6,pemutih kulit hiperpigmentasi,BM25,4,D42,Cacar air,5.32646,0
+Q6,pemutih kulit hiperpigmentasi,BM25,5,D22,Pemutih kulit,5.09378,1
+Q6,pemutih kulit hiperpigmentasi,BM25,6,D154,Pemutihan dubur,4.94319,1
+Q6,pemutih kulit hiperpigmentasi,BM25,7,D104,Feniletil resorsinol,4.12434,1
+Q6,pemutih kulit hiperpigmentasi,BM25,8,D56,Karsinoma sel basal,3.9666,0
+Q6,pemutih kulit hiperpigmentasi,BM25,9,D53,Kosmeseutikal,3.68997,0
+Q6,pemutih kulit hiperpigmentasi,BM25,10,D120,Krim balur bercak,3.59483,0
+Q7,kanker kulit karsinoma,BM25,1,D123,Karsinoma sel skuamosa,10.2991,1
+Q7,kanker kulit karsinoma,BM25,2,D56,Karsinoma sel basal,9.30517,1
+Q7,kanker kulit karsinoma,BM25,3,D78,Lapisan basal,8.7817,0
+Q7,kanker kulit karsinoma,BM25,4,D73,Sel Merkel,6.26241,0
+Q7,kanker kulit karsinoma,BM25,5,D153,Isotretinoin,5.73571,0
+Q7,kanker kulit karsinoma,BM25,6,D76,Kanker kulit,4.40314,1
+Q7,kanker kulit karsinoma,BM25,7,D66,Penyakit cangkok melawan inang,4.35744,0
+Q7,kanker kulit karsinoma,BM25,8,D65,Xeroderma pigmentosum,3.67359,1
+Q7,kanker kulit karsinoma,BM25,9,D38,Arbutin,3.41062,0
+Q7,kanker kulit karsinoma,BM25,10,D14,Melanin,3.40682,0
+Q8,lapisan kulit epidermis dermis,BM25,1,D31,Dermis,11.56318,1
+Q8,lapisan kulit epidermis dermis,BM25,2,D6,Kulit manusia,11.56198,1
+Q8,lapisan kulit epidermis dermis,BM25,3,D24,Kulit,10.4278,1
+Q8,lapisan kulit epidermis dermis,BM25,4,D2,Penyakit kulit,10.32146,0
+Q8,lapisan kulit epidermis dermis,BM25,5,D41,Bullous impetigo,8.2404,0
+Q8,lapisan kulit epidermis dermis,BM25,6,D43,Pelembap,7.58455,0
+Q8,lapisan kulit epidermis dermis,BM25,7,D21,Nekrolisis epidermal toksik,7.26263,0
+Q8,lapisan kulit epidermis dermis,BM25,8,D17,Kulit ari,6.40673,1
+Q8,lapisan kulit epidermis dermis,BM25,9,D78,Lapisan basal,6.14742,1
+Q8,lapisan kulit epidermis dermis,BM25,10,D32,Gurat peregangan,6.1052,0
+Q9,melanin pigmen warna kulit,BM25,1,D14,Melanin,11.40186,1
+Q9,melanin pigmen warna kulit,BM25,2,D17,Kulit ari,11.04415,0
+Q9,melanin pigmen warna kulit,BM25,3,D87,Melanosit,9.83364,1
+Q9,melanin pigmen warna kulit,BM25,4,D176,Melanosom,9.71589,1
+Q9,melanin pigmen warna kulit,BM25,5,D162,Lapisan Malpighi,9.10677,0
+Q9,melanin pigmen warna kulit,BM25,6,D56,Karsinoma sel basal,8.70305,0
+Q9,melanin pigmen warna kulit,BM25,7,D2,Penyakit kulit,7.06541,0
+Q9,melanin pigmen warna kulit,BM25,8,D28,arbutin alfa,6.62174,0
+Q9,melanin pigmen warna kulit,BM25,9,D24,Kulit,6.61566,0
+Q9,melanin pigmen warna kulit,BM25,10,D38,Arbutin,6.12726,0
+Q10,riasan wajah lipstik maskara,BM25,1,D10,Kosmetik,9.54375,1
+Q10,riasan wajah lipstik maskara,BM25,2,D184,Maskara,9.07867,1
+Q10,riasan wajah lipstik maskara,BM25,3,D172,Lipstik,8.157,1
+Q10,riasan wajah lipstik maskara,BM25,4,D50,Asam 4-aminobenzoat,8.08067,0
+Q10,riasan wajah lipstik maskara,BM25,5,D152,Pemenda wajah,7.817,1
+Q10,riasan wajah lipstik maskara,BM25,6,D190,Semprotan pengunci riasan,7.59326,1
+Q10,riasan wajah lipstik maskara,BM25,7,D191,Thanakha,6.93158,0
+Q10,riasan wajah lipstik maskara,BM25,8,D106,Perona pipi,6.48172,1
+Q10,riasan wajah lipstik maskara,BM25,9,D163,Celak,6.47227,1
+Q10,riasan wajah lipstik maskara,BM25,10,D139,Krim dingin,5.71923,0
+Q11,kudis tungau gatal,BM25,1,D39,Kudis,17.98467,1
+Q11,kudis tungau gatal,BM25,2,D33,Minyak tea tree,10.92764,0
+Q11,kudis tungau gatal,BM25,3,D142,Alergen,5.8823,0
+Q11,kudis tungau gatal,BM25,4,D149,Penyakit tropis terabaikan,4.35215,0
+Q11,kudis tungau gatal,BM25,5,D64,Kutu air (penyakit),2.98454,0
+Q11,kudis tungau gatal,BM25,6,D16,Alergi air,2.95855,0
+Q11,kudis tungau gatal,BM25,7,D62,Gatal perenang,2.90522,0
+Q11,kudis tungau gatal,BM25,8,D27,Biang keringat,2.78695,0
+Q11,kudis tungau gatal,BM25,9,D82,Eksem,2.72095,0
+Q11,kudis tungau gatal,BM25,10,D94,Panau,2.70865,0
+Q12,penyakit ditularkan nyamuk,BM25,1,D150,Chikungunya,10.52725,1
+Q12,penyakit ditularkan nyamuk,BM25,2,D71,Demam berdarah dengue,10.27876,1
+Q12,penyakit ditularkan nyamuk,BM25,3,D137,Malaria,10.19643,1
+Q12,penyakit ditularkan nyamuk,BM25,4,D187,Pembatasan sosial,6.11285,0
+Q12,penyakit ditularkan nyamuk,BM25,5,D44,Antraks,4.69468,0
+Q12,penyakit ditularkan nyamuk,BM25,6,D169,Favus,4.69039,0
+Q12,penyakit ditularkan nyamuk,BM25,7,D129,Impetigo,4.68904,0
+Q12,penyakit ditularkan nyamuk,BM25,8,D90,Kurap,4.45564,0
+Q12,penyakit ditularkan nyamuk,BM25,9,D75,Teori kuman penyakit,4.43274,0
+Q12,penyakit ditularkan nyamuk,BM25,10,D167,Leptospirosis,4.2664,0
+Q13,ketombe sampo kulit kepala,BM25,1,D58,Ketombe,15.16965,1
+Q13,ketombe sampo kulit kepala,BM25,2,D97,Sampo,13.15436,1
+Q13,ketombe sampo kulit kepala,BM25,3,D53,Kosmeseutikal,9.93647,0
+Q13,ketombe sampo kulit kepala,BM25,4,D116,Deskuamasi,8.68314,0
+Q13,ketombe sampo kulit kepala,BM25,5,D4,Perawatan kulit,8.14568,0
+Q13,ketombe sampo kulit kepala,BM25,6,D169,Favus,7.20095,0
+Q13,ketombe sampo kulit kepala,BM25,7,D69,Keratolitik,6.87378,0
+Q13,ketombe sampo kulit kepala,BM25,8,D33,Minyak tea tree,4.03521,0
+Q13,ketombe sampo kulit kepala,BM25,9,D77,Pantenol,3.86832,0
+Q13,ketombe sampo kulit kepala,BM25,10,D54,Dekspantenol,3.73152,0
+Q14,bisul infeksi bakteri kulit,BM25,1,D83,Bisul,10.18506,1
+Q14,bisul infeksi bakteri kulit,BM25,2,D107,Eritema multiform,8.15014,0
+Q14,bisul infeksi bakteri kulit,BM25,3,D129,Impetigo,7.95674,1
+Q14,bisul infeksi bakteri kulit,BM25,4,D39,Kudis,7.00391,0
+Q14,bisul infeksi bakteri kulit,BM25,5,D119,Furunkel,6.85213,1
+Q14,bisul infeksi bakteri kulit,BM25,6,D44,Antraks,6.39643,0
+Q14,bisul infeksi bakteri kulit,BM25,7,D170,Polikresulen,6.22476,0
+Q14,bisul infeksi bakteri kulit,BM25,8,D160,Bisul gigi,6.10667,0
+Q14,bisul infeksi bakteri kulit,BM25,9,D46,Infeksi kulit,4.80925,1
+Q14,bisul infeksi bakteri kulit,BM25,10,D75,Teori kuman penyakit,4.77915,0
+Q15,dermatitis eksem radang kulit,BM25,1,D61,Dermatitis atopik,8.98573,1
+Q15,dermatitis eksem radang kulit,BM25,2,D82,Eksem,7.35259,1
+Q15,dermatitis eksem radang kulit,BM25,3,D9,Biduran,6.3722,0
+Q15,dermatitis eksem radang kulit,BM25,4,D7,Alergi,6.37086,0
+Q15,dermatitis eksem radang kulit,BM25,5,D46,Infeksi kulit,6.08866,0
+Q15,dermatitis eksem radang kulit,BM25,6,D20,Tinea kruris,5.80038,0
+Q15,dermatitis eksem radang kulit,BM25,7,D3,Keratinosit,5.08119,0
+Q15,dermatitis eksem radang kulit,BM25,8,D67,Dermatitis kontak iritan,4.69424,1
+Q15,dermatitis eksem radang kulit,BM25,9,D96,Tralokinumab,4.62393,0
+Q15,dermatitis eksem radang kulit,BM25,10,D1,Psoriasis,3.98798,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,BM25,1,D12,Pori-pori,15.98893,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,BM25,2,D11,Jerawat,13.96779,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,BM25,3,D19,Komedo,12.13866,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,BM25,4,D2,Penyakit kulit,9.04513,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,BM25,5,D47,Milia,7.91516,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,BM25,6,D52,Klindamisin/benzoil peroksida,7.26424,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,BM25,7,D25,Minyak bayi,7.03465,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,BM25,8,D17,Kulit ari,6.60177,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,BM25,9,D85,Masker wajah,5.19999,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,BM25,10,D86,Peluluran,4.81671,0
+Q17,penyakit akibat gigitan serangga,BM25,1,D9,Biduran,11.01011,0
+Q17,penyakit akibat gigitan serangga,BM25,2,D122,Kutu kasur,10.57233,1
+Q17,penyakit akibat gigitan serangga,BM25,3,D15,Anafilaksis,9.48044,0
+Q17,penyakit akibat gigitan serangga,BM25,4,D33,Minyak tea tree,8.226,0
+Q17,penyakit akibat gigitan serangga,BM25,5,D137,Malaria,8.15615,1
+Q17,penyakit akibat gigitan serangga,BM25,6,D71,Demam berdarah dengue,7.62759,1
+Q17,penyakit akibat gigitan serangga,BM25,7,D44,Antraks,7.36061,0
+Q17,penyakit akibat gigitan serangga,BM25,8,D7,Alergi,6.55963,0
+Q17,penyakit akibat gigitan serangga,BM25,9,D150,Chikungunya,5.57234,1
+Q17,penyakit akibat gigitan serangga,BM25,10,D149,Penyakit tropis terabaikan,5.43725,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,BM25,1,D34,Fluosinolon/hidrokuinon/tretinoin,9.797,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,BM25,2,D21,Nekrolisis epidermal toksik,9.55288,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,BM25,3,D66,Penyakit cangkok melawan inang,7.5966,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,BM25,4,D48,Erupsi obat,7.34234,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,BM25,5,D35,Sindrom Stevens–Johnson,7.08658,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,BM25,6,D8,Jerawat batu,6.93011,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,BM25,7,D4,Perawatan kulit,6.86333,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,BM25,8,D58,Ketombe,6.82714,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,BM25,9,D93,Xeroderma,6.72887,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,BM25,10,D1,Psoriasis,6.60463,0
+Q19,bagaimana tubuh mengeluarkan keringat,BM25,1,D24,Kulit,7.88531,0
+Q19,bagaimana tubuh mengeluarkan keringat,BM25,2,D80,Kelenjar minyak,7.63103,0
+Q19,bagaimana tubuh mengeluarkan keringat,BM25,3,D179,Hematidrosis,7.56168,1
+Q19,bagaimana tubuh mengeluarkan keringat,BM25,4,D186,Kelenjar keringat,7.39673,1
+Q19,bagaimana tubuh mengeluarkan keringat,BM25,5,D27,Biang keringat,7.33863,1
+Q19,bagaimana tubuh mengeluarkan keringat,BM25,6,D36,Mantel asam,5.61592,0
+Q19,bagaimana tubuh mengeluarkan keringat,BM25,7,D2,Penyakit kulit,5.24252,0
+Q19,bagaimana tubuh mengeluarkan keringat,BM25,8,D88,Hipodermis,4.60853,0
+Q19,bagaimana tubuh mengeluarkan keringat,BM25,9,D6,Kulit manusia,4.55803,0
+Q19,bagaimana tubuh mengeluarkan keringat,BM25,10,D31,Dermis,4.37309,0
+Q20,merawat kulit bayi yang baru lahir,BM25,1,D185,Vernix caseosa,10.42259,1
+Q20,merawat kulit bayi yang baru lahir,BM25,2,D41,Bullous impetigo,10.0102,0
+Q20,merawat kulit bayi yang baru lahir,BM25,3,D25,Minyak bayi,9.72198,1
+Q20,merawat kulit bayi yang baru lahir,BM25,4,D126,Radang paru-paru,9.31346,0
+Q20,merawat kulit bayi yang baru lahir,BM25,5,D134,Sindrom cutis laxa,9.28614,0
+Q20,merawat kulit bayi yang baru lahir,BM25,6,D47,Milia,8.67823,1
+Q20,merawat kulit bayi yang baru lahir,BM25,7,D135,Neurofibromatosis,7.32689,0
+Q20,merawat kulit bayi yang baru lahir,BM25,8,D2,Penyakit kulit,6.98581,0
+Q20,merawat kulit bayi yang baru lahir,BM25,9,D137,Malaria,6.88436,0
+Q20,merawat kulit bayi yang baru lahir,BM25,10,D51,Koproporfiria herediter,6.21404,0
+Q1,obat jerawat,TF-IDF,1,D11,Jerawat,0.61077,1
+Q1,obat jerawat,TF-IDF,2,D8,Jerawat batu,0.38561,1
+Q1,obat jerawat,TF-IDF,3,D153,Isotretinoin,0.17887,1
+Q1,obat jerawat,TF-IDF,4,D4,Perawatan kulit,0.14783,0
+Q1,obat jerawat,TF-IDF,5,D45,Asam azelat,0.12647,1
+Q1,obat jerawat,TF-IDF,6,D34,Fluosinolon/hidrokuinon/tretinoin,0.11679,0
+Q1,obat jerawat,TF-IDF,7,D48,Erupsi obat,0.08928,0
+Q1,obat jerawat,TF-IDF,8,D52,Klindamisin/benzoil peroksida,0.07464,1
+Q1,obat jerawat,TF-IDF,9,D174,Eritema,0.07336,0
+Q1,obat jerawat,TF-IDF,10,D89,Nikotinamida,0.06998,0
+Q2,tabir surya pelindung sinar ultraviolet,TF-IDF,1,D4,Perawatan kulit,0.31545,0
+Q2,tabir surya pelindung sinar ultraviolet,TF-IDF,2,D105,Indeks ultraviolet,0.2885,1
+Q2,tabir surya pelindung sinar ultraviolet,TF-IDF,3,D18,Oksibenzona,0.20938,1
+Q2,tabir surya pelindung sinar ultraviolet,TF-IDF,4,D108,Oktokrilena,0.16523,1
+Q2,tabir surya pelindung sinar ultraviolet,TF-IDF,5,D65,Xeroderma pigmentosum,0.14432,0
+Q2,tabir surya pelindung sinar ultraviolet,TF-IDF,6,D100,Avobenzona,0.14116,1
+Q2,tabir surya pelindung sinar ultraviolet,TF-IDF,7,D123,Karsinoma sel skuamosa,0.12854,0
+Q2,tabir surya pelindung sinar ultraviolet,TF-IDF,8,D112,Oktil metoksisinamat,0.12744,1
+Q2,tabir surya pelindung sinar ultraviolet,TF-IDF,9,D155,4-metilbenzilidena kamper,0.11146,1
+Q2,tabir surya pelindung sinar ultraviolet,TF-IDF,10,D114,Penggelapan kulit tanpa matahari,0.10879,0
+Q3,infeksi jamur pada kulit,TF-IDF,1,D164,Jamur kuku,0.33822,1
+Q3,infeksi jamur pada kulit,TF-IDF,2,D46,Infeksi kulit,0.2978,0
+Q3,infeksi jamur pada kulit,TF-IDF,3,D110,Mukormikosis,0.19736,1
+Q3,infeksi jamur pada kulit,TF-IDF,4,D64,Kutu air (penyakit),0.18308,1
+Q3,infeksi jamur pada kulit,TF-IDF,5,D194,Tinea kapitis,0.12293,1
+Q3,infeksi jamur pada kulit,TF-IDF,6,D173,Otomikosis,0.12235,1
+Q3,infeksi jamur pada kulit,TF-IDF,7,D20,Tinea kruris,0.11963,1
+Q3,infeksi jamur pada kulit,TF-IDF,8,D59,Dermatomikosis,0.11874,1
+Q3,infeksi jamur pada kulit,TF-IDF,9,D91,Nistatin,0.11604,1
+Q3,infeksi jamur pada kulit,TF-IDF,10,D169,Favus,0.08323,1
+Q4,reaksi alergi berat anafilaksis,TF-IDF,1,D15,Anafilaksis,0.74894,1
+Q4,reaksi alergi berat anafilaksis,TF-IDF,2,D7,Alergi,0.3623,1
+Q4,reaksi alergi berat anafilaksis,TF-IDF,3,D101,Alergi pada anak-anak,0.26671,1
+Q4,reaksi alergi berat anafilaksis,TF-IDF,4,D16,Alergi air,0.12431,0
+Q4,reaksi alergi berat anafilaksis,TF-IDF,5,D63,Rinitis,0.11901,0
+Q4,reaksi alergi berat anafilaksis,TF-IDF,6,D74,Sulfonamida (obat),0.08877,0
+Q4,reaksi alergi berat anafilaksis,TF-IDF,7,D34,Fluosinolon/hidrokuinon/tretinoin,0.0838,0
+Q4,reaksi alergi berat anafilaksis,TF-IDF,8,D35,Sindrom Stevens–Johnson,0.07733,0
+Q4,reaksi alergi berat anafilaksis,TF-IDF,9,D48,Erupsi obat,0.07246,0
+Q4,reaksi alergi berat anafilaksis,TF-IDF,10,D142,Alergen,0.07231,1
+Q5,pelembap untuk kulit kering,TF-IDF,1,D43,Pelembap,0.45544,1
+Q5,pelembap untuk kulit kering,TF-IDF,2,D131,Pelembap bibir,0.25154,1
+Q5,pelembap untuk kulit kering,TF-IDF,3,D93,Xeroderma,0.20129,1
+Q5,pelembap untuk kulit kering,TF-IDF,4,D4,Perawatan kulit,0.17393,0
+Q5,pelembap untuk kulit kering,TF-IDF,5,D82,Eksem,0.10316,0
+Q5,pelembap untuk kulit kering,TF-IDF,6,D80,Kelenjar minyak,0.09619,0
+Q5,pelembap untuk kulit kering,TF-IDF,7,D153,Isotretinoin,0.08389,0
+Q5,pelembap untuk kulit kering,TF-IDF,8,D20,Tinea kruris,0.07518,0
+Q5,pelembap untuk kulit kering,TF-IDF,9,D85,Masker wajah,0.07307,0
+Q5,pelembap untuk kulit kering,TF-IDF,10,D13,Korneosit,0.06494,0
+Q6,pemutih kulit hiperpigmentasi,TF-IDF,1,D22,Pemutih kulit,0.25019,1
+Q6,pemutih kulit hiperpigmentasi,TF-IDF,2,D154,Pemutihan dubur,0.14891,1
+Q6,pemutih kulit hiperpigmentasi,TF-IDF,3,D28,arbutin alfa,0.09191,1
+Q6,pemutih kulit hiperpigmentasi,TF-IDF,4,D38,Arbutin,0.08194,1
+Q6,pemutih kulit hiperpigmentasi,TF-IDF,5,D104,Feniletil resorsinol,0.04363,1
+Q6,pemutih kulit hiperpigmentasi,TF-IDF,6,D42,Cacar air,0.04083,0
+Q6,pemutih kulit hiperpigmentasi,TF-IDF,7,D120,Krim balur bercak,0.0373,0
+Q6,pemutih kulit hiperpigmentasi,TF-IDF,8,D45,Asam azelat,0.03536,0
+Q6,pemutih kulit hiperpigmentasi,TF-IDF,9,D56,Karsinoma sel basal,0.03123,0
+Q6,pemutih kulit hiperpigmentasi,TF-IDF,10,D51,Koproporfiria herediter,0.02941,0
+Q7,kanker kulit karsinoma,TF-IDF,1,D123,Karsinoma sel skuamosa,0.45344,1
+Q7,kanker kulit karsinoma,TF-IDF,2,D56,Karsinoma sel basal,0.3436,1
+Q7,kanker kulit karsinoma,TF-IDF,3,D76,Kanker kulit,0.21913,1
+Q7,kanker kulit karsinoma,TF-IDF,4,D153,Isotretinoin,0.15348,0
+Q7,kanker kulit karsinoma,TF-IDF,5,D78,Lapisan basal,0.1524,0
+Q7,kanker kulit karsinoma,TF-IDF,6,D65,Xeroderma pigmentosum,0.04074,1
+Q7,kanker kulit karsinoma,TF-IDF,7,D73,Sel Merkel,0.03987,0
+Q7,kanker kulit karsinoma,TF-IDF,8,D114,Penggelapan kulit tanpa matahari,0.03703,0
+Q7,kanker kulit karsinoma,TF-IDF,9,D102,Eritroderma,0.03499,0
+Q7,kanker kulit karsinoma,TF-IDF,10,D4,Perawatan kulit,0.0345,0
+Q8,lapisan kulit epidermis dermis,TF-IDF,1,D31,Dermis,0.54671,1
+Q8,lapisan kulit epidermis dermis,TF-IDF,2,D6,Kulit manusia,0.51725,1
+Q8,lapisan kulit epidermis dermis,TF-IDF,3,D24,Kulit,0.32277,1
+Q8,lapisan kulit epidermis dermis,TF-IDF,4,D2,Penyakit kulit,0.24475,0
+Q8,lapisan kulit epidermis dermis,TF-IDF,5,D17,Kulit ari,0.20409,1
+Q8,lapisan kulit epidermis dermis,TF-IDF,6,D3,Keratinosit,0.14441,0
+Q8,lapisan kulit epidermis dermis,TF-IDF,7,D88,Hipodermis,0.11798,1
+Q8,lapisan kulit epidermis dermis,TF-IDF,8,D78,Lapisan basal,0.11493,1
+Q8,lapisan kulit epidermis dermis,TF-IDF,9,D29,Stratum korneum,0.10798,1
+Q8,lapisan kulit epidermis dermis,TF-IDF,10,D43,Pelembap,0.07671,0
+Q9,melanin pigmen warna kulit,TF-IDF,1,D14,Melanin,0.44893,1
+Q9,melanin pigmen warna kulit,TF-IDF,2,D17,Kulit ari,0.30267,0
+Q9,melanin pigmen warna kulit,TF-IDF,3,D87,Melanosit,0.28761,1
+Q9,melanin pigmen warna kulit,TF-IDF,4,D176,Melanosom,0.1828,1
+Q9,melanin pigmen warna kulit,TF-IDF,5,D28,arbutin alfa,0.14946,0
+Q9,melanin pigmen warna kulit,TF-IDF,6,D162,Lapisan Malpighi,0.12076,0
+Q9,melanin pigmen warna kulit,TF-IDF,7,D22,Pemutih kulit,0.11509,0
+Q9,melanin pigmen warna kulit,TF-IDF,8,D138,Pewarnaan rambut,0.09711,0
+Q9,melanin pigmen warna kulit,TF-IDF,9,D56,Karsinoma sel basal,0.08807,0
+Q9,melanin pigmen warna kulit,TF-IDF,10,D38,Arbutin,0.08734,0
+Q10,riasan wajah lipstik maskara,TF-IDF,1,D184,Maskara,0.55586,1
+Q10,riasan wajah lipstik maskara,TF-IDF,2,D172,Lipstik,0.30234,1
+Q10,riasan wajah lipstik maskara,TF-IDF,3,D190,Semprotan pengunci riasan,0.19884,1
+Q10,riasan wajah lipstik maskara,TF-IDF,4,D152,Pemenda wajah,0.1207,1
+Q10,riasan wajah lipstik maskara,TF-IDF,5,D151,Kosmetologi,0.11783,0
+Q10,riasan wajah lipstik maskara,TF-IDF,6,D10,Kosmetik,0.09439,1
+Q10,riasan wajah lipstik maskara,TF-IDF,7,D85,Masker wajah,0.07591,0
+Q10,riasan wajah lipstik maskara,TF-IDF,8,D163,Celak,0.03993,1
+Q10,riasan wajah lipstik maskara,TF-IDF,9,D143,Kilap bibir,0.03905,1
+Q10,riasan wajah lipstik maskara,TF-IDF,10,D191,Thanakha,0.03499,0
+Q11,kudis tungau gatal,TF-IDF,1,D39,Kudis,0.55979,1
+Q11,kudis tungau gatal,TF-IDF,2,D142,Alergen,0.0923,0
+Q11,kudis tungau gatal,TF-IDF,3,D16,Alergi air,0.07579,0
+Q11,kudis tungau gatal,TF-IDF,4,D64,Kutu air (penyakit),0.06558,0
+Q11,kudis tungau gatal,TF-IDF,5,D33,Minyak tea tree,0.05962,0
+Q11,kudis tungau gatal,TF-IDF,6,D62,Gatal perenang,0.04562,0
+Q11,kudis tungau gatal,TF-IDF,7,D149,Penyakit tropis terabaikan,0.02707,0
+Q11,kudis tungau gatal,TF-IDF,8,D82,Eksem,0.02647,0
+Q11,kudis tungau gatal,TF-IDF,9,D27,Biang keringat,0.02321,0
+Q11,kudis tungau gatal,TF-IDF,10,D20,Tinea kruris,0.02305,0
+Q12,penyakit ditularkan nyamuk,TF-IDF,1,D137,Malaria,0.24248,1
+Q12,penyakit ditularkan nyamuk,TF-IDF,2,D150,Chikungunya,0.20294,1
+Q12,penyakit ditularkan nyamuk,TF-IDF,3,D71,Demam berdarah dengue,0.18157,1
+Q12,penyakit ditularkan nyamuk,TF-IDF,4,D129,Impetigo,0.0836,0
+Q12,penyakit ditularkan nyamuk,TF-IDF,5,D187,Pembatasan sosial,0.08233,0
+Q12,penyakit ditularkan nyamuk,TF-IDF,6,D75,Teori kuman penyakit,0.08002,0
+Q12,penyakit ditularkan nyamuk,TF-IDF,7,D169,Favus,0.07716,0
+Q12,penyakit ditularkan nyamuk,TF-IDF,8,D44,Antraks,0.05334,0
+Q12,penyakit ditularkan nyamuk,TF-IDF,9,D90,Kurap,0.04455,0
+Q12,penyakit ditularkan nyamuk,TF-IDF,10,D194,Tinea kapitis,0.04172,0
+Q13,ketombe sampo kulit kepala,TF-IDF,1,D58,Ketombe,0.68865,1
+Q13,ketombe sampo kulit kepala,TF-IDF,2,D97,Sampo,0.59649,1
+Q13,ketombe sampo kulit kepala,TF-IDF,3,D116,Deskuamasi,0.16928,0
+Q13,ketombe sampo kulit kepala,TF-IDF,4,D4,Perawatan kulit,0.09363,0
+Q13,ketombe sampo kulit kepala,TF-IDF,5,D169,Favus,0.08451,0
+Q13,ketombe sampo kulit kepala,TF-IDF,6,D53,Kosmeseutikal,0.08216,0
+Q13,ketombe sampo kulit kepala,TF-IDF,7,D69,Keratolitik,0.06111,0
+Q13,ketombe sampo kulit kepala,TF-IDF,8,D77,Pantenol,0.0208,0
+Q13,ketombe sampo kulit kepala,TF-IDF,9,D54,Dekspantenol,0.02003,0
+Q13,ketombe sampo kulit kepala,TF-IDF,10,D168,Alantoin,0.01812,0
+Q14,bisul infeksi bakteri kulit,TF-IDF,1,D83,Bisul,0.37997,1
+Q14,bisul infeksi bakteri kulit,TF-IDF,2,D46,Infeksi kulit,0.15001,1
+Q14,bisul infeksi bakteri kulit,TF-IDF,3,D107,Eritema multiform,0.10505,0
+Q14,bisul infeksi bakteri kulit,TF-IDF,4,D129,Impetigo,0.09802,1
+Q14,bisul infeksi bakteri kulit,TF-IDF,5,D160,Bisul gigi,0.08701,0
+Q14,bisul infeksi bakteri kulit,TF-IDF,6,D170,Polikresulen,0.08557,0
+Q14,bisul infeksi bakteri kulit,TF-IDF,7,D119,Furunkel,0.07721,1
+Q14,bisul infeksi bakteri kulit,TF-IDF,8,D167,Leptospirosis,0.07088,0
+Q14,bisul infeksi bakteri kulit,TF-IDF,9,D11,Jerawat,0.06231,0
+Q14,bisul infeksi bakteri kulit,TF-IDF,10,D156,Gastroenteritis,0.06054,0
+Q15,dermatitis eksem radang kulit,TF-IDF,1,D82,Eksem,0.60453,1
+Q15,dermatitis eksem radang kulit,TF-IDF,2,D96,Tralokinumab,0.0856,0
+Q15,dermatitis eksem radang kulit,TF-IDF,3,D67,Dermatitis kontak iritan,0.08064,1
+Q15,dermatitis eksem radang kulit,TF-IDF,4,D61,Dermatitis atopik,0.07832,1
+Q15,dermatitis eksem radang kulit,TF-IDF,5,D46,Infeksi kulit,0.05306,0
+Q15,dermatitis eksem radang kulit,TF-IDF,6,D148,Tenoksikam,0.04891,0
+Q15,dermatitis eksem radang kulit,TF-IDF,7,D7,Alergi,0.0469,0
+Q15,dermatitis eksem radang kulit,TF-IDF,8,D119,Furunkel,0.04398,0
+Q15,dermatitis eksem radang kulit,TF-IDF,9,D20,Tinea kruris,0.04111,0
+Q15,dermatitis eksem radang kulit,TF-IDF,10,D23,Penyakit autoimun kulit,0.03494,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,TF-IDF,1,D12,Pori-pori,0.8419,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,TF-IDF,2,D11,Jerawat,0.26727,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,TF-IDF,3,D25,Minyak bayi,0.17899,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,TF-IDF,4,D19,Komedo,0.14179,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,TF-IDF,5,D195,Minyak jojoba,0.10715,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,TF-IDF,6,D17,Kulit ari,0.10014,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,TF-IDF,7,D2,Penyakit kulit,0.09876,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,TF-IDF,8,D33,Minyak tea tree,0.09054,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,TF-IDF,9,D85,Masker wajah,0.08925,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,TF-IDF,10,D80,Kelenjar minyak,0.08178,1
+Q17,penyakit akibat gigitan serangga,TF-IDF,1,D122,Kutu kasur,0.35546,1
+Q17,penyakit akibat gigitan serangga,TF-IDF,2,D9,Biduran,0.09641,0
+Q17,penyakit akibat gigitan serangga,TF-IDF,3,D15,Anafilaksis,0.07018,0
+Q17,penyakit akibat gigitan serangga,TF-IDF,4,D142,Alergen,0.05564,0
+Q17,penyakit akibat gigitan serangga,TF-IDF,5,D147,Faringitis streptokokus,0.05312,0
+Q17,penyakit akibat gigitan serangga,TF-IDF,6,D137,Malaria,0.05298,1
+Q17,penyakit akibat gigitan serangga,TF-IDF,7,D71,Demam berdarah dengue,0.05266,1
+Q17,penyakit akibat gigitan serangga,TF-IDF,8,D149,Penyakit tropis terabaikan,0.05211,0
+Q17,penyakit akibat gigitan serangga,TF-IDF,9,D75,Teori kuman penyakit,0.05028,0
+Q17,penyakit akibat gigitan serangga,TF-IDF,10,D44,Antraks,0.03991,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,TF-IDF,1,D58,Ketombe,0.14859,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,TF-IDF,2,D48,Erupsi obat,0.13693,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,TF-IDF,3,D34,Fluosinolon/hidrokuinon/tretinoin,0.13307,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,TF-IDF,4,D93,Xeroderma,0.09356,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,TF-IDF,5,D74,Sulfonamida (obat),0.08654,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,TF-IDF,6,D21,Nekrolisis epidermal toksik,0.08325,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,TF-IDF,7,D35,Sindrom Stevens–Johnson,0.07631,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,TF-IDF,8,D4,Perawatan kulit,0.07402,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,TF-IDF,9,D7,Alergi,0.06606,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,TF-IDF,10,D86,Peluluran,0.06272,0
+Q19,bagaimana tubuh mengeluarkan keringat,TF-IDF,1,D27,Biang keringat,0.41489,1
+Q19,bagaimana tubuh mengeluarkan keringat,TF-IDF,2,D179,Hematidrosis,0.35681,1
+Q19,bagaimana tubuh mengeluarkan keringat,TF-IDF,3,D186,Kelenjar keringat,0.29649,1
+Q19,bagaimana tubuh mengeluarkan keringat,TF-IDF,4,D24,Kulit,0.28369,0
+Q19,bagaimana tubuh mengeluarkan keringat,TF-IDF,5,D80,Kelenjar minyak,0.23932,0
+Q19,bagaimana tubuh mengeluarkan keringat,TF-IDF,6,D94,Panau,0.08935,0
+Q19,bagaimana tubuh mengeluarkan keringat,TF-IDF,7,D6,Kulit manusia,0.0776,0
+Q19,bagaimana tubuh mengeluarkan keringat,TF-IDF,8,D36,Mantel asam,0.07734,0
+Q19,bagaimana tubuh mengeluarkan keringat,TF-IDF,9,D88,Hipodermis,0.07549,0
+Q19,bagaimana tubuh mengeluarkan keringat,TF-IDF,10,D2,Penyakit kulit,0.06722,0
+Q20,merawat kulit bayi yang baru lahir,TF-IDF,1,D185,Vernix caseosa,0.30471,1
+Q20,merawat kulit bayi yang baru lahir,TF-IDF,2,D25,Minyak bayi,0.21184,1
+Q20,merawat kulit bayi yang baru lahir,TF-IDF,3,D2,Penyakit kulit,0.1093,0
+Q20,merawat kulit bayi yang baru lahir,TF-IDF,4,D57,Ruam popok,0.06917,1
+Q20,merawat kulit bayi yang baru lahir,TF-IDF,5,D126,Radang paru-paru,0.06839,0
+Q20,merawat kulit bayi yang baru lahir,TF-IDF,6,D41,Bullous impetigo,0.0652,0
+Q20,merawat kulit bayi yang baru lahir,TF-IDF,7,D134,Sindrom cutis laxa,0.06222,0
+Q20,merawat kulit bayi yang baru lahir,TF-IDF,8,D153,Isotretinoin,0.03761,0
+Q20,merawat kulit bayi yang baru lahir,TF-IDF,9,D135,Neurofibromatosis,0.03628,0
+Q20,merawat kulit bayi yang baru lahir,TF-IDF,10,D47,Milia,0.03451,1
+Q1,obat jerawat,Semantic e5-small,1,D52,Klindamisin/benzoil peroksida,0.88539,1
+Q1,obat jerawat,Semantic e5-small,2,D8,Jerawat batu,0.88095,1
+Q1,obat jerawat,Semantic e5-small,3,D89,Nikotinamida,0.87984,0
+Q1,obat jerawat,Semantic e5-small,4,D11,Jerawat,0.87887,1
+Q1,obat jerawat,Semantic e5-small,5,D69,Keratolitik,0.87597,0
+Q1,obat jerawat,Semantic e5-small,6,D171,Ibuprofen,0.87473,0
+Q1,obat jerawat,Semantic e5-small,7,D45,Asam azelat,0.87342,1
+Q1,obat jerawat,Semantic e5-small,8,D153,Isotretinoin,0.87296,1
+Q1,obat jerawat,Semantic e5-small,9,D121,Bisabolol,0.87115,0
+Q1,obat jerawat,Semantic e5-small,10,D48,Erupsi obat,0.86875,0
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-small,1,D4,Perawatan kulit,0.90202,0
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-small,2,D100,Avobenzona,0.89183,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-small,3,D105,Indeks ultraviolet,0.88849,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-small,4,D18,Oksibenzona,0.87583,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-small,5,D112,Oktil metoksisinamat,0.87443,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-small,6,D108,Oktokrilena,0.86979,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-small,7,D50,Asam 4-aminobenzoat,0.86868,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-small,8,D114,Penggelapan kulit tanpa matahari,0.86263,0
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-small,9,D26,Petrolatum,0.86186,0
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-small,10,D155,4-metilbenzilidena kamper,0.85835,1
+Q3,infeksi jamur pada kulit,Semantic e5-small,1,D46,Infeksi kulit,0.9147,0
+Q3,infeksi jamur pada kulit,Semantic e5-small,2,D90,Kurap,0.89417,1
+Q3,infeksi jamur pada kulit,Semantic e5-small,3,D164,Jamur kuku,0.89186,1
+Q3,infeksi jamur pada kulit,Semantic e5-small,4,D20,Tinea kruris,0.88641,1
+Q3,infeksi jamur pada kulit,Semantic e5-small,5,D194,Tinea kapitis,0.88302,1
+Q3,infeksi jamur pada kulit,Semantic e5-small,6,D64,Kutu air (penyakit),0.8826,1
+Q3,infeksi jamur pada kulit,Semantic e5-small,7,D59,Dermatomikosis,0.88195,1
+Q3,infeksi jamur pada kulit,Semantic e5-small,8,D94,Panau,0.88049,1
+Q3,infeksi jamur pada kulit,Semantic e5-small,9,D110,Mukormikosis,0.88025,1
+Q3,infeksi jamur pada kulit,Semantic e5-small,10,D125,Frambusia,0.87303,0
+Q4,reaksi alergi berat anafilaksis,Semantic e5-small,1,D15,Anafilaksis,0.90851,1
+Q4,reaksi alergi berat anafilaksis,Semantic e5-small,2,D7,Alergi,0.89404,1
+Q4,reaksi alergi berat anafilaksis,Semantic e5-small,3,D74,Sulfonamida (obat),0.87125,0
+Q4,reaksi alergi berat anafilaksis,Semantic e5-small,4,D63,Rinitis,0.86475,0
+Q4,reaksi alergi berat anafilaksis,Semantic e5-small,5,D171,Ibuprofen,0.86414,0
+Q4,reaksi alergi berat anafilaksis,Semantic e5-small,6,D48,Erupsi obat,0.86283,0
+Q4,reaksi alergi berat anafilaksis,Semantic e5-small,7,D142,Alergen,0.85546,1
+Q4,reaksi alergi berat anafilaksis,Semantic e5-small,8,D101,Alergi pada anak-anak,0.85273,1
+Q4,reaksi alergi berat anafilaksis,Semantic e5-small,9,D61,Dermatitis atopik,0.85246,0
+Q4,reaksi alergi berat anafilaksis,Semantic e5-small,10,D44,Antraks,0.85091,0
+Q5,pelembap untuk kulit kering,Semantic e5-small,1,D43,Pelembap,0.90351,1
+Q5,pelembap untuk kulit kering,Semantic e5-small,2,D4,Perawatan kulit,0.88524,0
+Q5,pelembap untuk kulit kering,Semantic e5-small,3,D93,Xeroderma,0.87428,1
+Q5,pelembap untuk kulit kering,Semantic e5-small,4,D131,Pelembap bibir,0.8705,1
+Q5,pelembap untuk kulit kering,Semantic e5-small,5,D24,Kulit,0.86995,0
+Q5,pelembap untuk kulit kering,Semantic e5-small,6,D80,Kelenjar minyak,0.86694,0
+Q5,pelembap untuk kulit kering,Semantic e5-small,7,D13,Korneosit,0.86673,0
+Q5,pelembap untuk kulit kering,Semantic e5-small,8,D82,Eksem,0.86233,0
+Q5,pelembap untuk kulit kering,Semantic e5-small,9,D22,Pemutih kulit,0.86115,0
+Q5,pelembap untuk kulit kering,Semantic e5-small,10,D58,Ketombe,0.86111,0
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-small,1,D30,Porfiria,0.8876,0
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-small,2,D22,Pemutih kulit,0.88397,1
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-small,3,D65,Xeroderma pigmentosum,0.87317,0
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-small,4,D51,Koproporfiria herediter,0.86749,0
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-small,5,D13,Korneosit,0.8657,0
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-small,6,D28,arbutin alfa,0.86409,1
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-small,7,D3,Keratinosit,0.86365,0
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-small,8,D53,Kosmeseutikal,0.86293,0
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-small,9,D154,Pemutihan dubur,0.8627,1
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-small,10,D6,Kulit manusia,0.8626,0
+Q7,kanker kulit karsinoma,Semantic e5-small,1,D123,Karsinoma sel skuamosa,0.90398,1
+Q7,kanker kulit karsinoma,Semantic e5-small,2,D56,Karsinoma sel basal,0.89935,1
+Q7,kanker kulit karsinoma,Semantic e5-small,3,D76,Kanker kulit,0.89006,1
+Q7,kanker kulit karsinoma,Semantic e5-small,4,D78,Lapisan basal,0.88796,0
+Q7,kanker kulit karsinoma,Semantic e5-small,5,D65,Xeroderma pigmentosum,0.88054,1
+Q7,kanker kulit karsinoma,Semantic e5-small,6,D66,Penyakit cangkok melawan inang,0.86481,0
+Q7,kanker kulit karsinoma,Semantic e5-small,7,D4,Perawatan kulit,0.86063,0
+Q7,kanker kulit karsinoma,Semantic e5-small,8,D6,Kulit manusia,0.85758,0
+Q7,kanker kulit karsinoma,Semantic e5-small,9,D102,Eritroderma,0.85583,0
+Q7,kanker kulit karsinoma,Semantic e5-small,10,D2,Penyakit kulit,0.85293,0
+Q8,lapisan kulit epidermis dermis,Semantic e5-small,1,D6,Kulit manusia,0.91687,1
+Q8,lapisan kulit epidermis dermis,Semantic e5-small,2,D31,Dermis,0.91501,1
+Q8,lapisan kulit epidermis dermis,Semantic e5-small,3,D2,Penyakit kulit,0.90635,0
+Q8,lapisan kulit epidermis dermis,Semantic e5-small,4,D17,Kulit ari,0.90253,1
+Q8,lapisan kulit epidermis dermis,Semantic e5-small,5,D24,Kulit,0.90195,1
+Q8,lapisan kulit epidermis dermis,Semantic e5-small,6,D29,Stratum korneum,0.88474,1
+Q8,lapisan kulit epidermis dermis,Semantic e5-small,7,D13,Korneosit,0.88212,0
+Q8,lapisan kulit epidermis dermis,Semantic e5-small,8,D3,Keratinosit,0.88106,0
+Q8,lapisan kulit epidermis dermis,Semantic e5-small,9,D88,Hipodermis,0.8797,1
+Q8,lapisan kulit epidermis dermis,Semantic e5-small,10,D41,Bullous impetigo,0.87276,0
+Q9,melanin pigmen warna kulit,Semantic e5-small,1,D14,Melanin,0.89713,1
+Q9,melanin pigmen warna kulit,Semantic e5-small,2,D87,Melanosit,0.89579,1
+Q9,melanin pigmen warna kulit,Semantic e5-small,3,D17,Kulit ari,0.88209,0
+Q9,melanin pigmen warna kulit,Semantic e5-small,4,D176,Melanosom,0.88189,1
+Q9,melanin pigmen warna kulit,Semantic e5-small,5,D6,Kulit manusia,0.87242,0
+Q9,melanin pigmen warna kulit,Semantic e5-small,6,D22,Pemutih kulit,0.86487,0
+Q9,melanin pigmen warna kulit,Semantic e5-small,7,D162,Lapisan Malpighi,0.86242,0
+Q9,melanin pigmen warna kulit,Semantic e5-small,8,D106,Perona pipi,0.85792,0
+Q9,melanin pigmen warna kulit,Semantic e5-small,9,D23,Penyakit autoimun kulit,0.85712,0
+Q9,melanin pigmen warna kulit,Semantic e5-small,10,D24,Kulit,0.85575,0
+Q10,riasan wajah lipstik maskara,Semantic e5-small,1,D172,Lipstik,0.85128,1
+Q10,riasan wajah lipstik maskara,Semantic e5-small,2,D184,Maskara,0.84765,1
+Q10,riasan wajah lipstik maskara,Semantic e5-small,3,D85,Masker wajah,0.84525,0
+Q10,riasan wajah lipstik maskara,Semantic e5-small,4,D161,Bubuk kerlip,0.83715,1
+Q10,riasan wajah lipstik maskara,Semantic e5-small,5,D133,Influenza,0.83699,0
+Q10,riasan wajah lipstik maskara,Semantic e5-small,6,D152,Pemenda wajah,0.83688,1
+Q10,riasan wajah lipstik maskara,Semantic e5-small,7,D131,Pelembap bibir,0.83458,0
+Q10,riasan wajah lipstik maskara,Semantic e5-small,8,D10,Kosmetik,0.83445,1
+Q10,riasan wajah lipstik maskara,Semantic e5-small,9,D181,Kasai Bisa,0.83443,0
+Q10,riasan wajah lipstik maskara,Semantic e5-small,10,D190,Semprotan pengunci riasan,0.83414,1
+Q11,kudis tungau gatal,Semantic e5-small,1,D39,Kudis,0.88739,1
+Q11,kudis tungau gatal,Semantic e5-small,2,D64,Kutu air (penyakit),0.85222,0
+Q11,kudis tungau gatal,Semantic e5-small,3,D27,Biang keringat,0.85069,0
+Q11,kudis tungau gatal,Semantic e5-small,4,D62,Gatal perenang,0.84933,0
+Q11,kudis tungau gatal,Semantic e5-small,5,D122,Kutu kasur,0.84716,0
+Q11,kudis tungau gatal,Semantic e5-small,6,D44,Antraks,0.84661,0
+Q11,kudis tungau gatal,Semantic e5-small,7,D75,Teori kuman penyakit,0.84479,0
+Q11,kudis tungau gatal,Semantic e5-small,8,D2,Penyakit kulit,0.84384,0
+Q11,kudis tungau gatal,Semantic e5-small,9,D20,Tinea kruris,0.84328,0
+Q11,kudis tungau gatal,Semantic e5-small,10,D5,Kusta,0.84314,0
+Q12,penyakit ditularkan nyamuk,Semantic e5-small,1,D137,Malaria,0.88803,1
+Q12,penyakit ditularkan nyamuk,Semantic e5-small,2,D110,Mukormikosis,0.88343,0
+Q12,penyakit ditularkan nyamuk,Semantic e5-small,3,D150,Chikungunya,0.8814,1
+Q12,penyakit ditularkan nyamuk,Semantic e5-small,4,D71,Demam berdarah dengue,0.8782,1
+Q12,penyakit ditularkan nyamuk,Semantic e5-small,5,D133,Influenza,0.8693,0
+Q12,penyakit ditularkan nyamuk,Semantic e5-small,6,D156,Gastroenteritis,0.86389,0
+Q12,penyakit ditularkan nyamuk,Semantic e5-small,7,D149,Penyakit tropis terabaikan,0.86362,0
+Q12,penyakit ditularkan nyamuk,Semantic e5-small,8,D44,Antraks,0.86323,0
+Q12,penyakit ditularkan nyamuk,Semantic e5-small,9,D75,Teori kuman penyakit,0.86316,0
+Q12,penyakit ditularkan nyamuk,Semantic e5-small,10,D46,Infeksi kulit,0.86208,0
+Q13,ketombe sampo kulit kepala,Semantic e5-small,1,D58,Ketombe,0.9164,1
+Q13,ketombe sampo kulit kepala,Semantic e5-small,2,D97,Sampo,0.87697,1
+Q13,ketombe sampo kulit kepala,Semantic e5-small,3,D69,Keratolitik,0.85614,0
+Q13,ketombe sampo kulit kepala,Semantic e5-small,4,D116,Deskuamasi,0.85263,0
+Q13,ketombe sampo kulit kepala,Semantic e5-small,5,D26,Petrolatum,0.84554,0
+Q13,ketombe sampo kulit kepala,Semantic e5-small,6,D53,Kosmeseutikal,0.84204,0
+Q13,ketombe sampo kulit kepala,Semantic e5-small,7,D2,Penyakit kulit,0.83591,0
+Q13,ketombe sampo kulit kepala,Semantic e5-small,8,D194,Tinea kapitis,0.83561,1
+Q13,ketombe sampo kulit kepala,Semantic e5-small,9,D80,Kelenjar minyak,0.83418,0
+Q13,ketombe sampo kulit kepala,Semantic e5-small,10,D157,Mata Ikan,0.83334,0
+Q14,bisul infeksi bakteri kulit,Semantic e5-small,1,D83,Bisul,0.89538,1
+Q14,bisul infeksi bakteri kulit,Semantic e5-small,2,D46,Infeksi kulit,0.89277,1
+Q14,bisul infeksi bakteri kulit,Semantic e5-small,3,D41,Bullous impetigo,0.88133,1
+Q14,bisul infeksi bakteri kulit,Semantic e5-small,4,D119,Furunkel,0.87008,1
+Q14,bisul infeksi bakteri kulit,Semantic e5-small,5,D129,Impetigo,0.86842,1
+Q14,bisul infeksi bakteri kulit,Semantic e5-small,6,D36,Mantel asam,0.8682,0
+Q14,bisul infeksi bakteri kulit,Semantic e5-small,7,D121,Bisabolol,0.86682,0
+Q14,bisul infeksi bakteri kulit,Semantic e5-small,8,D2,Penyakit kulit,0.86667,0
+Q14,bisul infeksi bakteri kulit,Semantic e5-small,9,D78,Lapisan basal,0.8647,0
+Q14,bisul infeksi bakteri kulit,Semantic e5-small,10,D3,Keratinosit,0.8634,0
+Q15,dermatitis eksem radang kulit,Semantic e5-small,1,D82,Eksem,0.89998,1
+Q15,dermatitis eksem radang kulit,Semantic e5-small,2,D61,Dermatitis atopik,0.89009,1
+Q15,dermatitis eksem radang kulit,Semantic e5-small,3,D2,Penyakit kulit,0.88862,0
+Q15,dermatitis eksem radang kulit,Semantic e5-small,4,D67,Dermatitis kontak iritan,0.87434,1
+Q15,dermatitis eksem radang kulit,Semantic e5-small,5,D93,Xeroderma,0.87388,0
+Q15,dermatitis eksem radang kulit,Semantic e5-small,6,D102,Eritroderma,0.87128,0
+Q15,dermatitis eksem radang kulit,Semantic e5-small,7,D21,Nekrolisis epidermal toksik,0.86985,0
+Q15,dermatitis eksem radang kulit,Semantic e5-small,8,D103,Nekrosis warfarin,0.86658,0
+Q15,dermatitis eksem radang kulit,Semantic e5-small,9,D4,Perawatan kulit,0.86623,0
+Q15,dermatitis eksem radang kulit,Semantic e5-small,10,D13,Korneosit,0.86593,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-small,1,D12,Pori-pori,0.90712,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-small,2,D47,Milia,0.86299,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-small,3,D2,Penyakit kulit,0.86258,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-small,4,D11,Jerawat,0.86246,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-small,5,D19,Komedo,0.86092,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-small,6,D85,Masker wajah,0.85488,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-small,7,D30,Porfiria,0.85424,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-small,8,D191,Thanakha,0.84994,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-small,9,D8,Jerawat batu,0.84894,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-small,10,D4,Perawatan kulit,0.84887,0
+Q17,penyakit akibat gigitan serangga,Semantic e5-small,1,D15,Anafilaksis,0.89097,0
+Q17,penyakit akibat gigitan serangga,Semantic e5-small,2,D7,Alergi,0.88413,0
+Q17,penyakit akibat gigitan serangga,Semantic e5-small,3,D122,Kutu kasur,0.87741,1
+Q17,penyakit akibat gigitan serangga,Semantic e5-small,4,D156,Gastroenteritis,0.87723,0
+Q17,penyakit akibat gigitan serangga,Semantic e5-small,5,D9,Biduran,0.87508,0
+Q17,penyakit akibat gigitan serangga,Semantic e5-small,6,D137,Malaria,0.87296,1
+Q17,penyakit akibat gigitan serangga,Semantic e5-small,7,D71,Demam berdarah dengue,0.87184,1
+Q17,penyakit akibat gigitan serangga,Semantic e5-small,8,D2,Penyakit kulit,0.87162,0
+Q17,penyakit akibat gigitan serangga,Semantic e5-small,9,D93,Xeroderma,0.86623,0
+Q17,penyakit akibat gigitan serangga,Semantic e5-small,10,D133,Influenza,0.8659,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-small,1,D48,Erupsi obat,0.89157,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-small,2,D21,Nekrolisis epidermal toksik,0.88184,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-small,3,D4,Perawatan kulit,0.87203,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-small,4,D74,Sulfonamida (obat),0.87111,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-small,5,D34,Fluosinolon/hidrokuinon/tretinoin,0.8702,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-small,6,D1,Psoriasis,0.86978,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-small,7,D52,Klindamisin/benzoil peroksida,0.86648,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-small,8,D102,Eritroderma,0.86558,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-small,9,D93,Xeroderma,0.86489,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-small,10,D54,Dekspantenol,0.86461,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-small,1,D186,Kelenjar keringat,0.8917,1
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-small,2,D24,Kulit,0.88802,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-small,3,D27,Biang keringat,0.87673,1
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-small,4,D80,Kelenjar minyak,0.87389,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-small,5,D179,Hematidrosis,0.86437,1
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-small,6,D2,Penyakit kulit,0.86211,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-small,7,D13,Korneosit,0.85432,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-small,8,D6,Kulit manusia,0.85388,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-small,9,D36,Mantel asam,0.85382,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-small,10,D37,Kehilangan air transepidermal,0.85238,0
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-small,1,D25,Minyak bayi,0.89672,1
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-small,2,D2,Penyakit kulit,0.88658,0
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-small,3,D4,Perawatan kulit,0.87309,0
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-small,4,D39,Kudis,0.86276,0
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-small,5,D47,Milia,0.86204,1
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-small,6,D185,Vernix caseosa,0.85906,1
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-small,7,D41,Bullous impetigo,0.8577,0
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-small,8,D65,Xeroderma pigmentosum,0.84955,0
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-small,9,D17,Kulit ari,0.84782,0
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-small,10,D134,Sindrom cutis laxa,0.84735,0
+Q1,obat jerawat,Semantic minilm-multi,1,D34,Fluosinolon/hidrokuinon/tretinoin,0.75067,0
+Q1,obat jerawat,Semantic minilm-multi,2,D121,Bisabolol,0.73772,0
+Q1,obat jerawat,Semantic minilm-multi,3,D54,Dekspantenol,0.69499,0
+Q1,obat jerawat,Semantic minilm-multi,4,D82,Eksem,0.69302,0
+Q1,obat jerawat,Semantic minilm-multi,5,D47,Milia,0.69037,0
+Q1,obat jerawat,Semantic minilm-multi,6,D8,Jerawat batu,0.68049,1
+Q1,obat jerawat,Semantic minilm-multi,7,D102,Eritroderma,0.67899,0
+Q1,obat jerawat,Semantic minilm-multi,8,D52,Klindamisin/benzoil peroksida,0.67256,1
+Q1,obat jerawat,Semantic minilm-multi,9,D175,Fluosinolon asetonida,0.66164,0
+Q1,obat jerawat,Semantic minilm-multi,10,D4,Perawatan kulit,0.65729,0
+Q2,tabir surya pelindung sinar ultraviolet,Semantic minilm-multi,1,D105,Indeks ultraviolet,0.66054,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic minilm-multi,2,D100,Avobenzona,0.6372,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic minilm-multi,3,D18,Oksibenzona,0.61909,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic minilm-multi,4,D4,Perawatan kulit,0.59633,0
+Q2,tabir surya pelindung sinar ultraviolet,Semantic minilm-multi,5,D114,Penggelapan kulit tanpa matahari,0.59223,0
+Q2,tabir surya pelindung sinar ultraviolet,Semantic minilm-multi,6,D50,Asam 4-aminobenzoat,0.5628,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic minilm-multi,7,D108,Oktokrilena,0.55614,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic minilm-multi,8,D112,Oktil metoksisinamat,0.55044,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic minilm-multi,9,D123,Karsinoma sel skuamosa,0.54509,0
+Q2,tabir surya pelindung sinar ultraviolet,Semantic minilm-multi,10,D51,Koproporfiria herediter,0.53747,0
+Q3,infeksi jamur pada kulit,Semantic minilm-multi,1,D46,Infeksi kulit,0.81903,0
+Q3,infeksi jamur pada kulit,Semantic minilm-multi,2,D94,Panau,0.80208,1
+Q3,infeksi jamur pada kulit,Semantic minilm-multi,3,D164,Jamur kuku,0.7465,1
+Q3,infeksi jamur pada kulit,Semantic minilm-multi,4,D20,Tinea kruris,0.74282,1
+Q3,infeksi jamur pada kulit,Semantic minilm-multi,5,D59,Dermatomikosis,0.71264,1
+Q3,infeksi jamur pada kulit,Semantic minilm-multi,6,D2,Penyakit kulit,0.68422,0
+Q3,infeksi jamur pada kulit,Semantic minilm-multi,7,D127,Blastomikosis,0.67344,1
+Q3,infeksi jamur pada kulit,Semantic minilm-multi,8,D90,Kurap,0.66738,1
+Q3,infeksi jamur pada kulit,Semantic minilm-multi,9,D21,Nekrolisis epidermal toksik,0.65939,0
+Q3,infeksi jamur pada kulit,Semantic minilm-multi,10,D34,Fluosinolon/hidrokuinon/tretinoin,0.65685,0
+Q4,reaksi alergi berat anafilaksis,Semantic minilm-multi,1,D7,Alergi,0.75562,1
+Q4,reaksi alergi berat anafilaksis,Semantic minilm-multi,2,D15,Anafilaksis,0.73873,1
+Q4,reaksi alergi berat anafilaksis,Semantic minilm-multi,3,D142,Alergen,0.67316,1
+Q4,reaksi alergi berat anafilaksis,Semantic minilm-multi,4,D74,Sulfonamida (obat),0.65618,0
+Q4,reaksi alergi berat anafilaksis,Semantic minilm-multi,5,D9,Biduran,0.63191,1
+Q4,reaksi alergi berat anafilaksis,Semantic minilm-multi,6,D63,Rinitis,0.63173,0
+Q4,reaksi alergi berat anafilaksis,Semantic minilm-multi,7,D101,Alergi pada anak-anak,0.62389,1
+Q4,reaksi alergi berat anafilaksis,Semantic minilm-multi,8,D84,Anemofili,0.61995,0
+Q4,reaksi alergi berat anafilaksis,Semantic minilm-multi,9,D2,Penyakit kulit,0.60597,0
+Q4,reaksi alergi berat anafilaksis,Semantic minilm-multi,10,D16,Alergi air,0.60442,0
+Q5,pelembap untuk kulit kering,Semantic minilm-multi,1,D68,Vellum,0.73369,0
+Q5,pelembap untuk kulit kering,Semantic minilm-multi,2,D106,Perona pipi,0.71509,0
+Q5,pelembap untuk kulit kering,Semantic minilm-multi,3,D86,Peluluran,0.67664,0
+Q5,pelembap untuk kulit kering,Semantic minilm-multi,4,D22,Pemutih kulit,0.67082,0
+Q5,pelembap untuk kulit kering,Semantic minilm-multi,5,D95,Bedak,0.67052,0
+Q5,pelembap untuk kulit kering,Semantic minilm-multi,6,D2,Penyakit kulit,0.66706,0
+Q5,pelembap untuk kulit kering,Semantic minilm-multi,7,D190,Semprotan pengunci riasan,0.66223,0
+Q5,pelembap untuk kulit kering,Semantic minilm-multi,8,D60,Kapalan,0.65516,0
+Q5,pelembap untuk kulit kering,Semantic minilm-multi,9,D4,Perawatan kulit,0.65485,0
+Q5,pelembap untuk kulit kering,Semantic minilm-multi,10,D69,Keratolitik,0.64101,0
+Q6,pemutih kulit hiperpigmentasi,Semantic minilm-multi,1,D2,Penyakit kulit,0.73402,0
+Q6,pemutih kulit hiperpigmentasi,Semantic minilm-multi,2,D30,Porfiria,0.734,0
+Q6,pemutih kulit hiperpigmentasi,Semantic minilm-multi,3,D28,arbutin alfa,0.73012,1
+Q6,pemutih kulit hiperpigmentasi,Semantic minilm-multi,4,D22,Pemutih kulit,0.72008,1
+Q6,pemutih kulit hiperpigmentasi,Semantic minilm-multi,5,D24,Kulit,0.70295,0
+Q6,pemutih kulit hiperpigmentasi,Semantic minilm-multi,6,D51,Koproporfiria herediter,0.68926,0
+Q6,pemutih kulit hiperpigmentasi,Semantic minilm-multi,7,D53,Kosmeseutikal,0.67621,0
+Q6,pemutih kulit hiperpigmentasi,Semantic minilm-multi,8,D19,Komedo,0.66468,0
+Q6,pemutih kulit hiperpigmentasi,Semantic minilm-multi,9,D118,Melasma,0.66143,1
+Q6,pemutih kulit hiperpigmentasi,Semantic minilm-multi,10,D94,Panau,0.65761,0
+Q7,kanker kulit karsinoma,Semantic minilm-multi,1,D76,Kanker kulit,0.79744,1
+Q7,kanker kulit karsinoma,Semantic minilm-multi,2,D56,Karsinoma sel basal,0.75952,1
+Q7,kanker kulit karsinoma,Semantic minilm-multi,3,D123,Karsinoma sel skuamosa,0.75688,1
+Q7,kanker kulit karsinoma,Semantic minilm-multi,4,D78,Lapisan basal,0.67099,0
+Q7,kanker kulit karsinoma,Semantic minilm-multi,5,D65,Xeroderma pigmentosum,0.58126,1
+Q7,kanker kulit karsinoma,Semantic minilm-multi,6,D1,Psoriasis,0.56545,0
+Q7,kanker kulit karsinoma,Semantic minilm-multi,7,D14,Melanin,0.55403,0
+Q7,kanker kulit karsinoma,Semantic minilm-multi,8,D89,Nikotinamida,0.51258,0
+Q7,kanker kulit karsinoma,Semantic minilm-multi,9,D2,Penyakit kulit,0.50972,0
+Q7,kanker kulit karsinoma,Semantic minilm-multi,10,D94,Panau,0.50657,0
+Q8,lapisan kulit epidermis dermis,Semantic minilm-multi,1,D2,Penyakit kulit,0.80758,0
+Q8,lapisan kulit epidermis dermis,Semantic minilm-multi,2,D17,Kulit ari,0.78584,1
+Q8,lapisan kulit epidermis dermis,Semantic minilm-multi,3,D6,Kulit manusia,0.77768,1
+Q8,lapisan kulit epidermis dermis,Semantic minilm-multi,4,D31,Dermis,0.75684,1
+Q8,lapisan kulit epidermis dermis,Semantic minilm-multi,5,D24,Kulit,0.70838,1
+Q8,lapisan kulit epidermis dermis,Semantic minilm-multi,6,D59,Dermatomikosis,0.68926,0
+Q8,lapisan kulit epidermis dermis,Semantic minilm-multi,7,D3,Keratinosit,0.67356,0
+Q8,lapisan kulit epidermis dermis,Semantic minilm-multi,8,D88,Hipodermis,0.67132,1
+Q8,lapisan kulit epidermis dermis,Semantic minilm-multi,9,D183,Lipatan epikantus,0.64353,0
+Q8,lapisan kulit epidermis dermis,Semantic minilm-multi,10,D60,Kapalan,0.63872,0
+Q9,melanin pigmen warna kulit,Semantic minilm-multi,1,D28,arbutin alfa,0.82347,0
+Q9,melanin pigmen warna kulit,Semantic minilm-multi,2,D17,Kulit ari,0.81714,0
+Q9,melanin pigmen warna kulit,Semantic minilm-multi,3,D87,Melanosit,0.81451,1
+Q9,melanin pigmen warna kulit,Semantic minilm-multi,4,D14,Melanin,0.76678,1
+Q9,melanin pigmen warna kulit,Semantic minilm-multi,5,D38,Arbutin,0.74296,0
+Q9,melanin pigmen warna kulit,Semantic minilm-multi,6,D176,Melanosom,0.73624,1
+Q9,melanin pigmen warna kulit,Semantic minilm-multi,7,D144,Efelid,0.71968,1
+Q9,melanin pigmen warna kulit,Semantic minilm-multi,8,D22,Pemutih kulit,0.71601,0
+Q9,melanin pigmen warna kulit,Semantic minilm-multi,9,D3,Keratinosit,0.70074,0
+Q9,melanin pigmen warna kulit,Semantic minilm-multi,10,D2,Penyakit kulit,0.66509,0
+Q10,riasan wajah lipstik maskara,Semantic minilm-multi,1,D85,Masker wajah,0.74426,0
+Q10,riasan wajah lipstik maskara,Semantic minilm-multi,2,D118,Melasma,0.69466,0
+Q10,riasan wajah lipstik maskara,Semantic minilm-multi,3,D47,Milia,0.67613,0
+Q10,riasan wajah lipstik maskara,Semantic minilm-multi,4,D184,Maskara,0.66948,1
+Q10,riasan wajah lipstik maskara,Semantic minilm-multi,5,D152,Pemenda wajah,0.65114,1
+Q10,riasan wajah lipstik maskara,Semantic minilm-multi,6,D191,Thanakha,0.62427,0
+Q10,riasan wajah lipstik maskara,Semantic minilm-multi,7,D2,Penyakit kulit,0.58578,0
+Q10,riasan wajah lipstik maskara,Semantic minilm-multi,8,D19,Komedo,0.57991,0
+Q10,riasan wajah lipstik maskara,Semantic minilm-multi,9,D10,Kosmetik,0.56865,1
+Q10,riasan wajah lipstik maskara,Semantic minilm-multi,10,D11,Jerawat,0.56812,0
+Q11,kudis tungau gatal,Semantic minilm-multi,1,D122,Kutu kasur,0.70339,0
+Q11,kudis tungau gatal,Semantic minilm-multi,2,D20,Tinea kruris,0.69277,0
+Q11,kudis tungau gatal,Semantic minilm-multi,3,D2,Penyakit kulit,0.6663,0
+Q11,kudis tungau gatal,Semantic minilm-multi,4,D94,Panau,0.66496,0
+Q11,kudis tungau gatal,Semantic minilm-multi,5,D27,Biang keringat,0.66304,0
+Q11,kudis tungau gatal,Semantic minilm-multi,6,D82,Eksem,0.65786,0
+Q11,kudis tungau gatal,Semantic minilm-multi,7,D64,Kutu air (penyakit),0.63343,0
+Q11,kudis tungau gatal,Semantic minilm-multi,8,D57,Ruam popok,0.6299,0
+Q11,kudis tungau gatal,Semantic minilm-multi,9,D34,Fluosinolon/hidrokuinon/tretinoin,0.62499,0
+Q11,kudis tungau gatal,Semantic minilm-multi,10,D98,Borok,0.60192,0
+Q12,penyakit ditularkan nyamuk,Semantic minilm-multi,1,D71,Demam berdarah dengue,0.78626,1
+Q12,penyakit ditularkan nyamuk,Semantic minilm-multi,2,D137,Malaria,0.78173,1
+Q12,penyakit ditularkan nyamuk,Semantic minilm-multi,3,D9,Biduran,0.69173,0
+Q12,penyakit ditularkan nyamuk,Semantic minilm-multi,4,D150,Chikungunya,0.65201,1
+Q12,penyakit ditularkan nyamuk,Semantic minilm-multi,5,D149,Penyakit tropis terabaikan,0.62232,0
+Q12,penyakit ditularkan nyamuk,Semantic minilm-multi,6,D84,Anemofili,0.61268,0
+Q12,penyakit ditularkan nyamuk,Semantic minilm-multi,7,D15,Anafilaksis,0.61131,0
+Q12,penyakit ditularkan nyamuk,Semantic minilm-multi,8,D126,Radang paru-paru,0.61065,0
+Q12,penyakit ditularkan nyamuk,Semantic minilm-multi,9,D140,Sepsis,0.59109,0
+Q12,penyakit ditularkan nyamuk,Semantic minilm-multi,10,D122,Kutu kasur,0.57154,0
+Q13,ketombe sampo kulit kepala,Semantic minilm-multi,1,D24,Kulit,0.64299,0
+Q13,ketombe sampo kulit kepala,Semantic minilm-multi,2,D58,Ketombe,0.625,1
+Q13,ketombe sampo kulit kepala,Semantic minilm-multi,3,D191,Thanakha,0.6234,0
+Q13,ketombe sampo kulit kepala,Semantic minilm-multi,4,D19,Komedo,0.61678,0
+Q13,ketombe sampo kulit kepala,Semantic minilm-multi,5,D116,Deskuamasi,0.60496,0
+Q13,ketombe sampo kulit kepala,Semantic minilm-multi,6,D47,Milia,0.60323,0
+Q13,ketombe sampo kulit kepala,Semantic minilm-multi,7,D39,Kudis,0.59546,0
+Q13,ketombe sampo kulit kepala,Semantic minilm-multi,8,D122,Kutu kasur,0.58822,0
+Q13,ketombe sampo kulit kepala,Semantic minilm-multi,9,D90,Kurap,0.57859,0
+Q13,ketombe sampo kulit kepala,Semantic minilm-multi,10,D2,Penyakit kulit,0.57107,0
+Q14,bisul infeksi bakteri kulit,Semantic minilm-multi,1,D46,Infeksi kulit,0.81892,1
+Q14,bisul infeksi bakteri kulit,Semantic minilm-multi,2,D6,Kulit manusia,0.77794,0
+Q14,bisul infeksi bakteri kulit,Semantic minilm-multi,3,D55,Folikulitis,0.7053,1
+Q14,bisul infeksi bakteri kulit,Semantic minilm-multi,4,D36,Mantel asam,0.69795,0
+Q14,bisul infeksi bakteri kulit,Semantic minilm-multi,5,D5,Kusta,0.69556,0
+Q14,bisul infeksi bakteri kulit,Semantic minilm-multi,6,D20,Tinea kruris,0.69279,0
+Q14,bisul infeksi bakteri kulit,Semantic minilm-multi,7,D41,Bullous impetigo,0.68368,1
+Q14,bisul infeksi bakteri kulit,Semantic minilm-multi,8,D2,Penyakit kulit,0.68143,0
+Q14,bisul infeksi bakteri kulit,Semantic minilm-multi,9,D127,Blastomikosis,0.67668,0
+Q14,bisul infeksi bakteri kulit,Semantic minilm-multi,10,D8,Jerawat batu,0.67618,0
+Q15,dermatitis eksem radang kulit,Semantic minilm-multi,1,D1,Psoriasis,0.78922,0
+Q15,dermatitis eksem radang kulit,Semantic minilm-multi,2,D59,Dermatomikosis,0.78254,0
+Q15,dermatitis eksem radang kulit,Semantic minilm-multi,3,D2,Penyakit kulit,0.77999,0
+Q15,dermatitis eksem radang kulit,Semantic minilm-multi,4,D46,Infeksi kulit,0.75533,0
+Q15,dermatitis eksem radang kulit,Semantic minilm-multi,5,D90,Kurap,0.74032,0
+Q15,dermatitis eksem radang kulit,Semantic minilm-multi,6,D67,Dermatitis kontak iritan,0.7219,1
+Q15,dermatitis eksem radang kulit,Semantic minilm-multi,7,D82,Eksem,0.70909,1
+Q15,dermatitis eksem radang kulit,Semantic minilm-multi,8,D20,Tinea kruris,0.70891,0
+Q15,dermatitis eksem radang kulit,Semantic minilm-multi,9,D127,Blastomikosis,0.70787,0
+Q15,dermatitis eksem radang kulit,Semantic minilm-multi,10,D3,Keratinosit,0.69633,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic minilm-multi,1,D85,Masker wajah,0.77826,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic minilm-multi,2,D12,Pori-pori,0.75805,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic minilm-multi,3,D2,Penyakit kulit,0.72179,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic minilm-multi,4,D47,Milia,0.70186,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic minilm-multi,5,D11,Jerawat,0.68794,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic minilm-multi,6,D80,Kelenjar minyak,0.68777,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic minilm-multi,7,D131,Pelembap bibir,0.68078,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic minilm-multi,8,D184,Maskara,0.67386,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic minilm-multi,9,D86,Peluluran,0.67091,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic minilm-multi,10,D190,Semprotan pengunci riasan,0.66344,0
+Q17,penyakit akibat gigitan serangga,Semantic minilm-multi,1,D9,Biduran,0.80701,0
+Q17,penyakit akibat gigitan serangga,Semantic minilm-multi,2,D122,Kutu kasur,0.75798,1
+Q17,penyakit akibat gigitan serangga,Semantic minilm-multi,3,D137,Malaria,0.72417,1
+Q17,penyakit akibat gigitan serangga,Semantic minilm-multi,4,D62,Gatal perenang,0.69179,0
+Q17,penyakit akibat gigitan serangga,Semantic minilm-multi,5,D15,Anafilaksis,0.68453,0
+Q17,penyakit akibat gigitan serangga,Semantic minilm-multi,6,D7,Alergi,0.64941,0
+Q17,penyakit akibat gigitan serangga,Semantic minilm-multi,7,D129,Impetigo,0.62432,0
+Q17,penyakit akibat gigitan serangga,Semantic minilm-multi,8,D23,Penyakit autoimun kulit,0.62351,0
+Q17,penyakit akibat gigitan serangga,Semantic minilm-multi,9,D71,Demam berdarah dengue,0.61632,1
+Q17,penyakit akibat gigitan serangga,Semantic minilm-multi,10,D110,Mukormikosis,0.6088,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic minilm-multi,1,D34,Fluosinolon/hidrokuinon/tretinoin,0.82801,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic minilm-multi,2,D47,Milia,0.7803,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic minilm-multi,3,D82,Eksem,0.77684,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic minilm-multi,4,D23,Penyakit autoimun kulit,0.77369,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic minilm-multi,5,D4,Perawatan kulit,0.76213,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic minilm-multi,6,D20,Tinea kruris,0.76201,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic minilm-multi,7,D48,Erupsi obat,0.73741,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic minilm-multi,8,D22,Pemutih kulit,0.73232,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic minilm-multi,9,D19,Komedo,0.72806,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic minilm-multi,10,D2,Penyakit kulit,0.72561,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic minilm-multi,1,D27,Biang keringat,0.71413,1
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic minilm-multi,2,D179,Hematidrosis,0.70238,1
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic minilm-multi,3,D24,Kulit,0.69195,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic minilm-multi,4,D186,Kelenjar keringat,0.67417,1
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic minilm-multi,5,D2,Penyakit kulit,0.60216,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic minilm-multi,6,D42,Cacar air,0.55651,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic minilm-multi,7,D43,Pelembap,0.53431,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic minilm-multi,8,D80,Kelenjar minyak,0.5323,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic minilm-multi,9,D6,Kulit manusia,0.51057,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic minilm-multi,10,D139,Krim dingin,0.50423,0
+Q20,merawat kulit bayi yang baru lahir,Semantic minilm-multi,1,D2,Penyakit kulit,0.69649,0
+Q20,merawat kulit bayi yang baru lahir,Semantic minilm-multi,2,D25,Minyak bayi,0.67421,1
+Q20,merawat kulit bayi yang baru lahir,Semantic minilm-multi,3,D185,Vernix caseosa,0.67209,1
+Q20,merawat kulit bayi yang baru lahir,Semantic minilm-multi,4,D47,Milia,0.62004,1
+Q20,merawat kulit bayi yang baru lahir,Semantic minilm-multi,5,D4,Perawatan kulit,0.60828,0
+Q20,merawat kulit bayi yang baru lahir,Semantic minilm-multi,6,D57,Ruam popok,0.54216,1
+Q20,merawat kulit bayi yang baru lahir,Semantic minilm-multi,7,D22,Pemutih kulit,0.54207,0
+Q20,merawat kulit bayi yang baru lahir,Semantic minilm-multi,8,D118,Melasma,0.53685,0
+Q20,merawat kulit bayi yang baru lahir,Semantic minilm-multi,9,D86,Peluluran,0.50975,0
+Q20,merawat kulit bayi yang baru lahir,Semantic minilm-multi,10,D10,Kosmetik,0.50321,0
+Q1,obat jerawat,Semantic e5-base,1,D8,Jerawat batu,0.87089,1
+Q1,obat jerawat,Semantic e5-base,2,D11,Jerawat,0.87017,1
+Q1,obat jerawat,Semantic e5-base,3,D4,Perawatan kulit,0.86762,0
+Q1,obat jerawat,Semantic e5-base,4,D2,Penyakit kulit,0.85461,0
+Q1,obat jerawat,Semantic e5-base,5,D45,Asam azelat,0.84949,1
+Q1,obat jerawat,Semantic e5-base,6,D52,Klindamisin/benzoil peroksida,0.84733,1
+Q1,obat jerawat,Semantic e5-base,7,D171,Ibuprofen,0.84645,0
+Q1,obat jerawat,Semantic e5-base,8,D121,Bisabolol,0.84608,0
+Q1,obat jerawat,Semantic e5-base,9,D89,Nikotinamida,0.84503,0
+Q1,obat jerawat,Semantic e5-base,10,D69,Keratolitik,0.84407,0
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-base,1,D4,Perawatan kulit,0.87713,0
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-base,2,D105,Indeks ultraviolet,0.87364,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-base,3,D50,Asam 4-aminobenzoat,0.85705,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-base,4,D100,Avobenzona,0.8514,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-base,5,D18,Oksibenzona,0.84553,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-base,6,D112,Oktil metoksisinamat,0.83336,1
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-base,7,D114,Penggelapan kulit tanpa matahari,0.82573,0
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-base,8,D3,Keratinosit,0.81808,0
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-base,9,D26,Petrolatum,0.81789,0
+Q2,tabir surya pelindung sinar ultraviolet,Semantic e5-base,10,D108,Oktokrilena,0.81502,1
+Q3,infeksi jamur pada kulit,Semantic e5-base,1,D46,Infeksi kulit,0.89723,0
+Q3,infeksi jamur pada kulit,Semantic e5-base,2,D164,Jamur kuku,0.8827,1
+Q3,infeksi jamur pada kulit,Semantic e5-base,3,D90,Kurap,0.87007,1
+Q3,infeksi jamur pada kulit,Semantic e5-base,4,D59,Dermatomikosis,0.86904,1
+Q3,infeksi jamur pada kulit,Semantic e5-base,5,D194,Tinea kapitis,0.86706,1
+Q3,infeksi jamur pada kulit,Semantic e5-base,6,D110,Mukormikosis,0.8664,1
+Q3,infeksi jamur pada kulit,Semantic e5-base,7,D94,Panau,0.8656,1
+Q3,infeksi jamur pada kulit,Semantic e5-base,8,D64,Kutu air (penyakit),0.85767,1
+Q3,infeksi jamur pada kulit,Semantic e5-base,9,D129,Impetigo,0.8576,0
+Q3,infeksi jamur pada kulit,Semantic e5-base,10,D125,Frambusia,0.85629,0
+Q4,reaksi alergi berat anafilaksis,Semantic e5-base,1,D15,Anafilaksis,0.91416,1
+Q4,reaksi alergi berat anafilaksis,Semantic e5-base,2,D7,Alergi,0.89512,1
+Q4,reaksi alergi berat anafilaksis,Semantic e5-base,3,D48,Erupsi obat,0.85912,0
+Q4,reaksi alergi berat anafilaksis,Semantic e5-base,4,D171,Ibuprofen,0.85698,0
+Q4,reaksi alergi berat anafilaksis,Semantic e5-base,5,D16,Alergi air,0.85164,0
+Q4,reaksi alergi berat anafilaksis,Semantic e5-base,6,D192,Angioedema,0.85163,1
+Q4,reaksi alergi berat anafilaksis,Semantic e5-base,7,D74,Sulfonamida (obat),0.85048,0
+Q4,reaksi alergi berat anafilaksis,Semantic e5-base,8,D63,Rinitis,0.84872,0
+Q4,reaksi alergi berat anafilaksis,Semantic e5-base,9,D142,Alergen,0.84765,1
+Q4,reaksi alergi berat anafilaksis,Semantic e5-base,10,D61,Dermatitis atopik,0.84753,0
+Q5,pelembap untuk kulit kering,Semantic e5-base,1,D43,Pelembap,0.89333,1
+Q5,pelembap untuk kulit kering,Semantic e5-base,2,D93,Xeroderma,0.86283,1
+Q5,pelembap untuk kulit kering,Semantic e5-base,3,D4,Perawatan kulit,0.85091,0
+Q5,pelembap untuk kulit kering,Semantic e5-base,4,D139,Krim dingin,0.84504,1
+Q5,pelembap untuk kulit kering,Semantic e5-base,5,D24,Kulit,0.84486,0
+Q5,pelembap untuk kulit kering,Semantic e5-base,6,D131,Pelembap bibir,0.84331,1
+Q5,pelembap untuk kulit kering,Semantic e5-base,7,D13,Korneosit,0.84282,0
+Q5,pelembap untuk kulit kering,Semantic e5-base,8,D58,Ketombe,0.83936,0
+Q5,pelembap untuk kulit kering,Semantic e5-base,9,D36,Mantel asam,0.83897,0
+Q5,pelembap untuk kulit kering,Semantic e5-base,10,D40,Rosasea,0.83809,0
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-base,1,D22,Pemutih kulit,0.87312,1
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-base,2,D65,Xeroderma pigmentosum,0.86732,0
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-base,3,D6,Kulit manusia,0.8514,0
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-base,4,D53,Kosmeseutikal,0.85116,0
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-base,5,D30,Porfiria,0.84751,0
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-base,6,D14,Melanin,0.84656,0
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-base,7,D28,arbutin alfa,0.84429,1
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-base,8,D114,Penggelapan kulit tanpa matahari,0.84242,0
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-base,9,D59,Dermatomikosis,0.84211,0
+Q6,pemutih kulit hiperpigmentasi,Semantic e5-base,10,D17,Kulit ari,0.8421,0
+Q7,kanker kulit karsinoma,Semantic e5-base,1,D123,Karsinoma sel skuamosa,0.89196,1
+Q7,kanker kulit karsinoma,Semantic e5-base,2,D76,Kanker kulit,0.88807,1
+Q7,kanker kulit karsinoma,Semantic e5-base,3,D78,Lapisan basal,0.883,0
+Q7,kanker kulit karsinoma,Semantic e5-base,4,D56,Karsinoma sel basal,0.88054,1
+Q7,kanker kulit karsinoma,Semantic e5-base,5,D65,Xeroderma pigmentosum,0.86183,1
+Q7,kanker kulit karsinoma,Semantic e5-base,6,D4,Perawatan kulit,0.85796,0
+Q7,kanker kulit karsinoma,Semantic e5-base,7,D146,Keratoderma,0.84254,0
+Q7,kanker kulit karsinoma,Semantic e5-base,8,D3,Keratinosit,0.84212,0
+Q7,kanker kulit karsinoma,Semantic e5-base,9,D73,Sel Merkel,0.8408,0
+Q7,kanker kulit karsinoma,Semantic e5-base,10,D114,Penggelapan kulit tanpa matahari,0.84006,0
+Q8,lapisan kulit epidermis dermis,Semantic e5-base,1,D31,Dermis,0.90666,1
+Q8,lapisan kulit epidermis dermis,Semantic e5-base,2,D6,Kulit manusia,0.90557,1
+Q8,lapisan kulit epidermis dermis,Semantic e5-base,3,D2,Penyakit kulit,0.889,0
+Q8,lapisan kulit epidermis dermis,Semantic e5-base,4,D24,Kulit,0.88314,1
+Q8,lapisan kulit epidermis dermis,Semantic e5-base,5,D17,Kulit ari,0.88209,1
+Q8,lapisan kulit epidermis dermis,Semantic e5-base,6,D88,Hipodermis,0.88151,1
+Q8,lapisan kulit epidermis dermis,Semantic e5-base,7,D29,Stratum korneum,0.87048,1
+Q8,lapisan kulit epidermis dermis,Semantic e5-base,8,D36,Mantel asam,0.8691,0
+Q8,lapisan kulit epidermis dermis,Semantic e5-base,9,D162,Lapisan Malpighi,0.86495,1
+Q8,lapisan kulit epidermis dermis,Semantic e5-base,10,D93,Xeroderma,0.86439,0
+Q9,melanin pigmen warna kulit,Semantic e5-base,1,D14,Melanin,0.89434,1
+Q9,melanin pigmen warna kulit,Semantic e5-base,2,D87,Melanosit,0.88041,1
+Q9,melanin pigmen warna kulit,Semantic e5-base,3,D17,Kulit ari,0.86976,0
+Q9,melanin pigmen warna kulit,Semantic e5-base,4,D6,Kulit manusia,0.86594,0
+Q9,melanin pigmen warna kulit,Semantic e5-base,5,D176,Melanosom,0.86102,1
+Q9,melanin pigmen warna kulit,Semantic e5-base,6,D162,Lapisan Malpighi,0.86054,0
+Q9,melanin pigmen warna kulit,Semantic e5-base,7,D2,Penyakit kulit,0.85178,0
+Q9,melanin pigmen warna kulit,Semantic e5-base,8,D144,Efelid,0.85169,1
+Q9,melanin pigmen warna kulit,Semantic e5-base,9,D28,arbutin alfa,0.84584,0
+Q9,melanin pigmen warna kulit,Semantic e5-base,10,D22,Pemutih kulit,0.84444,0
+Q10,riasan wajah lipstik maskara,Semantic e5-base,1,D184,Maskara,0.84563,1
+Q10,riasan wajah lipstik maskara,Semantic e5-base,2,D172,Lipstik,0.84457,1
+Q10,riasan wajah lipstik maskara,Semantic e5-base,3,D85,Masker wajah,0.83732,0
+Q10,riasan wajah lipstik maskara,Semantic e5-base,4,D10,Kosmetik,0.82824,1
+Q10,riasan wajah lipstik maskara,Semantic e5-base,5,D143,Kilap bibir,0.82569,1
+Q10,riasan wajah lipstik maskara,Semantic e5-base,6,D106,Perona pipi,0.82523,1
+Q10,riasan wajah lipstik maskara,Semantic e5-base,7,D79,Tato,0.82372,0
+Q10,riasan wajah lipstik maskara,Semantic e5-base,8,D163,Celak,0.81569,1
+Q10,riasan wajah lipstik maskara,Semantic e5-base,9,D190,Semprotan pengunci riasan,0.81472,1
+Q10,riasan wajah lipstik maskara,Semantic e5-base,10,D131,Pelembap bibir,0.81443,0
+Q11,kudis tungau gatal,Semantic e5-base,1,D39,Kudis,0.85298,1
+Q11,kudis tungau gatal,Semantic e5-base,2,D20,Tinea kruris,0.83219,0
+Q11,kudis tungau gatal,Semantic e5-base,3,D2,Penyakit kulit,0.82419,0
+Q11,kudis tungau gatal,Semantic e5-base,4,D33,Minyak tea tree,0.82091,0
+Q11,kudis tungau gatal,Semantic e5-base,5,D94,Panau,0.82033,0
+Q11,kudis tungau gatal,Semantic e5-base,6,D9,Biduran,0.82013,0
+Q11,kudis tungau gatal,Semantic e5-base,7,D64,Kutu air (penyakit),0.81917,0
+Q11,kudis tungau gatal,Semantic e5-base,8,D90,Kurap,0.81842,0
+Q11,kudis tungau gatal,Semantic e5-base,9,D122,Kutu kasur,0.81723,0
+Q11,kudis tungau gatal,Semantic e5-base,10,D21,Nekrolisis epidermal toksik,0.81721,0
+Q12,penyakit ditularkan nyamuk,Semantic e5-base,1,D71,Demam berdarah dengue,0.86879,1
+Q12,penyakit ditularkan nyamuk,Semantic e5-base,2,D137,Malaria,0.86816,1
+Q12,penyakit ditularkan nyamuk,Semantic e5-base,3,D150,Chikungunya,0.86813,1
+Q12,penyakit ditularkan nyamuk,Semantic e5-base,4,D75,Teori kuman penyakit,0.85239,0
+Q12,penyakit ditularkan nyamuk,Semantic e5-base,5,D125,Frambusia,0.84898,0
+Q12,penyakit ditularkan nyamuk,Semantic e5-base,6,D133,Influenza,0.84805,0
+Q12,penyakit ditularkan nyamuk,Semantic e5-base,7,D44,Antraks,0.84584,0
+Q12,penyakit ditularkan nyamuk,Semantic e5-base,8,D126,Radang paru-paru,0.84451,0
+Q12,penyakit ditularkan nyamuk,Semantic e5-base,9,D149,Penyakit tropis terabaikan,0.843,0
+Q12,penyakit ditularkan nyamuk,Semantic e5-base,10,D46,Infeksi kulit,0.84007,0
+Q13,ketombe sampo kulit kepala,Semantic e5-base,1,D58,Ketombe,0.884,1
+Q13,ketombe sampo kulit kepala,Semantic e5-base,2,D97,Sampo,0.85413,1
+Q13,ketombe sampo kulit kepala,Semantic e5-base,3,D53,Kosmeseutikal,0.84296,0
+Q13,ketombe sampo kulit kepala,Semantic e5-base,4,D116,Deskuamasi,0.84076,0
+Q13,ketombe sampo kulit kepala,Semantic e5-base,5,D69,Keratolitik,0.83299,0
+Q13,ketombe sampo kulit kepala,Semantic e5-base,6,D4,Perawatan kulit,0.82817,0
+Q13,ketombe sampo kulit kepala,Semantic e5-base,7,D43,Pelembap,0.8258,0
+Q13,ketombe sampo kulit kepala,Semantic e5-base,8,D169,Favus,0.82152,0
+Q13,ketombe sampo kulit kepala,Semantic e5-base,9,D26,Petrolatum,0.8207,0
+Q13,ketombe sampo kulit kepala,Semantic e5-base,10,D36,Mantel asam,0.81981,0
+Q14,bisul infeksi bakteri kulit,Semantic e5-base,1,D83,Bisul,0.88933,1
+Q14,bisul infeksi bakteri kulit,Semantic e5-base,2,D46,Infeksi kulit,0.87996,1
+Q14,bisul infeksi bakteri kulit,Semantic e5-base,3,D41,Bullous impetigo,0.86667,1
+Q14,bisul infeksi bakteri kulit,Semantic e5-base,4,D55,Folikulitis,0.86205,1
+Q14,bisul infeksi bakteri kulit,Semantic e5-base,5,D119,Furunkel,0.85857,1
+Q14,bisul infeksi bakteri kulit,Semantic e5-base,6,D160,Bisul gigi,0.85478,0
+Q14,bisul infeksi bakteri kulit,Semantic e5-base,7,D27,Biang keringat,0.85434,0
+Q14,bisul infeksi bakteri kulit,Semantic e5-base,8,D2,Penyakit kulit,0.85224,0
+Q14,bisul infeksi bakteri kulit,Semantic e5-base,9,D4,Perawatan kulit,0.85063,0
+Q14,bisul infeksi bakteri kulit,Semantic e5-base,10,D130,Lupus vulgaris,0.85036,0
+Q15,dermatitis eksem radang kulit,Semantic e5-base,1,D82,Eksem,0.8834,1
+Q15,dermatitis eksem radang kulit,Semantic e5-base,2,D61,Dermatitis atopik,0.87567,1
+Q15,dermatitis eksem radang kulit,Semantic e5-base,3,D2,Penyakit kulit,0.8644,0
+Q15,dermatitis eksem radang kulit,Semantic e5-base,4,D102,Eritroderma,0.85993,0
+Q15,dermatitis eksem radang kulit,Semantic e5-base,5,D93,Xeroderma,0.85752,0
+Q15,dermatitis eksem radang kulit,Semantic e5-base,6,D4,Perawatan kulit,0.85716,0
+Q15,dermatitis eksem radang kulit,Semantic e5-base,7,D62,Gatal perenang,0.8567,0
+Q15,dermatitis eksem radang kulit,Semantic e5-base,8,D67,Dermatitis kontak iritan,0.85424,1
+Q15,dermatitis eksem radang kulit,Semantic e5-base,9,D49,Ruam,0.85215,1
+Q15,dermatitis eksem radang kulit,Semantic e5-base,10,D46,Infeksi kulit,0.85173,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-base,1,D12,Pori-pori,0.88766,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-base,2,D11,Jerawat,0.86416,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-base,3,D2,Penyakit kulit,0.85709,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-base,4,D85,Masker wajah,0.84648,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-base,5,D43,Pelembap,0.84465,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-base,6,D19,Komedo,0.84298,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-base,7,D8,Jerawat batu,0.84002,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-base,8,D4,Perawatan kulit,0.83915,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-base,9,D30,Porfiria,0.83549,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Semantic e5-base,10,D17,Kulit ari,0.83401,0
+Q17,penyakit akibat gigitan serangga,Semantic e5-base,1,D71,Demam berdarah dengue,0.85844,1
+Q17,penyakit akibat gigitan serangga,Semantic e5-base,2,D122,Kutu kasur,0.85562,1
+Q17,penyakit akibat gigitan serangga,Semantic e5-base,3,D62,Gatal perenang,0.85371,0
+Q17,penyakit akibat gigitan serangga,Semantic e5-base,4,D129,Impetigo,0.84971,0
+Q17,penyakit akibat gigitan serangga,Semantic e5-base,5,D44,Antraks,0.84572,0
+Q17,penyakit akibat gigitan serangga,Semantic e5-base,6,D150,Chikungunya,0.84398,1
+Q17,penyakit akibat gigitan serangga,Semantic e5-base,7,D147,Faringitis streptokokus,0.84299,0
+Q17,penyakit akibat gigitan serangga,Semantic e5-base,8,D7,Alergi,0.84096,0
+Q17,penyakit akibat gigitan serangga,Semantic e5-base,9,D9,Biduran,0.84055,0
+Q17,penyakit akibat gigitan serangga,Semantic e5-base,10,D125,Frambusia,0.83948,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-base,1,D48,Erupsi obat,0.89985,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-base,2,D21,Nekrolisis epidermal toksik,0.8726,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-base,3,D93,Xeroderma,0.86477,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-base,4,D60,Kapalan,0.86423,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-base,5,D4,Perawatan kulit,0.86096,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-base,6,D34,Fluosinolon/hidrokuinon/tretinoin,0.85973,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-base,7,D103,Nekrosis warfarin,0.8579,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-base,8,D82,Eksem,0.8573,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-base,9,D174,Eritema,0.85621,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Semantic e5-base,10,D40,Rosasea,0.8543,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-base,1,D24,Kulit,0.86708,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-base,2,D186,Kelenjar keringat,0.86267,1
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-base,3,D27,Biang keringat,0.86125,1
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-base,4,D179,Hematidrosis,0.8493,1
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-base,5,D2,Penyakit kulit,0.84873,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-base,6,D93,Xeroderma,0.841,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-base,7,D80,Kelenjar minyak,0.83757,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-base,8,D116,Deskuamasi,0.83752,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-base,9,D36,Mantel asam,0.83422,0
+Q19,bagaimana tubuh mengeluarkan keringat,Semantic e5-base,10,D82,Eksem,0.83322,0
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-base,1,D4,Perawatan kulit,0.86518,0
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-base,2,D25,Minyak bayi,0.85914,1
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-base,3,D2,Penyakit kulit,0.84563,0
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-base,4,D41,Bullous impetigo,0.83495,0
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-base,5,D43,Pelembap,0.8328,0
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-base,6,D185,Vernix caseosa,0.82908,1
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-base,7,D17,Kulit ari,0.82183,0
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-base,8,D95,Bedak,0.8213,0
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-base,9,D6,Kulit manusia,0.81947,0
+Q20,merawat kulit bayi yang baru lahir,Semantic e5-base,10,D24,Kulit,0.8182,0
+Q1,obat jerawat,Hybrid RRF (BM25+e5-small),1,D8,Jerawat batu,0.03226,1
+Q1,obat jerawat,Hybrid RRF (BM25+e5-small),2,D11,Jerawat,0.03202,1
+Q1,obat jerawat,Hybrid RRF (BM25+e5-small),3,D52,Klindamisin/benzoil peroksida,0.03178,1
+Q1,obat jerawat,Hybrid RRF (BM25+e5-small),4,D89,Nikotinamida,0.03102,0
+Q1,obat jerawat,Hybrid RRF (BM25+e5-small),5,D45,Asam azelat,0.0308,1
+Q1,obat jerawat,Hybrid RRF (BM25+e5-small),6,D153,Isotretinoin,0.03033,1
+Q1,obat jerawat,Hybrid RRF (BM25+e5-small),7,D69,Keratolitik,0.02967,0
+Q1,obat jerawat,Hybrid RRF (BM25+e5-small),8,D4,Perawatan kulit,0.02901,0
+Q1,obat jerawat,Hybrid RRF (BM25+e5-small),9,D40,Rosasea,0.02838,0
+Q1,obat jerawat,Hybrid RRF (BM25+e5-small),10,D121,Bisabolol,0.02801,0
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-small),1,D105,Indeks ultraviolet,0.03227,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-small),2,D100,Avobenzona,0.03226,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-small),3,D4,Perawatan kulit,0.03178,0
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-small),4,D18,Oksibenzona,0.0315,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-small),5,D108,Oktokrilena,0.03078,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-small),6,D112,Oktil metoksisinamat,0.03054,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-small),7,D50,Asam 4-aminobenzoat,0.02963,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-small),8,D155,4-metilbenzilidena kamper,0.02921,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-small),9,D131,Pelembap bibir,0.02817,0
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-small),10,D26,Petrolatum,0.02783,0
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-small),1,D164,Jamur kuku,0.03227,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-small),2,D46,Infeksi kulit,0.03202,0
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-small),3,D20,Tinea kruris,0.03078,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-small),4,D90,Kurap,0.03041,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-small),5,D110,Mukormikosis,0.03037,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-small),6,D64,Kutu air (penyakit),0.02986,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-small),7,D59,Dermatomikosis,0.02985,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-small),8,D173,Otomikosis,0.0289,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-small),9,D194,Tinea kapitis,0.02872,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-small),10,D169,Favus,0.02858,1
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-small),1,D15,Anafilaksis,0.03279,1
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-small),2,D7,Alergi,0.03226,1
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-small),3,D48,Erupsi obat,0.03102,0
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-small),4,D63,Rinitis,0.03101,0
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-small),5,D74,Sulfonamida (obat),0.03058,0
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-small),6,D171,Ibuprofen,0.03031,0
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-small),7,D35,Sindrom Stevens–Johnson,0.02914,0
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-small),8,D101,Alergi pada anak-anak,0.02899,1
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-small),9,D142,Alergen,0.02844,1
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-small),10,D34,Fluosinolon/hidrokuinon/tretinoin,0.0275,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-small),1,D43,Pelembap,0.03279,1
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-small),2,D93,Xeroderma,0.032,1
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-small),3,D4,Perawatan kulit,0.03175,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-small),4,D131,Pelembap bibir,0.0315,1
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-small),5,D80,Kelenjar minyak,0.0303,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-small),6,D82,Eksem,0.02963,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-small),7,D13,Korneosit,0.02921,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-small),8,D20,Tinea kruris,0.02773,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-small),9,D69,Keratolitik,0.02724,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-small),10,D139,Krim dingin,0.02686,1
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-small),1,D28,arbutin alfa,0.03154,1
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-small),2,D22,Pemutih kulit,0.03151,1
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-small),3,D38,Arbutin,0.02976,1
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-small),4,D154,Pemutihan dubur,0.02964,1
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-small),5,D53,Kosmeseutikal,0.0292,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-small),6,D51,Koproporfiria herediter,0.02914,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-small),7,D30,Porfiria,0.02889,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-small),8,D45,Asam azelat,0.02688,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-small),9,D56,Karsinoma sel basal,0.02675,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-small),10,D6,Kulit manusia,0.02578,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-small),1,D123,Karsinoma sel skuamosa,0.03279,1
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-small),2,D56,Karsinoma sel basal,0.03226,1
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-small),3,D78,Lapisan basal,0.0315,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-small),4,D76,Kanker kulit,0.03102,1
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-small),5,D65,Xeroderma pigmentosum,0.03009,1
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-small),6,D66,Penyakit cangkok melawan inang,0.03008,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-small),7,D153,Isotretinoin,0.02872,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-small),8,D73,Sel Merkel,0.02861,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-small),9,D102,Eritroderma,0.02819,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-small),10,D4,Perawatan kulit,0.02808,0
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-small),1,D31,Dermis,0.03252,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-small),2,D6,Kulit manusia,0.03252,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-small),3,D2,Penyakit kulit,0.0315,0
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-small),4,D24,Kulit,0.03126,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-small),5,D17,Kulit ari,0.03033,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-small),6,D41,Bullous impetigo,0.02967,0
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-small),7,D29,Stratum korneum,0.02904,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-small),8,D3,Keratinosit,0.02879,0
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-small),9,D13,Korneosit,0.02862,0
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-small),10,D78,Lapisan basal,0.02838,1
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-small),1,D14,Melanin,0.03279,1
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-small),2,D17,Kulit ari,0.032,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-small),3,D87,Melanosit,0.032,1
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-small),4,D176,Melanosom,0.03125,1
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-small),5,D162,Lapisan Malpighi,0.03031,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-small),6,D22,Pemutih kulit,0.02924,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-small),7,D56,Karsinoma sel basal,0.02924,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-small),8,D24,Kulit,0.02878,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-small),9,D2,Penyakit kulit,0.02844,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-small),10,D6,Kulit manusia,0.02743,0
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-small),1,D172,Lipstik,0.03227,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-small),2,D184,Maskara,0.03226,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-small),3,D10,Kosmetik,0.0311,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-small),4,D152,Pemenda wajah,0.03054,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-small),5,D190,Semprotan pengunci riasan,0.02944,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-small),6,D85,Masker wajah,0.02869,0
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-small),7,D163,Celak,0.02838,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-small),8,D50,Asam 4-aminobenzoat,0.02813,0
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-small),9,D191,Thanakha,0.02791,0
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-small),10,D106,Perona pipi,0.02753,1
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-small),1,D39,Kudis,0.03279,1
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-small),2,D64,Kutu air (penyakit),0.03151,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-small),3,D27,Biang keringat,0.03058,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-small),4,D62,Gatal perenang,0.03055,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-small),5,D33,Minyak tea tree,0.03021,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-small),6,D16,Alergi air,0.02885,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-small),7,D20,Tinea kruris,0.02858,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-small),8,D122,Kutu kasur,0.02804,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-small),9,D129,Impetigo,0.02722,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-small),10,D61,Dermatitis atopik,0.02688,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-small),1,D137,Malaria,0.03227,1
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-small),2,D150,Chikungunya,0.03227,1
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-small),3,D71,Demam berdarah dengue,0.03175,1
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-small),4,D44,Antraks,0.03009,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-small),5,D133,Influenza,0.02927,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-small),6,D75,Teori kuman penyakit,0.02899,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-small),7,D156,Gastroenteritis,0.02848,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-small),8,D167,Leptospirosis,0.02837,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-small),9,D110,Mukormikosis,0.027,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-small),10,D9,Biduran,0.02686,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-small),1,D58,Ketombe,0.03279,1
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-small),2,D97,Sampo,0.03226,1
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-small),3,D116,Deskuamasi,0.03125,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-small),4,D53,Kosmeseutikal,0.03102,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-small),5,D69,Keratolitik,0.0308,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-small),6,D4,Perawatan kulit,0.02927,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-small),7,D26,Petrolatum,0.02908,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-small),8,D33,Minyak tea tree,0.02822,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-small),9,D194,Tinea kapitis,0.02804,1
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-small),10,D169,Favus,0.02706,0
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-small),1,D83,Bisul,0.03279,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-small),2,D129,Impetigo,0.03126,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-small),3,D119,Furunkel,0.03101,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-small),4,D46,Infeksi kulit,0.03062,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-small),5,D41,Bullous impetigo,0.02886,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-small),6,D44,Antraks,0.02831,0
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-small),7,D170,Polikresulen,0.02826,0
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-small),8,D75,Teori kuman penyakit,0.02798,0
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-small),9,D39,Kudis,0.02753,0
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-small),10,D5,Kusta,0.02671,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-small),1,D61,Dermatitis atopik,0.03252,1
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-small),2,D82,Eksem,0.03252,1
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-small),3,D67,Dermatitis kontak iritan,0.03033,1
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-small),4,D9,Biduran,0.02957,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-small),5,D7,Alergi,0.02951,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-small),6,D46,Infeksi kulit,0.02743,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-small),7,D23,Penyakit autoimun kulit,0.02685,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-small),8,D3,Keratinosit,0.02683,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-small),9,D174,Eritema,0.02532,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-small),10,D20,Tinea kruris,0.02525,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-small),1,D12,Pori-pori,0.03279,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-small),2,D11,Jerawat,0.03175,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-small),3,D47,Milia,0.03151,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-small),4,D2,Penyakit kulit,0.0315,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-small),5,D19,Komedo,0.03126,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-small),6,D85,Masker wajah,0.02964,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-small),7,D27,Biang keringat,0.02705,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-small),8,D86,Peluluran,0.02694,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-small),9,D17,Kulit ari,0.02594,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-small),10,D8,Jerawat batu,0.02586,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-small),1,D15,Anafilaksis,0.03227,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-small),2,D122,Kutu kasur,0.032,1
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-small),3,D9,Biduran,0.03178,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-small),4,D7,Alergi,0.03083,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-small),5,D137,Malaria,0.03054,1
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-small),6,D71,Demam berdarah dengue,0.03008,1
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-small),7,D156,Gastroenteritis,0.02828,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-small),8,D44,Antraks,0.02791,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-small),9,D150,Chikungunya,0.02765,1
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-small),10,D149,Penyakit tropis terabaikan,0.02663,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-small),1,D21,Nekrolisis epidermal toksik,0.03226,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-small),2,D48,Erupsi obat,0.03202,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-small),3,D34,Fluosinolon/hidrokuinon/tretinoin,0.03178,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-small),4,D4,Perawatan kulit,0.0308,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-small),5,D1,Psoriasis,0.02944,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-small),6,D93,Xeroderma,0.02899,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-small),7,D74,Sulfonamida (obat),0.02767,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-small),8,D102,Eritroderma,0.02705,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-small),9,D23,Penyakit autoimun kulit,0.02686,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-small),10,D41,Bullous impetigo,0.02658,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-small),1,D24,Kulit,0.03252,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-small),2,D186,Kelenjar keringat,0.03202,1
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-small),3,D80,Kelenjar minyak,0.03175,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-small),4,D179,Hematidrosis,0.03126,1
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-small),5,D27,Biang keringat,0.03126,1
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-small),6,D2,Penyakit kulit,0.03008,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-small),7,D36,Mantel asam,0.02964,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-small),8,D6,Kulit manusia,0.0292,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-small),9,D37,Kehilangan air transepidermal,0.02817,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-small),10,D20,Tinea kruris,0.02571,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-small),1,D25,Minyak bayi,0.03227,1
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-small),2,D185,Vernix caseosa,0.03154,1
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-small),3,D41,Bullous impetigo,0.03105,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-small),4,D2,Penyakit kulit,0.03083,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-small),5,D47,Milia,0.03054,1
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-small),6,D134,Sindrom cutis laxa,0.02967,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-small),7,D4,Perawatan kulit,0.02792,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-small),8,D21,Nekrolisis epidermal toksik,0.02565,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-small),9,D39,Kudis,0.02533,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-small),10,D52,Klindamisin/benzoil peroksida,0.02504,0
+Q1,obat jerawat,Hybrid RRF (BM25+minilm-multi),1,D8,Jerawat batu,0.03128,1
+Q1,obat jerawat,Hybrid RRF (BM25+minilm-multi),2,D34,Fluosinolon/hidrokuinon/tretinoin,0.0311,0
+Q1,obat jerawat,Hybrid RRF (BM25+minilm-multi),3,D52,Klindamisin/benzoil peroksida,0.03009,1
+Q1,obat jerawat,Hybrid RRF (BM25+minilm-multi),4,D121,Bisabolol,0.02964,0
+Q1,obat jerawat,Hybrid RRF (BM25+minilm-multi),5,D89,Nikotinamida,0.02924,0
+Q1,obat jerawat,Hybrid RRF (BM25+minilm-multi),6,D4,Perawatan kulit,0.02921,0
+Q1,obat jerawat,Hybrid RRF (BM25+minilm-multi),7,D45,Asam azelat,0.02886,1
+Q1,obat jerawat,Hybrid RRF (BM25+minilm-multi),8,D47,Milia,0.02854,0
+Q1,obat jerawat,Hybrid RRF (BM25+minilm-multi),9,D69,Keratolitik,0.02798,0
+Q1,obat jerawat,Hybrid RRF (BM25+minilm-multi),10,D11,Jerawat,0.02776,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+minilm-multi),1,D105,Indeks ultraviolet,0.03279,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+minilm-multi),2,D100,Avobenzona,0.03226,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+minilm-multi),3,D18,Oksibenzona,0.03175,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+minilm-multi),4,D4,Perawatan kulit,0.03101,0
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+minilm-multi),5,D108,Oktokrilena,0.03055,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+minilm-multi),6,D112,Oktil metoksisinamat,0.02986,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+minilm-multi),7,D50,Asam 4-aminobenzoat,0.02986,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+minilm-multi),8,D155,4-metilbenzilidena kamper,0.02901,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+minilm-multi),9,D123,Karsinoma sel skuamosa,0.02878,0
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+minilm-multi),10,D53,Kosmeseutikal,0.0262,0
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+minilm-multi),1,D164,Jamur kuku,0.03227,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+minilm-multi),2,D46,Infeksi kulit,0.03202,0
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+minilm-multi),3,D20,Tinea kruris,0.03078,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+minilm-multi),4,D59,Dermatomikosis,0.03031,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+minilm-multi),5,D110,Mukormikosis,0.02957,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+minilm-multi),6,D90,Kurap,0.02899,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+minilm-multi),7,D94,Panau,0.02895,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+minilm-multi),8,D67,Dermatitis kontak iritan,0.02703,0
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+minilm-multi),9,D21,Nekrolisis epidermal toksik,0.02669,0
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+minilm-multi),10,D173,Otomikosis,0.02591,1
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+minilm-multi),1,D15,Anafilaksis,0.03252,1
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+minilm-multi),2,D7,Alergi,0.03252,1
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+minilm-multi),3,D63,Rinitis,0.03054,0
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+minilm-multi),4,D74,Sulfonamida (obat),0.03033,0
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+minilm-multi),5,D9,Biduran,0.02988,1
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+minilm-multi),6,D142,Alergen,0.02939,1
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+minilm-multi),7,D101,Alergi pada anak-anak,0.02921,1
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+minilm-multi),8,D34,Fluosinolon/hidrokuinon/tretinoin,0.02885,0
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+minilm-multi),9,D84,Anemofili,0.02879,0
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+minilm-multi),10,D171,Ibuprofen,0.02844,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+minilm-multi),1,D43,Pelembap,0.03048,1
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+minilm-multi),2,D4,Perawatan kulit,0.03012,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+minilm-multi),3,D190,Semprotan pengunci riasan,0.02881,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+minilm-multi),4,D131,Pelembap bibir,0.02869,1
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+minilm-multi),5,D69,Keratolitik,0.02837,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+minilm-multi),6,D166,Etilheksil palmitat,0.02822,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+minilm-multi),7,D60,Kapalan,0.02822,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+minilm-multi),8,D68,Vellum,0.02789,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+minilm-multi),9,D93,Xeroderma,0.02776,1
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+minilm-multi),10,D80,Kelenjar minyak,0.0272,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+minilm-multi),1,D28,arbutin alfa,0.03227,1
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+minilm-multi),2,D22,Pemutih kulit,0.03101,1
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+minilm-multi),3,D53,Kosmeseutikal,0.02942,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+minilm-multi),4,D38,Arbutin,0.02939,1
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+minilm-multi),5,D51,Koproporfiria herediter,0.02867,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+minilm-multi),6,D30,Porfiria,0.02863,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+minilm-multi),7,D2,Penyakit kulit,0.02738,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+minilm-multi),8,D45,Asam azelat,0.027,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+minilm-multi),9,D24,Kulit,0.02549,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+minilm-multi),10,D6,Kulit manusia,0.02538,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+minilm-multi),1,D123,Karsinoma sel skuamosa,0.03227,1
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+minilm-multi),2,D56,Karsinoma sel basal,0.03226,1
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+minilm-multi),3,D76,Kanker kulit,0.03154,1
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+minilm-multi),4,D78,Lapisan basal,0.0315,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+minilm-multi),5,D65,Xeroderma pigmentosum,0.03009,1
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+minilm-multi),6,D73,Sel Merkel,0.02951,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+minilm-multi),7,D14,Melanin,0.02921,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+minilm-multi),8,D89,Nikotinamida,0.02879,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+minilm-multi),9,D4,Perawatan kulit,0.02686,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+minilm-multi),10,D102,Eritroderma,0.02669,0
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+minilm-multi),1,D2,Penyakit kulit,0.03202,0
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+minilm-multi),2,D31,Dermis,0.03202,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+minilm-multi),3,D6,Kulit manusia,0.032,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+minilm-multi),4,D24,Kulit,0.03126,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+minilm-multi),5,D17,Kulit ari,0.03083,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+minilm-multi),6,D3,Keratinosit,0.02901,0
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+minilm-multi),7,D29,Stratum korneum,0.02797,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+minilm-multi),8,D21,Nekrolisis epidermal toksik,0.02758,0
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+minilm-multi),9,D130,Lupus vulgaris,0.02623,0
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+minilm-multi),10,D5,Kusta,0.02614,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+minilm-multi),1,D17,Kulit ari,0.03226,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+minilm-multi),2,D14,Melanin,0.03202,1
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+minilm-multi),3,D87,Melanosit,0.03175,1
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+minilm-multi),4,D28,arbutin alfa,0.0311,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+minilm-multi),5,D176,Melanosom,0.03078,1
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+minilm-multi),6,D38,Arbutin,0.02967,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+minilm-multi),7,D2,Penyakit kulit,0.02921,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+minilm-multi),8,D22,Pemutih kulit,0.02879,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+minilm-multi),9,D24,Kulit,0.02765,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+minilm-multi),10,D138,Pewarnaan rambut,0.02759,0
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+minilm-multi),1,D184,Maskara,0.03175,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+minilm-multi),2,D10,Kosmetik,0.03089,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+minilm-multi),3,D152,Pemenda wajah,0.03077,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+minilm-multi),4,D191,Thanakha,0.03008,0
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+minilm-multi),5,D85,Masker wajah,0.02921,0
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+minilm-multi),6,D47,Milia,0.02822,0
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+minilm-multi),7,D163,Celak,0.02765,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+minilm-multi),8,D172,Lipstik,0.0275,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+minilm-multi),9,D79,Tato,0.02721,0
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+minilm-multi),10,D190,Semprotan pengunci riasan,0.02692,1
+Q11,kudis tungau gatal,Hybrid RRF (BM25+minilm-multi),1,D64,Kutu air (penyakit),0.03031,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+minilm-multi),2,D20,Tinea kruris,0.03021,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+minilm-multi),3,D27,Biang keringat,0.03009,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+minilm-multi),4,D94,Panau,0.02991,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+minilm-multi),5,D82,Eksem,0.02964,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+minilm-multi),6,D39,Kudis,0.02921,1
+Q11,kudis tungau gatal,Hybrid RRF (BM25+minilm-multi),7,D122,Kutu kasur,0.02905,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+minilm-multi),8,D62,Gatal perenang,0.02862,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+minilm-multi),9,D16,Alergi air,0.02831,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+minilm-multi),10,D34,Fluosinolon/hidrokuinon/tretinoin,0.02765,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+minilm-multi),1,D71,Demam berdarah dengue,0.03252,1
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+minilm-multi),2,D150,Chikungunya,0.03202,1
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+minilm-multi),3,D137,Malaria,0.032,1
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+minilm-multi),4,D9,Biduran,0.02903,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+minilm-multi),5,D122,Kutu kasur,0.02837,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+minilm-multi),6,D187,Pembatasan sosial,0.02797,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+minilm-multi),7,D133,Influenza,0.02778,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+minilm-multi),8,D129,Impetigo,0.02758,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+minilm-multi),9,D75,Teori kuman penyakit,0.02748,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+minilm-multi),10,D149,Penyakit tropis terabaikan,0.02688,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+minilm-multi),1,D58,Ketombe,0.03252,1
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+minilm-multi),2,D116,Deskuamasi,0.03101,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+minilm-multi),3,D24,Kulit,0.02738,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+minilm-multi),4,D53,Kosmeseutikal,0.02711,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+minilm-multi),5,D94,Panau,0.02705,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+minilm-multi),6,D47,Milia,0.0259,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+minilm-multi),7,D97,Sampo,0.02584,1
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+minilm-multi),8,D2,Penyakit kulit,0.02516,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+minilm-multi),9,D55,Folikulitis,0.02431,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+minilm-multi),10,D69,Keratolitik,0.02377,0
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+minilm-multi),1,D46,Infeksi kulit,0.03089,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+minilm-multi),2,D5,Kusta,0.02927,0
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+minilm-multi),3,D83,Bisul,0.0283,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+minilm-multi),4,D41,Bullous impetigo,0.02791,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+minilm-multi),5,D119,Furunkel,0.02773,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+minilm-multi),6,D129,Impetigo,0.02711,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+minilm-multi),7,D130,Lupus vulgaris,0.02703,0
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+minilm-multi),8,D107,Eritema multiform,0.02633,0
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+minilm-multi),9,D20,Tinea kruris,0.02614,0
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+minilm-multi),10,D8,Jerawat batu,0.02565,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+minilm-multi),1,D82,Eksem,0.03105,1
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+minilm-multi),2,D46,Infeksi kulit,0.03101,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+minilm-multi),3,D1,Psoriasis,0.03068,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+minilm-multi),4,D20,Tinea kruris,0.02986,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+minilm-multi),5,D67,Dermatitis kontak iritan,0.02986,1
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+minilm-multi),6,D9,Biduran,0.02939,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+minilm-multi),7,D3,Keratinosit,0.02921,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+minilm-multi),8,D7,Alergi,0.02725,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+minilm-multi),9,D58,Ketombe,0.02703,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+minilm-multi),10,D61,Dermatitis atopik,0.02692,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+minilm-multi),1,D12,Pori-pori,0.03252,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+minilm-multi),2,D11,Jerawat,0.03151,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+minilm-multi),3,D2,Penyakit kulit,0.0315,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+minilm-multi),4,D47,Milia,0.03101,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+minilm-multi),5,D85,Masker wajah,0.03089,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+minilm-multi),6,D19,Komedo,0.02957,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+minilm-multi),7,D86,Peluluran,0.02878,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+minilm-multi),8,D139,Krim dingin,0.02817,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+minilm-multi),9,D25,Minyak bayi,0.02743,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+minilm-multi),10,D80,Kelenjar minyak,0.02706,1
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+minilm-multi),1,D9,Biduran,0.03279,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+minilm-multi),2,D122,Kutu kasur,0.03226,1
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+minilm-multi),3,D137,Malaria,0.03126,1
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+minilm-multi),4,D15,Anafilaksis,0.03126,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+minilm-multi),5,D7,Alergi,0.02986,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+minilm-multi),6,D71,Demam berdarah dengue,0.02964,1
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+minilm-multi),7,D33,Minyak tea tree,0.02813,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+minilm-multi),8,D75,Teori kuman penyakit,0.02797,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+minilm-multi),9,D23,Penyakit autoimun kulit,0.02705,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+minilm-multi),10,D142,Alergen,0.02703,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+minilm-multi),1,D34,Fluosinolon/hidrokuinon/tretinoin,0.03279,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+minilm-multi),2,D48,Erupsi obat,0.03055,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+minilm-multi),3,D4,Perawatan kulit,0.03031,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+minilm-multi),4,D47,Milia,0.02983,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+minilm-multi),5,D23,Penyakit autoimun kulit,0.02878,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+minilm-multi),6,D21,Nekrolisis epidermal toksik,0.02818,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+minilm-multi),7,D58,Ketombe,0.02753,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+minilm-multi),8,D102,Eritroderma,0.02643,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+minilm-multi),9,D8,Jerawat batu,0.02626,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+minilm-multi),10,D35,Sindrom Stevens–Johnson,0.02559,1
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+minilm-multi),1,D24,Kulit,0.03227,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+minilm-multi),2,D179,Hematidrosis,0.032,1
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+minilm-multi),3,D27,Biang keringat,0.03178,1
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+minilm-multi),4,D186,Kelenjar keringat,0.03125,1
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+minilm-multi),5,D80,Kelenjar minyak,0.03083,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+minilm-multi),6,D2,Penyakit kulit,0.03031,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+minilm-multi),7,D6,Kulit manusia,0.02899,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+minilm-multi),8,D126,Radang paru-paru,0.0276,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+minilm-multi),9,D94,Panau,0.02721,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+minilm-multi),10,D36,Mantel asam,0.02692,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+minilm-multi),1,D185,Vernix caseosa,0.03227,1
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+minilm-multi),2,D25,Minyak bayi,0.032,1
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+minilm-multi),3,D2,Penyakit kulit,0.0311,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+minilm-multi),4,D47,Milia,0.03078,1
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+minilm-multi),5,D135,Neurofibromatosis,0.02901,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+minilm-multi),6,D57,Ruam popok,0.02797,1
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+minilm-multi),7,D51,Koproporfiria herediter,0.0278,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+minilm-multi),8,D4,Perawatan kulit,0.02743,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+minilm-multi),9,D134,Sindrom cutis laxa,0.02614,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+minilm-multi),10,D41,Bullous impetigo,0.02593,0
+Q1,obat jerawat,Hybrid RRF (BM25+e5-base),1,D11,Jerawat,0.03252,1
+Q1,obat jerawat,Hybrid RRF (BM25+e5-base),2,D8,Jerawat batu,0.03252,1
+Q1,obat jerawat,Hybrid RRF (BM25+e5-base),3,D45,Asam azelat,0.03126,1
+Q1,obat jerawat,Hybrid RRF (BM25+e5-base),4,D4,Perawatan kulit,0.0308,0
+Q1,obat jerawat,Hybrid RRF (BM25+e5-base),5,D52,Klindamisin/benzoil peroksida,0.03054,1
+Q1,obat jerawat,Hybrid RRF (BM25+e5-base),6,D89,Nikotinamida,0.02964,0
+Q1,obat jerawat,Hybrid RRF (BM25+e5-base),7,D153,Isotretinoin,0.02914,1
+Q1,obat jerawat,Hybrid RRF (BM25+e5-base),8,D69,Keratolitik,0.02857,0
+Q1,obat jerawat,Hybrid RRF (BM25+e5-base),9,D121,Bisabolol,0.02822,0
+Q1,obat jerawat,Hybrid RRF (BM25+e5-base),10,D40,Rosasea,0.02748,0
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-base),1,D105,Indeks ultraviolet,0.03252,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-base),2,D4,Perawatan kulit,0.03178,0
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-base),3,D100,Avobenzona,0.03175,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-base),4,D18,Oksibenzona,0.03126,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-base),5,D50,Asam 4-aminobenzoat,0.03058,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-base),6,D112,Oktil metoksisinamat,0.0303,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-base),7,D108,Oktokrilena,0.02991,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-base),8,D155,4-metilbenzilidena kamper,0.02808,1
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-base),9,D26,Petrolatum,0.02783,0
+Q2,tabir surya pelindung sinar ultraviolet,Hybrid RRF (BM25+e5-base),10,D123,Karsinoma sel skuamosa,0.0278,0
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-base),1,D164,Jamur kuku,0.03252,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-base),2,D46,Infeksi kulit,0.03202,0
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-base),3,D110,Mukormikosis,0.03102,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-base),4,D59,Dermatomikosis,0.03055,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-base),5,D90,Kurap,0.03016,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-base),6,D64,Kutu air (penyakit),0.02941,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-base),7,D20,Tinea kruris,0.02924,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-base),8,D194,Tinea kapitis,0.02872,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-base),9,D169,Favus,0.02783,1
+Q3,infeksi jamur pada kulit,Hybrid RRF (BM25+e5-base),10,D94,Panau,0.02775,1
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-base),1,D15,Anafilaksis,0.03279,1
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-base),2,D7,Alergi,0.03226,1
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-base),3,D48,Erupsi obat,0.03175,0
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-base),4,D171,Ibuprofen,0.03055,0
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-base),5,D63,Rinitis,0.03009,0
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-base),6,D74,Sulfonamida (obat),0.02963,0
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-base),7,D35,Sindrom Stevens–Johnson,0.02951,0
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-base),8,D16,Alergi air,0.02872,0
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-base),9,D192,Angioedema,0.02831,1
+Q4,reaksi alergi berat anafilaksis,Hybrid RRF (BM25+e5-base),10,D142,Alergen,0.02801,1
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-base),1,D43,Pelembap,0.03279,1
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-base),2,D93,Xeroderma,0.03226,1
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-base),3,D4,Perawatan kulit,0.0315,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-base),4,D131,Pelembap bibir,0.03102,1
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-base),5,D13,Korneosit,0.02921,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-base),6,D20,Tinea kruris,0.0289,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-base),7,D139,Krim dingin,0.02878,1
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-base),8,D80,Kelenjar minyak,0.02797,0
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-base),9,D26,Petrolatum,0.02778,1
+Q5,pelembap untuk kulit kering,Hybrid RRF (BM25+e5-base),10,D69,Keratolitik,0.02778,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-base),1,D22,Pemutih kulit,0.03178,1
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-base),2,D28,arbutin alfa,0.03132,1
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-base),3,D53,Kosmeseutikal,0.03012,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-base),4,D30,Porfiria,0.02788,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-base),5,D6,Kulit manusia,0.02737,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-base),6,D38,Arbutin,0.02663,1
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-base),7,D45,Asam azelat,0.02633,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-base),8,D65,Xeroderma pigmentosum,0.02593,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-base),9,D51,Koproporfiria herediter,0.02556,0
+Q6,pemutih kulit hiperpigmentasi,Hybrid RRF (BM25+e5-base),10,D17,Kulit ari,0.02552,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-base),1,D123,Karsinoma sel skuamosa,0.03279,1
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-base),2,D56,Karsinoma sel basal,0.03175,1
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-base),3,D78,Lapisan basal,0.03175,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-base),4,D76,Kanker kulit,0.03128,1
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-base),5,D73,Sel Merkel,0.03012,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-base),6,D65,Xeroderma pigmentosum,0.03009,1
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-base),7,D66,Penyakit cangkok melawan inang,0.02881,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-base),8,D4,Perawatan kulit,0.02831,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-base),9,D153,Isotretinoin,0.02821,0
+Q7,kanker kulit karsinoma,Hybrid RRF (BM25+e5-base),10,D114,Penggelapan kulit tanpa matahari,0.02817,0
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-base),1,D31,Dermis,0.03279,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-base),2,D6,Kulit manusia,0.03226,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-base),3,D2,Penyakit kulit,0.0315,0
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-base),4,D24,Kulit,0.0315,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-base),5,D17,Kulit ari,0.03009,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-base),6,D29,Stratum korneum,0.02881,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-base),7,D78,Lapisan basal,0.02858,1
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-base),8,D3,Keratinosit,0.02797,0
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-base),9,D43,Pelembap,0.02797,0
+Q8,lapisan kulit epidermis dermis,Hybrid RRF (BM25+e5-base),10,D41,Bullous impetigo,0.02773,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-base),1,D14,Melanin,0.03279,1
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-base),2,D17,Kulit ari,0.032,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-base),3,D87,Melanosit,0.032,1
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-base),4,D176,Melanosom,0.03101,1
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-base),5,D162,Lapisan Malpighi,0.03054,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-base),6,D2,Penyakit kulit,0.02985,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-base),7,D28,arbutin alfa,0.0292,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-base),8,D22,Pemutih kulit,0.02837,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-base),9,D38,Arbutin,0.02817,0
+Q9,melanin pigmen warna kulit,Hybrid RRF (BM25+e5-base),10,D6,Kulit manusia,0.02767,0
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-base),1,D184,Maskara,0.03252,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-base),2,D10,Kosmetik,0.03202,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-base),3,D172,Lipstik,0.032,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-base),4,D106,Perona pipi,0.02986,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-base),5,D190,Semprotan pengunci riasan,0.02964,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-base),6,D152,Pemenda wajah,0.02927,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-base),7,D163,Celak,0.0292,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-base),8,D143,Kilap bibir,0.02908,1
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-base),9,D85,Masker wajah,0.02869,0
+Q10,riasan wajah lipstik maskara,Hybrid RRF (BM25+e5-base),10,D79,Tato,0.02844,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-base),1,D39,Kudis,0.03279,1
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-base),2,D33,Minyak tea tree,0.03175,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-base),3,D64,Kutu air (penyakit),0.03031,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-base),4,D20,Tinea kruris,0.03021,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-base),5,D94,Panau,0.02967,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-base),6,D27,Biang keringat,0.02879,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-base),7,D62,Gatal perenang,0.02844,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-base),8,D122,Kutu kasur,0.02715,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-base),9,D2,Penyakit kulit,0.02629,0
+Q11,kudis tungau gatal,Hybrid RRF (BM25+e5-base),10,D149,Penyakit tropis terabaikan,0.02515,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-base),1,D71,Demam berdarah dengue,0.03252,1
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-base),2,D150,Chikungunya,0.03227,1
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-base),3,D137,Malaria,0.032,1
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-base),4,D44,Antraks,0.03031,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-base),5,D75,Teori kuman penyakit,0.03012,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-base),6,D133,Influenza,0.02904,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-base),7,D129,Impetigo,0.02881,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-base),8,D167,Leptospirosis,0.02798,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-base),9,D125,Frambusia,0.02743,0
+Q12,penyakit ditularkan nyamuk,Hybrid RRF (BM25+e5-base),10,D156,Gastroenteritis,0.02742,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-base),1,D58,Ketombe,0.03279,1
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-base),2,D97,Sampo,0.03226,1
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-base),3,D53,Kosmeseutikal,0.03175,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-base),4,D116,Deskuamasi,0.03125,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-base),5,D4,Perawatan kulit,0.03054,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-base),6,D69,Keratolitik,0.03031,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-base),7,D169,Favus,0.02986,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-base),8,D33,Minyak tea tree,0.02859,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-base),9,D26,Petrolatum,0.02819,0
+Q13,ketombe sampo kulit kepala,Hybrid RRF (BM25+e5-base),10,D194,Tinea kapitis,0.02742,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-base),1,D83,Bisul,0.03279,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-base),2,D119,Furunkel,0.03077,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-base),3,D46,Infeksi kulit,0.03062,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-base),4,D160,Bisul gigi,0.02986,0
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-base),5,D129,Impetigo,0.02903,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-base),6,D41,Bullous impetigo,0.02886,1
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-base),7,D130,Lupus vulgaris,0.02798,0
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-base),8,D75,Teori kuman penyakit,0.02727,0
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-base),9,D44,Antraks,0.02665,0
+Q14,bisul infeksi bakteri kulit,Hybrid RRF (BM25+e5-base),10,D170,Polikresulen,0.02604,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-base),1,D61,Dermatitis atopik,0.03252,1
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-base),2,D82,Eksem,0.03252,1
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-base),3,D46,Infeksi kulit,0.02967,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-base),4,D67,Dermatitis kontak iritan,0.02941,1
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-base),5,D20,Tinea kruris,0.02924,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-base),6,D9,Biduran,0.02921,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-base),7,D62,Gatal perenang,0.02791,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-base),8,D1,Psoriasis,0.02694,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-base),9,D23,Penyakit autoimun kulit,0.02685,0
+Q15,dermatitis eksem radang kulit,Hybrid RRF (BM25+e5-base),10,D7,Alergi,0.02674,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-base),1,D12,Pori-pori,0.03279,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-base),2,D11,Jerawat,0.03226,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-base),3,D2,Penyakit kulit,0.0315,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-base),4,D19,Komedo,0.03102,1
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-base),5,D85,Masker wajah,0.03012,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-base),6,D25,Minyak bayi,0.02901,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-base),7,D17,Kulit ari,0.02899,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-base),8,D86,Peluluran,0.02727,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-base),9,D43,Pelembap,0.02715,0
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,Hybrid RRF (BM25+e5-base),10,D8,Jerawat batu,0.02629,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-base),1,D122,Kutu kasur,0.03226,1
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-base),2,D71,Demam berdarah dengue,0.03154,1
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-base),3,D9,Biduran,0.03089,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-base),4,D44,Antraks,0.03031,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-base),5,D15,Anafilaksis,0.02996,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-base),6,D150,Chikungunya,0.02964,1
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-base),7,D7,Alergi,0.02941,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-base),8,D137,Malaria,0.0289,1
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-base),9,D147,Faringitis streptokokus,0.02808,0
+Q17,penyakit akibat gigitan serangga,Hybrid RRF (BM25+e5-base),10,D149,Penyakit tropis terabaikan,0.02798,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-base),1,D21,Nekrolisis epidermal toksik,0.03226,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-base),2,D48,Erupsi obat,0.03202,1
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-base),3,D34,Fluosinolon/hidrokuinon/tretinoin,0.03154,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-base),4,D93,Xeroderma,0.03037,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-base),5,D4,Perawatan kulit,0.03031,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-base),6,D58,Ketombe,0.02804,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-base),7,D1,Psoriasis,0.02744,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-base),8,D47,Milia,0.0274,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-base),9,D60,Kapalan,0.02699,0
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,Hybrid RRF (BM25+e5-base),10,D35,Sindrom Stevens–Johnson,0.02688,1
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-base),1,D24,Kulit,0.03279,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-base),2,D186,Kelenjar keringat,0.03175,1
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-base),3,D179,Hematidrosis,0.0315,1
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-base),4,D27,Biang keringat,0.03126,1
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-base),5,D80,Kelenjar minyak,0.03105,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-base),6,D2,Penyakit kulit,0.03031,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-base),7,D36,Mantel asam,0.02964,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-base),8,D6,Kulit manusia,0.02801,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-base),9,D37,Kehilangan air transepidermal,0.02778,0
+Q19,bagaimana tubuh mengeluarkan keringat,Hybrid RRF (BM25+e5-base),10,D116,Deskuamasi,0.02753,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-base),1,D25,Minyak bayi,0.032,1
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-base),2,D41,Bullous impetigo,0.03175,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-base),3,D185,Vernix caseosa,0.03154,1
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-base),4,D2,Penyakit kulit,0.03058,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-base),5,D47,Milia,0.02904,1
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-base),6,D4,Perawatan kulit,0.02844,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-base),7,D134,Sindrom cutis laxa,0.02675,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-base),8,D57,Ruam popok,0.02633,1
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-base),9,D95,Bedak,0.02558,0
+Q20,merawat kulit bayi yang baru lahir,Hybrid RRF (BM25+e5-base),10,D135,Neurofibromatosis,0.0241,0

@@ -1,0 +1,87 @@
+{
+  "versions": {
+    "python": "3.13.18",
+    "sentence-transformers": "5.7.0",
+    "torch": "2.14.1+cu130",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "device": "cuda"
+  },
+  "seed": 42,
+  "ks": [
+    5,
+    10
+  ],
+  "rrf_k": 60,
+  "bm25": {
+    "k1": 1.2,
+    "b": 0.75
+  },
+  "primary_model": "e5-small",
+  "aggregation": "max",
+  "data": {
+    "jumlah_awal": 195,
+    "dibuang_kosong": 0,
+    "dibuang_duplikat": 0,
+    "jumlah_akhir": 195,
+    "median_kata": 357.0,
+    "mean_kata": 655.5230769230769,
+    "max_kata": 10291,
+    "min_kata": 62
+  },
+  "n_queries": 20,
+  "models": {
+    "e5-small": {
+      "name": "intfloat/multilingual-e5-small",
+      "q_prefix": "query: ",
+      "d_prefix": "passage: ",
+      "max_len": 512,
+      "chunk_words": 150,
+      "overlap": 30,
+      "n_chunks": 1084,
+      "emb_dim": 384,
+      "embed_seconds": 10.5,
+      "source": "https://huggingface.co/intfloat/multilingual-e5-small"
+    },
+    "minilm-multi": {
+      "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "q_prefix": "",
+      "d_prefix": "",
+      "max_len": 128,
+      "chunk_words": 60,
+      "overlap": 15,
+      "n_chunks": 2535,
+      "emb_dim": 384,
+      "embed_seconds": 9.5,
+      "source": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+    },
+    "e5-base": {
+      "name": "intfloat/multilingual-e5-base",
+      "q_prefix": "query: ",
+      "d_prefix": "passage: ",
+      "max_len": 512,
+      "chunk_words": 150,
+      "overlap": 30,
+      "n_chunks": 1084,
+      "emb_dim": 768,
+      "embed_seconds": 20.3,
+      "source": "https://huggingface.co/intfloat/multilingual-e5-base"
+    }
+  },
+  "latency_ms_per_query": {
+    "BM25": 3.6,
+    "TF-IDF": 0.23,
+    "Semantic e5-small": 14.36,
+    "Semantic minilm-multi": 15.4,
+    "Semantic e5-base": 16.69,
+    "Hybrid RRF (BM25+e5-small)": 13.51,
+    "Hybrid RRF (BM25+minilm-multi)": 17.23,
+    "Hybrid RRF (BM25+e5-base)": 17.2
+  },
+  "spearman_overlap_vs_gain": [
+    -0.06271326105146069,
+    0.7928114047803954
+  ]
+}

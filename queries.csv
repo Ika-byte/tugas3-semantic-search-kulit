@@ -1,0 +1,21 @@
+query_id,query,tipe,kriteria_relevan,relevant_docs
+Q1,obat jerawat,kata-kunci,Topik utama dokumen adalah jerawat atau obat/perawatan yang khusus untuk jerawat,D8;D11;D19;D52;D45;D153
+Q2,tabir surya pelindung sinar ultraviolet,kata-kunci,Dokumen tentang bahan penyerap UV/tabir surya atau indeks UV,D18;D100;D112;D108;D155;D50;D105
+Q3,infeksi jamur pada kulit,kata-kunci,Dokumen tentang penyakit atau obat infeksi jamur (kulit/kuku/rambut/telinga),D20;D59;D64;D90;D94;D164;D169;D194;D91;D173;D110;D127
+Q4,reaksi alergi berat anafilaksis,kata-kunci,Dokumen tentang alergi/hipersensitivitas dan manifestasinya,D15;D7;D142;D192;D9;D101
+Q5,pelembap untuk kulit kering,kata-kunci,Topik utama pelembap/emolien atau kondisi kulit kering,D43;D131;D93;D54;D77;D26;D139
+Q6,pemutih kulit hiperpigmentasi,kata-kunci,Dokumen tentang pemutih/pencerah kulit atau kelainan pigmentasi,D22;D28;D38;D124;D118;D34;D180;D115;D154;D104
+Q7,kanker kulit karsinoma,kata-kunci,Dokumen tentang keganasan kulit atau kelainan yang sangat berisiko kanker kulit,D76;D56;D123;D65
+Q8,lapisan kulit epidermis dermis,kata-kunci,Dokumen tentang anatomi/lapisan penyusun kulit,D6;D24;D31;D17;D29;D78;D162;D88;D117
+Q9,melanin pigmen warna kulit,kata-kunci,Dokumen tentang melanin dan struktur/kelainan terkait pigmen,D14;D87;D176;D144;D118
+Q10,riasan wajah lipstik maskara,kata-kunci,Dokumen tentang kosmetik riasan wajah,D10;D172;D143;D106;D184;D163;D182;D190;D152;D178;D95;D161
+Q11,kudis tungau gatal,kata-kunci,Dokumen tentang kudis (skabies),D39
+Q12,penyakit ditularkan nyamuk,kata-kunci,Dokumen tentang penyakit yang ditularkan oleh nyamuk,D71;D137;D150
+Q13,ketombe sampo kulit kepala,kata-kunci,Dokumen tentang ketombe/sampo/infeksi kulit kepala,D58;D97;D194
+Q14,bisul infeksi bakteri kulit,kata-kunci,Dokumen tentang infeksi bakteri pada kulit,D83;D119;D55;D41;D129;D46;D189
+Q15,dermatitis eksem radang kulit,kata-kunci,Dokumen tentang dermatitis/eksem/ruam,D61;D67;D82;D57;D49
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,parafrase,Dokumen yang topik utamanya sebum/kelenjar minyak atau penyumbatan pori-pori,D19;D12;D80
+Q17,penyakit akibat gigitan serangga,parafrase,"Dokumen tentang penyakit/gangguan kulit yang disebabkan gigitan nyamuk, tungau, atau serangga penghisap darah",D71;D137;D150;D122;D39
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,parafrase,Dokumen tentang reaksi kulit berat/efek samping obat pada kulit,D21;D35;D48;D107
+Q19,bagaimana tubuh mengeluarkan keringat,parafrase,Dokumen tentang kelenjar keringat atau gangguan terkait keringat,D186;D27;D179
+Q20,merawat kulit bayi yang baru lahir,parafrase,"Dokumen tentang kulit/perawatan bayi baru lahir (minyak bayi, ruam popok, vernix, milia)",D25;D57;D185;D47

@@ -1,0 +1,161 @@
+query_id,metode,P@5,R@5,P@10,R@10,MRR,AP@10,AP(full),nDCG@10,query,tipe,n_rel
+Q1,BM25,1.0,0.83333,0.5,0.83333,1.0,0.83333,0.91667,0.89221,obat jerawat,kata-kunci,6
+Q2,BM25,0.8,0.57143,0.7,1.0,1.0,0.93793,0.93793,0.98038,tabir surya pelindung sinar ultraviolet,kata-kunci,7
+Q3,BM25,0.8,0.33333,0.9,0.75,1.0,0.81544,0.80296,0.90521,infeksi jamur pada kulit,kata-kunci,12
+Q4,BM25,0.4,0.33333,0.4,0.66667,1.0,0.45556,0.57758,0.67209,reaksi alergi berat anafilaksis,kata-kunci,6
+Q5,BM25,0.6,0.42857,0.3,0.42857,1.0,0.42857,0.6172,0.58574,pelembap untuk kulit kering,kata-kunci,7
+Q6,BM25,0.6,0.3,0.5,0.5,1.0,0.36476,0.47232,0.56704,pemutih kulit hiperpigmentasi,kata-kunci,10
+Q7,BM25,0.4,0.5,0.4,1.0,1.0,0.75,0.75,0.89889,kanker kulit karsinoma,kata-kunci,4
+Q8,BM25,0.6,0.33333,0.5,0.55556,1.0,0.45062,0.57914,0.64577,lapisan kulit epidermis dermis,kata-kunci,9
+Q9,BM25,0.6,0.6,0.3,0.6,1.0,0.48333,0.54833,0.65481,melanin pigmen warna kulit,kata-kunci,5
+Q10,BM25,0.8,0.33333,0.7,0.58333,1.0,0.61611,0.66846,0.76823,riasan wajah lipstik maskara,kata-kunci,12
+Q11,BM25,0.2,1.0,0.1,1.0,1.0,1.0,1.0,1.0,kudis tungau gatal,kata-kunci,1
+Q12,BM25,0.6,1.0,0.3,1.0,1.0,1.0,1.0,1.0,penyakit ditularkan nyamuk,kata-kunci,3
+Q13,BM25,0.4,0.66667,0.2,0.66667,1.0,0.66667,0.73333,0.76536,ketombe sampo kulit kepala,kata-kunci,3
+Q14,BM25,0.6,0.42857,0.4,0.57143,1.0,0.3873,0.45785,0.6014,bisul infeksi bakteri kulit,kata-kunci,7
+Q15,BM25,0.4,0.4,0.3,0.6,1.0,0.475,0.49341,0.66014,dermatitis eksem radang kulit,kata-kunci,5
+Q16,BM25,0.4,0.66667,0.2,0.66667,1.0,0.55556,0.59722,0.70392,bagaimana wajah berminyak dan pori-pori bisa tersumbat,parafrase,3
+Q17,BM25,0.4,0.4,0.4,0.8,0.5,0.36889,0.39389,0.5681,penyakit akibat gigitan serangga,parafrase,5
+Q18,BM25,0.6,0.75,0.3,0.75,0.5,0.4,0.44,0.56545,kulit mengelupas parah akibat reaksi terhadap obat,parafrase,4
+Q19,BM25,0.6,1.0,0.3,1.0,0.33333,0.47778,0.47778,0.61829,bagaimana tubuh mengeluarkan keringat,parafrase,3
+Q20,BM25,0.4,0.5,0.3,0.75,1.0,0.54167,0.59722,0.72463,merawat kulit bayi yang baru lahir,parafrase,4
+Q1,TF-IDF,0.8,0.66667,0.5,0.83333,1.0,0.7375,0.80417,0.85735,obat jerawat,kata-kunci,6
+Q2,TF-IDF,0.6,0.42857,0.6,0.85714,0.5,0.55357,0.61607,0.69662,tabir surya pelindung sinar ultraviolet,kata-kunci,7
+Q3,TF-IDF,0.8,0.33333,0.9,0.75,1.0,0.7571,0.78011,0.86114,infeksi jamur pada kulit,kata-kunci,12
+Q4,TF-IDF,0.6,0.5,0.4,0.66667,1.0,0.56667,0.67425,0.7323,reaksi alergi berat anafilaksis,kata-kunci,6
+Q5,TF-IDF,0.6,0.42857,0.3,0.42857,1.0,0.42857,0.56243,0.58574,pelembap untuk kulit kering,kata-kunci,7
+Q6,TF-IDF,1.0,0.5,0.5,0.5,1.0,0.5,0.59433,0.64893,pemutih kulit hiperpigmentasi,kata-kunci,10
+Q7,TF-IDF,0.6,0.75,0.4,1.0,1.0,0.91667,0.91667,0.97093,kanker kulit karsinoma,kata-kunci,4
+Q8,TF-IDF,0.8,0.44444,0.7,0.77778,1.0,0.67134,0.76922,0.81505,lapisan kulit epidermis dermis,kata-kunci,9
+Q9,TF-IDF,0.6,0.6,0.3,0.6,1.0,0.48333,0.57941,0.65481,melanin pigmen warna kulit,kata-kunci,5
+Q10,TF-IDF,0.8,0.33333,0.7,0.58333,1.0,0.63611,0.67749,0.77787,riasan wajah lipstik maskara,kata-kunci,12
+Q11,TF-IDF,0.2,1.0,0.1,1.0,1.0,1.0,1.0,1.0,kudis tungau gatal,kata-kunci,1
+Q12,TF-IDF,0.6,1.0,0.3,1.0,1.0,1.0,1.0,1.0,penyakit ditularkan nyamuk,kata-kunci,3
+Q13,TF-IDF,0.4,0.66667,0.2,0.66667,1.0,0.66667,0.75758,0.76536,ketombe sampo kulit kepala,kata-kunci,3
+Q14,TF-IDF,0.6,0.42857,0.4,0.57143,1.0,0.47449,0.54082,0.65831,bisul infeksi bakteri kulit,kata-kunci,7
+Q15,TF-IDF,0.6,0.6,0.3,0.6,1.0,0.48333,0.50263,0.65481,dermatitis eksem radang kulit,kata-kunci,5
+Q16,TF-IDF,0.4,0.66667,0.3,1.0,1.0,0.6,0.6,0.80704,bagaimana wajah berminyak dan pori-pori bisa tersumbat,parafrase,3
+Q17,TF-IDF,0.2,0.2,0.3,0.6,1.0,0.35238,0.4321,0.57302,penyakit akibat gigitan serangga,parafrase,5
+Q18,TF-IDF,0.2,0.25,0.3,0.75,0.5,0.31548,0.36093,0.51549,kulit mengelupas parah akibat reaksi terhadap obat,parafrase,4
+Q19,TF-IDF,0.6,1.0,0.3,1.0,1.0,1.0,1.0,1.0,bagaimana tubuh mengeluarkan keringat,parafrase,3
+Q20,TF-IDF,0.6,0.75,0.4,1.0,1.0,0.7875,0.7875,0.91766,merawat kulit bayi yang baru lahir,parafrase,4
+Q1,Semantic e5-small,0.6,0.5,0.5,0.83333,1.0,0.65774,0.67815,0.82017,obat jerawat,kata-kunci,6
+Q2,Semantic e5-small,0.8,0.57143,0.7,1.0,0.5,0.72959,0.72959,0.80458,tabir surya pelindung sinar ultraviolet,kata-kunci,7
+Q3,Semantic e5-small,0.8,0.33333,0.8,0.66667,0.5,0.6171,0.69478,0.71629,infeksi jamur pada kulit,kata-kunci,12
+Q4,Semantic e5-small,0.4,0.33333,0.4,0.66667,1.0,0.4881,0.5716,0.68985,reaksi alergi berat anafilaksis,kata-kunci,6
+Q5,Semantic e5-small,0.6,0.42857,0.3,0.42857,1.0,0.34524,0.4849,0.5307,pelembap untuk kulit kering,kata-kunci,7
+Q6,Semantic e5-small,0.2,0.1,0.3,0.3,0.5,0.11667,0.21252,0.28351,pemutih kulit hiperpigmentasi,kata-kunci,10
+Q7,Semantic e5-small,0.8,1.0,0.4,1.0,1.0,0.95,0.95,0.98289,kanker kulit karsinoma,kata-kunci,4
+Q8,Semantic e5-small,0.8,0.44444,0.6,0.66667,1.0,0.56111,0.69147,0.72998,lapisan kulit epidermis dermis,kata-kunci,9
+Q9,Semantic e5-small,0.6,0.6,0.3,0.6,1.0,0.55,0.65513,0.69921,melanin pigmen warna kulit,kata-kunci,5
+Q10,Semantic e5-small,0.6,0.25,0.6,0.5,1.0,0.46417,0.59314,0.66519,riasan wajah lipstik maskara,kata-kunci,12
+Q11,Semantic e5-small,0.2,1.0,0.1,1.0,1.0,1.0,1.0,1.0,kudis tungau gatal,kata-kunci,1
+Q12,Semantic e5-small,0.6,1.0,0.3,1.0,1.0,0.80556,0.80556,0.90603,penyakit ditularkan nyamuk,kata-kunci,3
+Q13,Semantic e5-small,0.4,0.66667,0.3,1.0,1.0,0.79167,0.79167,0.9134,ketombe sampo kulit kepala,kata-kunci,3
+Q14,Semantic e5-small,1.0,0.71429,0.5,0.71429,1.0,0.71429,0.74209,0.81046,bisul infeksi bakteri kulit,kata-kunci,7
+Q15,Semantic e5-small,0.6,0.6,0.3,0.6,1.0,0.55,0.56861,0.69921,dermatitis eksem radang kulit,kata-kunci,5
+Q16,Semantic e5-small,0.4,0.66667,0.2,0.66667,1.0,0.46667,0.50667,0.65082,bagaimana wajah berminyak dan pori-pori bisa tersumbat,parafrase,3
+Q17,Semantic e5-small,0.2,0.2,0.3,0.6,0.33333,0.21905,0.28946,0.40344,penyakit akibat gigitan serangga,parafrase,5
+Q18,Semantic e5-small,0.4,0.5,0.2,0.5,1.0,0.5,0.53056,0.63668,kulit mengelupas parah akibat reaksi terhadap obat,parafrase,4
+Q19,Semantic e5-small,0.6,1.0,0.3,1.0,1.0,0.75556,0.75556,0.88546,bagaimana tubuh mengeluarkan keringat,parafrase,3
+Q20,Semantic e5-small,0.4,0.5,0.3,0.75,1.0,0.475,0.50203,0.68046,merawat kulit bayi yang baru lahir,parafrase,4
+Q1,Semantic minilm-multi,0.0,0.0,0.2,0.33333,0.16667,0.06944,0.17169,0.20325,obat jerawat,kata-kunci,6
+Q2,Semantic minilm-multi,0.6,0.42857,0.6,0.85714,1.0,0.73299,0.8239,0.86199,tabir surya pelindung sinar ultraviolet,kata-kunci,7
+Q3,Semantic minilm-multi,0.8,0.33333,0.6,0.5,0.5,0.4181,0.46554,0.57163,infeksi jamur pada kulit,kata-kunci,12
+Q4,Semantic minilm-multi,0.8,0.66667,0.5,0.83333,1.0,0.75238,0.75928,0.86275,reaksi alergi berat anafilaksis,kata-kunci,6
+Q5,Semantic minilm-multi,0.0,0.0,0.0,0.0,0.09091,0.0,0.15047,0.0,pelembap untuk kulit kering,kata-kunci,7
+Q6,Semantic minilm-multi,0.4,0.2,0.3,0.3,0.33333,0.11667,0.20851,0.27109,pemutih kulit hiperpigmentasi,kata-kunci,10
+Q7,Semantic minilm-multi,0.8,1.0,0.4,1.0,1.0,0.95,0.95,0.98289,kanker kulit karsinoma,kata-kunci,4
+Q8,Semantic minilm-multi,0.8,0.44444,0.5,0.55556,0.5,0.3713,0.45854,0.53213,lapisan kulit epidermis dermis,kata-kunci,9
+Q9,Semantic minilm-multi,0.4,0.4,0.4,0.8,0.33333,0.38095,0.40534,0.54951,melanin pigmen warna kulit,kata-kunci,5
+Q10,Semantic minilm-multi,0.4,0.16667,0.3,0.25,0.25,0.09833,0.24781,0.24619,riasan wajah lipstik maskara,kata-kunci,12
+Q11,Semantic minilm-multi,0.0,0.0,0.0,0.0,0.05556,0.0,0.05556,0.0,kudis tungau gatal,kata-kunci,1
+Q12,Semantic minilm-multi,0.6,1.0,0.3,1.0,1.0,0.91667,0.91667,0.96747,penyakit ditularkan nyamuk,kata-kunci,3
+Q13,Semantic minilm-multi,0.2,0.33333,0.1,0.33333,0.5,0.16667,0.19568,0.29608,ketombe sampo kulit kepala,kata-kunci,3
+Q14,Semantic minilm-multi,0.4,0.28571,0.3,0.42857,1.0,0.29932,0.39279,0.50394,bisul infeksi bakteri kulit,kata-kunci,7
+Q15,Semantic minilm-multi,0.0,0.0,0.2,0.4,0.16667,0.09048,0.14547,0.23386,dermatitis eksem radang kulit,kata-kunci,5
+Q16,Semantic minilm-multi,0.2,0.33333,0.2,0.66667,0.5,0.27778,0.3547,0.46324,bagaimana wajah berminyak dan pori-pori bisa tersumbat,parafrase,3
+Q17,Semantic minilm-multi,0.4,0.4,0.3,0.6,0.5,0.3,0.35365,0.48566,penyakit akibat gigitan serangga,parafrase,5
+Q18,Semantic minilm-multi,0.0,0.0,0.1,0.25,0.14286,0.03571,0.08761,0.13013,kulit mengelupas parah akibat reaksi terhadap obat,parafrase,4
+Q19,Semantic minilm-multi,0.6,1.0,0.3,1.0,1.0,0.91667,0.91667,0.96747,bagaimana tubuh mengeluarkan keringat,parafrase,3
+Q20,Semantic minilm-multi,0.6,0.75,0.4,1.0,0.5,0.64583,0.64583,0.74868,merawat kulit bayi yang baru lahir,parafrase,4
+Q1,Semantic e5-base,0.6,0.5,0.4,0.66667,1.0,0.54444,0.66647,0.71838,obat jerawat,kata-kunci,6
+Q2,Semantic e5-base,0.8,0.57143,0.6,0.85714,0.5,0.59286,0.65536,0.71296,tabir surya pelindung sinar ultraviolet,kata-kunci,7
+Q3,Semantic e5-base,0.8,0.33333,0.7,0.58333,0.5,0.52821,0.64345,0.65003,infeksi jamur pada kulit,kata-kunci,12
+Q4,Semantic e5-base,0.4,0.33333,0.4,0.66667,1.0,0.49074,0.58143,0.6924,reaksi alergi berat anafilaksis,kata-kunci,6
+Q5,Semantic e5-base,0.6,0.42857,0.4,0.57143,1.0,0.4881,0.59424,0.6646,pelembap untuk kulit kering,kata-kunci,7
+Q6,Semantic e5-base,0.2,0.1,0.2,0.2,1.0,0.12857,0.2224,0.29346,pemutih kulit hiperpigmentasi,kata-kunci,10
+Q7,Semantic e5-base,0.8,1.0,0.4,1.0,1.0,0.8875,0.8875,0.95583,kanker kulit karsinoma,kata-kunci,4
+Q8,Semantic e5-base,0.8,0.44444,0.7,0.77778,1.0,0.66869,0.75885,0.80833,lapisan kulit epidermis dermis,kata-kunci,9
+Q9,Semantic e5-base,0.6,0.6,0.4,0.8,1.0,0.62,0.65333,0.79134,melanin pigmen warna kulit,kata-kunci,5
+Q10,Semantic e5-base,0.8,0.33333,0.7,0.58333,1.0,0.59111,0.71278,0.75297,riasan wajah lipstik maskara,kata-kunci,12
+Q11,Semantic e5-base,0.2,1.0,0.1,1.0,1.0,1.0,1.0,1.0,kudis tungau gatal,kata-kunci,1
+Q12,Semantic e5-base,0.6,1.0,0.3,1.0,1.0,1.0,1.0,1.0,penyakit ditularkan nyamuk,kata-kunci,3
+Q13,Semantic e5-base,0.4,0.66667,0.2,0.66667,1.0,0.66667,0.75758,0.76536,ketombe sampo kulit kepala,kata-kunci,3
+Q14,Semantic e5-base,1.0,0.71429,0.5,0.71429,1.0,0.71429,0.78827,0.81046,bisul infeksi bakteri kulit,kata-kunci,7
+Q15,Semantic e5-base,0.4,0.4,0.4,0.8,1.0,0.56389,0.58241,0.76224,dermatitis eksem radang kulit,kata-kunci,5
+Q16,Semantic e5-base,0.2,0.33333,0.2,0.66667,1.0,0.44444,0.52137,0.63644,bagaimana wajah berminyak dan pori-pori bisa tersumbat,parafrase,3
+Q17,Semantic e5-base,0.4,0.4,0.3,0.6,1.0,0.5,0.58745,0.67396,penyakit akibat gigitan serangga,parafrase,5
+Q18,Semantic e5-base,0.4,0.5,0.2,0.5,1.0,0.5,0.57651,0.63668,kulit mengelupas parah akibat reaksi terhadap obat,parafrase,4
+Q19,Semantic e5-base,0.6,1.0,0.3,1.0,0.5,0.63889,0.63889,0.73283,bagaimana tubuh mengeluarkan keringat,parafrase,3
+Q20,Semantic e5-base,0.2,0.25,0.2,0.5,0.5,0.20833,0.34226,0.38536,merawat kulit bayi yang baru lahir,parafrase,4
+Q1,Hybrid RRF (BM25+e5-small),0.8,0.66667,0.5,0.83333,1.0,0.77222,0.82222,0.86968,obat jerawat,kata-kunci,6
+Q2,Hybrid RRF (BM25+e5-small),0.8,0.57143,0.7,1.0,1.0,0.87364,0.87364,0.94928,tabir surya pelindung sinar ultraviolet,kata-kunci,7
+Q3,Hybrid RRF (BM25+e5-small),0.8,0.33333,0.9,0.75,1.0,0.7571,0.80193,0.86114,infeksi jamur pada kulit,kata-kunci,12
+Q4,Hybrid RRF (BM25+e5-small),0.4,0.33333,0.4,0.66667,1.0,0.46991,0.59193,0.68008,reaksi alergi berat anafilaksis,kata-kunci,6
+Q5,Hybrid RRF (BM25+e5-small),0.6,0.42857,0.4,0.57143,1.0,0.45,0.62091,0.64614,pelembap untuk kulit kering,kata-kunci,7
+Q6,Hybrid RRF (BM25+e5-small),0.8,0.4,0.4,0.4,1.0,0.4,0.49789,0.56379,pemutih kulit hiperpigmentasi,kata-kunci,10
+Q7,Hybrid RRF (BM25+e5-small),0.8,1.0,0.4,1.0,1.0,0.8875,0.8875,0.95583,kanker kulit karsinoma,kata-kunci,4
+Q8,Hybrid RRF (BM25+e5-small),0.8,0.44444,0.6,0.66667,1.0,0.54048,0.64976,0.72179,lapisan kulit epidermis dermis,kata-kunci,9
+Q9,Hybrid RRF (BM25+e5-small),0.6,0.6,0.3,0.6,1.0,0.48333,0.57667,0.65481,melanin pigmen warna kulit,kata-kunci,5
+Q10,Hybrid RRF (BM25+e5-small),1.0,0.41667,0.7,0.58333,1.0,0.65571,0.75055,0.78592,riasan wajah lipstik maskara,kata-kunci,12
+Q11,Hybrid RRF (BM25+e5-small),0.2,1.0,0.1,1.0,1.0,1.0,1.0,1.0,kudis tungau gatal,kata-kunci,1
+Q12,Hybrid RRF (BM25+e5-small),0.6,1.0,0.3,1.0,1.0,1.0,1.0,1.0,penyakit ditularkan nyamuk,kata-kunci,3
+Q13,Hybrid RRF (BM25+e5-small),0.4,0.66667,0.3,1.0,1.0,0.77778,0.77778,0.90663,ketombe sampo kulit kepala,kata-kunci,3
+Q14,Hybrid RRF (BM25+e5-small),1.0,0.71429,0.5,0.71429,1.0,0.71429,0.74101,0.81046,bisul infeksi bakteri kulit,kata-kunci,7
+Q15,Hybrid RRF (BM25+e5-small),0.6,0.6,0.3,0.6,1.0,0.6,0.61739,0.72273,dermatitis eksem radang kulit,kata-kunci,5
+Q16,Hybrid RRF (BM25+e5-small),0.4,0.66667,0.2,0.66667,1.0,0.46667,0.52549,0.65082,bagaimana wajah berminyak dan pori-pori bisa tersumbat,parafrase,3
+Q17,Hybrid RRF (BM25+e5-small),0.4,0.4,0.4,0.8,0.5,0.36889,0.3952,0.5681,penyakit akibat gigitan serangga,parafrase,5
+Q18,Hybrid RRF (BM25+e5-small),0.4,0.5,0.2,0.5,1.0,0.5,0.57564,0.63668,kulit mengelupas parah akibat reaksi terhadap obat,parafrase,4
+Q19,Hybrid RRF (BM25+e5-small),0.6,1.0,0.3,1.0,0.5,0.53333,0.53333,0.67973,bagaimana tubuh mengeluarkan keringat,parafrase,3
+Q20,Hybrid RRF (BM25+e5-small),0.6,0.75,0.3,0.75,1.0,0.65,0.70556,0.7877,merawat kulit bayi yang baru lahir,parafrase,4
+Q1,Hybrid RRF (BM25+minilm-multi),0.4,0.33333,0.4,0.66667,1.0,0.41587,0.53009,0.64224,obat jerawat,kata-kunci,6
+Q2,Hybrid RRF (BM25+minilm-multi),0.8,0.57143,0.7,1.0,1.0,0.90935,0.90935,0.96833,tabir surya pelindung sinar ultraviolet,kata-kunci,7
+Q3,Hybrid RRF (BM25+minilm-multi),0.8,0.33333,0.7,0.58333,1.0,0.56071,0.67534,0.72545,infeksi jamur pada kulit,kata-kunci,12
+Q4,Hybrid RRF (BM25+minilm-multi),0.6,0.5,0.5,0.83333,1.0,0.66349,0.68675,0.81924,reaksi alergi berat anafilaksis,kata-kunci,6
+Q5,Hybrid RRF (BM25+minilm-multi),0.4,0.28571,0.3,0.42857,1.0,0.2619,0.45356,0.47601,pelembap untuk kulit kering,kata-kunci,7
+Q6,Hybrid RRF (BM25+minilm-multi),0.6,0.3,0.3,0.3,1.0,0.275,0.4201,0.45374,pemutih kulit hiperpigmentasi,kata-kunci,10
+Q7,Hybrid RRF (BM25+minilm-multi),0.8,1.0,0.4,1.0,1.0,0.95,0.95,0.98289,kanker kulit karsinoma,kata-kunci,4
+Q8,Hybrid RRF (BM25+minilm-multi),0.8,0.44444,0.5,0.55556,0.5,0.38122,0.49448,0.53633,lapisan kulit epidermis dermis,kata-kunci,9
+Q9,Hybrid RRF (BM25+minilm-multi),0.6,0.6,0.3,0.6,0.5,0.35333,0.45463,0.51477,melanin pigmen warna kulit,kata-kunci,5
+Q10,Hybrid RRF (BM25+minilm-multi),0.6,0.25,0.6,0.5,1.0,0.47964,0.59869,0.67542,riasan wajah lipstik maskara,kata-kunci,12
+Q11,Hybrid RRF (BM25+minilm-multi),0.0,0.0,0.1,1.0,0.16667,0.16667,0.16667,0.35621,kudis tungau gatal,kata-kunci,1
+Q12,Hybrid RRF (BM25+minilm-multi),0.6,1.0,0.3,1.0,1.0,1.0,1.0,1.0,penyakit ditularkan nyamuk,kata-kunci,3
+Q13,Hybrid RRF (BM25+minilm-multi),0.2,0.33333,0.2,0.66667,1.0,0.42857,0.47619,0.6257,ketombe sampo kulit kepala,kata-kunci,3
+Q14,Hybrid RRF (BM25+minilm-multi),0.8,0.57143,0.5,0.71429,1.0,0.57857,0.63432,0.73495,bisul infeksi bakteri kulit,kata-kunci,7
+Q15,Hybrid RRF (BM25+minilm-multi),0.4,0.4,0.3,0.6,1.0,0.34,0.366,0.5684,dermatitis eksem radang kulit,kata-kunci,5
+Q16,Hybrid RRF (BM25+minilm-multi),0.2,0.33333,0.3,1.0,1.0,0.54444,0.54444,0.77209,bagaimana wajah berminyak dan pori-pori bisa tersumbat,parafrase,3
+Q17,Hybrid RRF (BM25+minilm-multi),0.4,0.4,0.3,0.6,0.5,0.33333,0.41926,0.50438,penyakit akibat gigitan serangga,parafrase,5
+Q18,Hybrid RRF (BM25+minilm-multi),0.2,0.25,0.3,0.75,0.5,0.28333,0.30606,0.4982,kulit mengelupas parah akibat reaksi terhadap obat,parafrase,4
+Q19,Hybrid RRF (BM25+minilm-multi),0.6,1.0,0.3,1.0,0.5,0.63889,0.63889,0.73283,bagaimana tubuh mengeluarkan keringat,parafrase,3
+Q20,Hybrid RRF (BM25+minilm-multi),0.6,0.75,0.4,1.0,1.0,0.85417,0.85417,0.94387,merawat kulit bayi yang baru lahir,parafrase,4
+Q1,Hybrid RRF (BM25+e5-base),0.8,0.66667,0.5,0.83333,1.0,0.75238,0.84329,0.86275,obat jerawat,kata-kunci,6
+Q2,Hybrid RRF (BM25+e5-base),0.8,0.57143,0.7,1.0,1.0,0.82602,0.82602,0.91329,tabir surya pelindung sinar ultraviolet,kata-kunci,7
+Q3,Hybrid RRF (BM25+e5-base),0.8,0.33333,0.9,0.75,1.0,0.7571,0.81084,0.86114,infeksi jamur pada kulit,kata-kunci,12
+Q4,Hybrid RRF (BM25+e5-base),0.4,0.33333,0.4,0.66667,1.0,0.45556,0.59167,0.67209,reaksi alergi berat anafilaksis,kata-kunci,6
+Q5,Hybrid RRF (BM25+e5-base),0.6,0.42857,0.5,0.71429,1.0,0.55385,0.63719,0.74106,pelembap untuk kulit kering,kata-kunci,7
+Q6,Hybrid RRF (BM25+e5-base),0.4,0.2,0.3,0.3,1.0,0.25,0.40257,0.43735,pemutih kulit hiperpigmentasi,kata-kunci,10
+Q7,Hybrid RRF (BM25+e5-base),0.6,0.75,0.4,1.0,1.0,0.85417,0.85417,0.94387,kanker kulit karsinoma,kata-kunci,4
+Q8,Hybrid RRF (BM25+e5-base),0.8,0.44444,0.6,0.66667,1.0,0.58228,0.70556,0.73757,lapisan kulit epidermis dermis,kata-kunci,9
+Q9,Hybrid RRF (BM25+e5-base),0.6,0.6,0.3,0.6,1.0,0.48333,0.59452,0.65481,melanin pigmen warna kulit,kata-kunci,5
+Q10,Hybrid RRF (BM25+e5-base),1.0,0.41667,0.8,0.66667,1.0,0.8,0.81243,0.87012,riasan wajah lipstik maskara,kata-kunci,12
+Q11,Hybrid RRF (BM25+e5-base),0.2,1.0,0.1,1.0,1.0,1.0,1.0,1.0,kudis tungau gatal,kata-kunci,1
+Q12,Hybrid RRF (BM25+e5-base),0.6,1.0,0.3,1.0,1.0,1.0,1.0,1.0,penyakit ditularkan nyamuk,kata-kunci,3
+Q13,Hybrid RRF (BM25+e5-base),0.4,0.66667,0.3,1.0,1.0,0.76667,0.76667,0.90101,ketombe sampo kulit kepala,kata-kunci,3
+Q14,Hybrid RRF (BM25+e5-base),0.8,0.57143,0.5,0.71429,1.0,0.6619,0.71841,0.78999,bisul infeksi bakteri kulit,kata-kunci,7
+Q15,Hybrid RRF (BM25+e5-base),0.6,0.6,0.3,0.6,1.0,0.55,0.58932,0.69921,dermatitis eksem radang kulit,kata-kunci,5
+Q16,Hybrid RRF (BM25+e5-base),0.4,0.66667,0.2,0.66667,1.0,0.5,0.59091,0.67139,bagaimana wajah berminyak dan pori-pori bisa tersumbat,parafrase,3
+Q17,Hybrid RRF (BM25+e5-base),0.4,0.4,0.4,0.8,1.0,0.6,0.63226,0.78095,penyakit akibat gigitan serangga,parafrase,5
+Q18,Hybrid RRF (BM25+e5-base),0.4,0.5,0.3,0.75,1.0,0.575,0.63382,0.74953,kulit mengelupas parah akibat reaksi terhadap obat,parafrase,4
+Q19,Hybrid RRF (BM25+e5-base),0.6,1.0,0.3,1.0,0.5,0.63889,0.63889,0.73283,bagaimana tubuh mengeluarkan keringat,parafrase,3
+Q20,Hybrid RRF (BM25+e5-base),0.6,0.75,0.4,1.0,1.0,0.69167,0.69167,0.85974,merawat kulit bayi yang baru lahir,parafrase,4

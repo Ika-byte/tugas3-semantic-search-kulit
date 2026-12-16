@@ -1,0 +1,8 @@
+A,B,menang A,seri,kalah A,selisih rata2 (A-B),CI95 bawah,CI95 atas,p Wilcoxon
+Semantic e5-small,BM25,9,1,10,-0.01255,-0.08353,0.06156,0.65801
+Hybrid RRF (BM25+e5-small),BM25,12,4,4,0.04462,0.00707,0.08722,0.04942
+Hybrid RRF (BM25+e5-small),Semantic e5-small,10,4,6,0.05717,0.00711,0.10607,0.06267
+Semantic e5-small,TF-IDF,7,1,12,-0.05866,-0.13099,0.01363,0.12618
+BM25,TF-IDF,5,5,10,-0.04611,-0.1207,0.02733,0.15564
+Semantic minilm-multi,BM25,4,0,16,-0.22346,-0.3755,-0.07829,0.01362
+Semantic e5-base,BM25,10,3,7,-0.01159,-0.09606,0.06898,0.90579

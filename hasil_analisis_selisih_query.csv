@@ -1,0 +1,21 @@
+query_id,query,tipe,AP@10 semantic,AP@10 BM25,selisih (sem-BM25),kecocokan term query-dok relevan
+Q1,obat jerawat,kata-kunci,0.65774,0.83333,-0.1756,1.0
+Q2,tabir surya pelindung sinar ultraviolet,kata-kunci,0.72959,0.93793,-0.20833,0.91429
+Q3,infeksi jamur pada kulit,kata-kunci,0.6171,0.81544,-0.19833,0.91667
+Q4,reaksi alergi berat anafilaksis,kata-kunci,0.4881,0.45556,0.03254,0.70833
+Q5,pelembap untuk kulit kering,kata-kunci,0.34524,0.42857,-0.08333,0.95238
+Q6,pemutih kulit hiperpigmentasi,kata-kunci,0.11667,0.36476,-0.2481,0.56667
+Q7,kanker kulit karsinoma,kata-kunci,0.95,0.75,0.2,0.83333
+Q8,lapisan kulit epidermis dermis,kata-kunci,0.56111,0.45062,0.11049,0.75
+Q9,melanin pigmen warna kulit,kata-kunci,0.55,0.48333,0.06667,0.8
+Q10,riasan wajah lipstik maskara,kata-kunci,0.46417,0.61611,-0.15194,0.39583
+Q11,kudis tungau gatal,kata-kunci,1.0,1.0,0.0,1.0
+Q12,penyakit ditularkan nyamuk,kata-kunci,0.80556,1.0,-0.19444,1.0
+Q13,ketombe sampo kulit kepala,kata-kunci,0.79167,0.66667,0.125,0.83333
+Q14,bisul infeksi bakteri kulit,kata-kunci,0.71429,0.3873,0.32698,0.71429
+Q15,dermatitis eksem radang kulit,kata-kunci,0.55,0.475,0.075,0.45
+Q16,bagaimana wajah berminyak dan pori-pori bisa tersumbat,parafrase,0.46667,0.55556,-0.08889,0.75
+Q17,penyakit akibat gigitan serangga,parafrase,0.21905,0.36889,-0.14984,0.8
+Q18,kulit mengelupas parah akibat reaksi terhadap obat,parafrase,0.5,0.4,0.1,0.83333
+Q19,bagaimana tubuh mengeluarkan keringat,parafrase,0.75556,0.47778,0.27778,1.0
+Q20,merawat kulit bayi yang baru lahir,parafrase,0.475,0.54167,-0.06667,0.7
