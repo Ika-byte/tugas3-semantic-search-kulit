@@ -1,3 +1,6 @@
+<img width="947" height="495" alt="ss_bandingkan" src="https://github.com/user-attachments/assets/7214b3db-2bd5-4560-9a3d-96491f474206" />
+<img width="945" height="492" alt="ss_carakerja" src="https://github.com/user-attachments/assets/55bc479e-6e54-4845-a391-1177896acba6" />
+<img width="942" height="491" alt="ss_hasil" src="https://github.com/user-attachments/assets/fb020d6e-93d6-41ea-8cac-e8e7af687c06" />
 # Pencarian Semantik Kesehatan Kulit - Prototipe Information Retrieval
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
