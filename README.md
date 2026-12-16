@@ -163,10 +163,10 @@ tugas3-semantic-search-kulit/
 └── README.md                            # Dokumentasi proyek
 
 
-Penulis
+## Penulis
 - Nama: Ika Kurniati
 - NIM: 202310370311381
 - Program Studi: Informatika — Universitas Muhammadiyah Malang
 - Mata Kuliah: Temu Kembali Informasi (Tugas 3)
 - Catatan: Dataset berasal dari Wikipedia Bahasa Indonesia (lisensi CC BY-SA 4.0) dan hanya digunakan untuk keperluan akademik, bukan sebagai saran medis.
-bagian penulis ini ditaru dimana
+
