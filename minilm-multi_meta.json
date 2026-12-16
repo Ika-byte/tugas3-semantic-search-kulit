@@ -1,0 +1,1 @@
+{"model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2", "chunk_words": 60, "overlap": 15, "n_docs": 195}
