@@ -25,7 +25,7 @@ BASE = Path(__file__).parent
 DATA = BASE / "data" if (BASE / "data" / "dataset_crawling_ir.csv").exists() else BASE
 OUT = BASE / "outputs" if (BASE / "outputs" / "run_info.json").exists() else BASE
 EMB = OUT / "embeddings" if (OUT / "embeddings").exists() else BASE
-MODEL_PATHS = json.loads(os.environ.get("T3_MODEL_PATHS", "{}"))      # opsional: jalur model lokal
+MODEL_PATHS = json.loads(os.environ.get("T3_MODEL_PATHS", "{}"))
 EXAMPLES = ["obat jerawat", "infeksi jamur pada kulit", "kudis tungau gatal", "kanker kulit karsinoma",
             "penyakit akibat gigitan serangga", "merawat kulit bayi yang baru lahir",
             "bagaimana tubuh mengeluarkan keringat", "kulit mengelupas parah akibat reaksi terhadap obat"]
@@ -78,7 +78,7 @@ def load_sem(key):
 def sem_search(S, query, rep="max"):
     """query -> embedding -> cosine similarity -> skor dokumen. Mengembalikan (ranking, passage per dok, qvec, sims chunk)."""
     qv = S["model"].encode([S["q_prefix"] + query], normalize_embeddings=True, convert_to_numpy=True)[0]
-    sims = S["E"] @ qv                                  # vektor ternormalisasi -> dot product = cosine similarity
+    sims = S["E"] @ qv
     if rep == "trunc":
         sc = S["T"] @ qv
         best = {d: S["first"][d] for d in IDS}
@@ -207,21 +207,18 @@ html,body,[class*="css"],.stApp{font-family:'Inter',system-ui,sans-serif}
 #MainMenu,footer,[data-testid="stToolbar"],[data-testid="stDecoration"]{display:none!important}
 header[data-testid="stHeader"]{background:transparent}
 .block-container{padding-top:1.6rem;max-width:1180px}
-/* sidebar */
 [data-testid="stSidebar"]>div:first-child{background:linear-gradient(185deg,#DCEDE8 0%,#EAF3EE 45%,#F8EFE6 100%);border-right:1px solid var(--line)}
 [data-testid="stSidebar"] hr{border-color:rgba(31,111,106,.18)}
 [data-testid="stSidebar"] [data-testid="stExpander"]{background:rgba(255,255,255,.65);border:1px solid var(--line);border-radius:14px}
 .brand{display:flex;align-items:center;gap:12px;margin:2px 0 4px;padding:14px 14px;border-radius:18px;background:linear-gradient(135deg,#17625D,#2F8F87 70%,#E58B7E 150%);box-shadow:var(--shadow)}.brand .logo{width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-size:1.5rem}
 .brand h2{font-family:'Fraunces',serif;font-size:1.35rem;margin:0;line-height:1.1;color:#fff}.brand small{opacity:.9;font-size:.76rem;color:#fff}
 .sbstat{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}.sbstat div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 10px;font-size:.74rem;color:var(--muted)}.sbstat b{display:block;font-size:1.2rem;font-family:'Fraunces',serif;color:var(--teal)}
-/* hero */
 .hero{padding:34px 34px 28px;border-radius:24px;margin-bottom:18px;position:relative;overflow:hidden;color:#fff;box-shadow:var(--shadow);
  background:radial-gradient(700px 260px at 90% -30%,rgba(255,255,255,.28),transparent 60%),linear-gradient(120deg,#17625D 0%,#2F8F87 58%,#E58B7E 135%)}
 .hero:after{content:"";position:absolute;right:-60px;bottom:-90px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.08)}
 .hero h1{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:2.35rem;line-height:1.12;margin:0 0 10px;color:#fff;padding:0}
 .hero p{margin:0;max-width:720px;font-size:1.02rem;color:#fff;opacity:.96}
 .hero .tags{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap}.hero .tags span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.32);padding:3px 12px;border-radius:99px;font-size:.78rem;color:#fff}
-/* input */
 [data-testid="stTextInput"] input{font-size:1.08rem;padding:.85rem 1.1rem;border-radius:16px;border:1.5px solid var(--line);background:#fff;box-shadow:var(--shadow)}
 [data-testid="stTextInput"] input:focus{border-color:var(--teal2);box-shadow:0 0 0 3px rgba(47,143,135,.18)}
 .stButton>button{border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.82rem;padding:.25rem .9rem;transition:all .15s;box-shadow:none}
@@ -231,16 +228,13 @@ header[data-testid="stHeader"]{background:transparent}
 .stButton>button[kind="primary"]{background:linear-gradient(135deg,var(--teal),var(--teal2));color:#fff;border:none;font-weight:600;border-radius:16px;height:3.1rem;font-size:1rem;box-shadow:var(--shadow)}
 .stButton>button[kind="primary"]:hover{filter:brightness(1.08);color:#fff}
 .chiplabel{font-size:.82rem;color:var(--muted);margin:2px 0 6px}
-/* stat cards */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0 6px}@media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px;box-shadow:var(--shadow)}
 .stat .k{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}.stat .v{font-family:'Fraunces',serif;font-size:1.45rem;color:var(--teal);line-height:1.25}.stat .s{font-size:.76rem;color:var(--muted)}
-/* tabs */
 [data-baseweb="tab-list"]{gap:6px;border-bottom:1px solid var(--line)}
 button[data-baseweb="tab"]{font-weight:600;border-radius:12px 12px 0 0;padding:.6rem 1.1rem}
 button[data-baseweb="tab"][aria-selected="true"]{color:var(--teal)}
 [data-baseweb="tab-highlight"]{background:linear-gradient(90deg,var(--teal),var(--rose))!important;height:3px}
-/* cards */
 .card{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin:0 0 12px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
 .card:hover{transform:translateY(-2px);border-color:var(--teal2)}
 .rank{flex:0 0 40px;height:40px;border-radius:13px;background:var(--sage);color:var(--teal);font-weight:700;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-size:1.1rem}
@@ -310,4 +304,107 @@ def pick(q):
 
 
 for row in (EXAMPLES[:4], EXAMPLES[4:]):
-    cols = st.columns(len
+    cols = st.columns(len(row))
+    for col, q in zip(cols, row):
+        col.button(q, key=f"ex_{q}", on_click=pick, args=(q,), width="stretch")
+
+query = st.session_state["query"].strip()
+EMPTY = ('<div class="empty">Ketik pertanyaan atau kata kunci di atas, atau pilih salah satu contoh query.<br>'
+         '<span class="muted">Kalimat sehari-hari boleh, misalnya “penyakit akibat gigitan serangga”.</span></div>')
+tabs = st.tabs(["🔎 Hasil", "⚖️ Bandingkan 3 metode", "⚙️ Cara kerja", "📊 Evaluasi", "ℹ️ Tentang"])
+
+if query:
+    rep = REP_LABELS[rep_label]
+    t0 = time.time()
+    try:
+        S = load_sem(model_key)
+        rank, passages, qv, sims = sem_search(S, query, rep)
+        err = None
+    except Exception as e:
+        err = f'<div class="empty err">Model embedding gagal dimuat: {H.escape(type(e).__name__)}: {H.escape(str(e)[:200])}<br>Periksa koneksi internet / nama model.</div>'
+    if err:
+        with tabs[0]:
+            st.markdown(err + cards(BM.search(query)[:k], "skor BM25", {}, query, show_gt), unsafe_allow_html=True)
+    else:
+        bm_all, tf_all = BM.search(query), TF.search(query)
+        fused_all = rrf_fuse([bm_all, rank], k=rrf_k)
+        fused = fused_all[:k]
+        rb, rs = {d: i for i, (d, _) in enumerate(bm_all, 1)}, {d: i for i, (d, _) in enumerate(rank, 1)}
+        if method == "Semantic Search":
+            res, label, pas, ex, title = rank[:k], "cosine similarity", passages, None, f"Semantic · {S['key']}"
+        elif method == "BM25":
+            res, label, pas, ex, title = bm_all[:k], "skor BM25", {}, None, "BM25"
+        elif method == "TF-IDF + Cosine":
+            res, label, pas, ex, title = tf_all[:k], "cosine TF-IDF", {}, None, "TF-IDF + Cosine"
+        else:
+            res, label, pas, title = fused, "skor RRF", passages, f"Hybrid RRF · {S['key']}"
+            ex = {d: f"peringkat BM25 #{rb.get(d, '-')} · Semantic #{rs.get(d, '-')}" for d, _ in fused}
+        ms = (time.time() - t0) * 1000
+        rel = GT.get(query.lower()) if show_gt else None
+        nrel = f'{sum(1 for d, _ in res if d in rel)}/{k}' if rel else "-"
+        sub = "Precision@K query ini" if rel else "query di luar ground truth"
+        stats = ("".join(f'<div class="stat"><div class="k">{a}</div><div class="v">{b}</div><div class="s">{c}</div></div>' for a, b, c in [
+            ("Metode", H.escape(title), f"Top-{k}"), ("Skor tertinggi", f"{res[0][1]:.4f}" if res else "-", label),
+            ("Dokumen relevan", nrel, sub), ("Waktu", f"{ms:.0f} ms", "termasuk embedding query")]))
+        with tabs[0]:
+            st.markdown(f'<div class="stats">{stats}</div>', unsafe_allow_html=True)
+            st.markdown(cards(res, label, pas, query, show_gt, extra=ex), unsafe_allow_html=True)
+            if method.startswith("Semantic") or method.startswith("Hybrid"):
+                st.caption("Teks = potongan (passage) dokumen dengan cosine similarity tertinggi terhadap query. Panjang bar relatif terhadap skor tertinggi.")
+        with tabs[1]:
+            sets = [{d for d, _ in lst[:k]} for lst in (bm_all, rank)]
+            common = len(sets[0] & sets[1])
+            verdict = "mirip" if common >= k - 1 else "berbeda cukup jauh" if common <= k // 2 else "sebagian beririsan"
+            st.markdown(f'<div class="cmpnote">Top-{k} BM25 dan Semantic memuat <b>{common}</b> dokumen yang sama ({verdict}). '
+                        f'Perhatikan dokumen yang hanya muncul di salah satu kolom.</div><div class="grid3">'
+                        f'<div><h3>BM25</h3>{cards(bm_all[:k], "BM25", {}, query, show_gt, compact=True)}</div>'
+                        f'<div><h3>Semantic <small>{S["key"]}</small></h3>{cards(rank[:k], "cosine", passages, query, show_gt, compact=True)}</div>'
+                        f'<div><h3>Hybrid RRF</h3>{cards(fused, "RRF", passages, query, show_gt, compact=True)}</div></div>', unsafe_allow_html=True)
+        with tabs[2]:
+            st.markdown(steps_html(query, S, rep, qv, sims, bm_all, rank, rrf_k, fused_all), unsafe_allow_html=True)
+else:
+    for i in range(3):
+        with tabs[i]:
+            st.markdown(EMPTY, unsafe_allow_html=True)
+
+# ----------------------------------------------------------------------------- tab evaluasi & tentang
+with tabs[3]:
+    st.markdown('<p class="muted">K konsisten (K=5 dan K=10) untuk semua metode, dengan query dan ground truth yang sama. Sel hijau = nilai tertinggi pada kolom. '
+                'Dengan hanya 20 query, selisih kecil tidak boleh dibaca sebagai bukti satu metode selalu lebih baik.</p>', unsafe_allow_html=True)
+    f_all = OUT / "hasil_metrik_rata2_semua.csv"
+    if f_all.exists():
+        d = pd.read_csv(f_all)
+        long = d.melt("metode", ["P@5", "R@5", "MRR", "MAP@10", "nDCG@10"], var_name="metrik", value_name="nilai")
+        pal = ["#9AA5A1", "#56B4E9", "#E69F00", "#009E73", "#D55E00", "#1F6F6A", "#CC79A7", "#882255"]
+        ch = (alt.Chart(long).mark_bar(cornerRadiusTopLeft=4, cornerRadiusTopRight=4)
+              .encode(x=alt.X("metrik:N", sort=["P@5", "R@5", "MRR", "MAP@10", "nDCG@10"], title=None, axis=alt.Axis(labelAngle=0)),
+                      xOffset=alt.XOffset("metode:N", sort=d["metode"].tolist()),
+                      y=alt.Y("nilai:Q", scale=alt.Scale(domain=[0, 1]), title="Rata-rata 20 query"),
+                      color=alt.Color("metode:N", sort=d["metode"].tolist(), scale=alt.Scale(domain=d["metode"].tolist(), range=pal[:len(d)]),
+                                      legend=alt.Legend(orient="bottom", columns=2, title=None)),
+                      tooltip=["metode", "metrik", alt.Tooltip("nilai:Q", format=".3f")])
+              .properties(height=360).configure_view(strokeWidth=0).configure_axis(grid=True, gridColor="#EFE8DE", labelColor="#6B7C77", titleColor="#6B7C77"))
+        st.altair_chart(ch, width="stretch")
+    for title, f in [("Rata-rata seluruh query (20)", "hasil_metrik_rata2_semua.csv"), ("Query kata kunci (Q1–Q15)", "hasil_metrik_rata2_kata_kunci.csv"),
+                     ("Query parafrase (Q16–Q20)", "hasil_metrik_rata2_parafrase.csv"), ("Ablasi representasi dokumen", "hasil_ablasi_agregasi.csv")]:
+        if (OUT / f).exists():
+            st.markdown(f"### {title}")
+            st.markdown(table_html(pd.read_csv(OUT / f)), unsafe_allow_html=True)
+    for f, cap in (("grafik_ap_per_query.png", "AP@10 per query"), ("pca_embedding.png", "Ruang embedding dokumen (PCA 2-D)")):
+        if (OUT / f).exists():
+            st.image(str(OUT / f), caption=cap, width="stretch")
+
+with tabs[4]:
+    v = RUN.get("versions", {})
+    rows = "".join(f'<tr><td class="l">{k_}</td><td class="l"><code>{H.escape(m["name"])}</code></td><td>{m["emb_dim"]}</td><td>{m["n_chunks"]}</td>'
+                   f'<td class="l"><a href="{m["source"]}" target="_blank">sumber</a></td></tr>' for k_, m in RUN.get("models", {}).items())
+    ver = " · ".join(f"{k_} {v[k_]}" for k_ in ("python", "sentence-transformers", "torch", "scikit-learn") if k_ in v)
+    st.markdown('<h3>Koleksi &amp; metode</h3><p>195 artikel Wikipedia Bahasa Indonesia bertema kesehatan kulit (hasil crawling Tugas 1, lisensi CC BY-SA 4.0), '
+                '20 query dengan ground truth manual. Pembanding klasik: BM25 (k1=1,2; b=0,75) dan TF-IDF + cosine dari Tugas 2. '
+                'Pengayaan: Hybrid Search dengan Reciprocal Rank Fusion (k=60).</p>'
+                f'<h3>Model embedding</h3><div class="tblwrap"><table class="tbl"><thead><tr><th>kunci</th><th>model</th><th>dim</th><th>chunk</th><th>sumber</th></tr></thead><tbody>{rows}</tbody></table></div>'
+                f'<p class="muted">Pustaka: {ver}</p><h3>Catatan</h3><ul><li>Dokumen dipecah menjadi potongan ±150 kata (model E5) agar tidak terpotong batas input model; skor dokumen = potongan terbaiknya.</li>'
+                '<li>Sistem menghitung kedekatan vektor, bukan memahami makna seperti manusia. Hasil dapat keliru, terutama bila query ambigu.</li>'
+                '<li>Isi koleksi berasal dari Wikipedia dan <b>bukan saran medis</b>.</li></ul>', unsafe_allow_html=True)
+
+st.markdown('<div class="foot">Tugas 3 Temu Kembali Informasi · Ika Kurniati · 202310370311381 · Informatika UMM · Data: Wikipedia ID (CC BY-SA 4.0) · Bukan saran medis</div>', unsafe_allow_html=True)
