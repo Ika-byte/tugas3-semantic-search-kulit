@@ -7,7 +7,7 @@
 
 Prototipe sistem Temu Kembali Informasi (Information Retrieval) berbasis Semantic Search menggunakan model Sentence Transformers dan Cosine Similarity pada koleksi 195 artikel kesehatan kulit dari Wikipedia Bahasa Indonesia. Aplikasi ini membandingkan hasil pencarian berbasis vektor dengan metode leksikal klasik (BM25 dan TF-IDF) serta penggabungan peringkat Hybrid Search (Reciprocal Rank Fusion).
 
-- **Live Demo Aplikasi**: [Buka Prototipe Streamlit](https://klasifikasi-daun-kentang-ika2026.streamlit.app/)
+- **Live Demo Aplikasi**: [Buka Prototipe Streamlit](https://pencarian-semantik-kulit.streamlit.app/)
 - **Repositori Kode Sumber**: [tugas3-semantic-search-kulit](https://github.com/Ika-byte/tugas3-semantic-search-kulit.git)
 
 ---
